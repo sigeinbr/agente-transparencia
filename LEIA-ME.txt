@@ -1,0 +1,46 @@
+AVALIADOR DE TRANSPARÊNCIA — VERSÃO PILOTO
+==========================================
+
+O que faz
+---------
+Você escolhe a cidade e o poder (Executivo, Câmara ou RPPS). O robô:
+ 1. acha o site oficial do órgão (endereço padrão ou busca na internet);
+ 2. verifica se o link do Portal da Transparência está na página inicial;
+ 3. entra no portal e navega pelos menus como uma pessoa, contando os cliques;
+ 4. aplica os critérios da Cartilha PNTP 2026 (ATRICON);
+ 5. gera um relatório com nota, nível, regra dos 3 cliques e melhorias sugeridas.
+
+Como instalar (só na primeira vez)
+----------------------------------
+ 1. Dê dois cliques em 1-instalar.bat e espere terminar (alguns minutos).
+    Se pedir para instalar o Python, instale marcando "Add python.exe to PATH"
+    e rode o 1-instalar.bat de novo.
+
+Como usar
+---------
+ 1. Dê dois cliques em 2-iniciar.bat. A tela abre sozinha no navegador.
+ 2. Digite a cidade, escolha na lista, escolha o poder e clique em Avaliar.
+ 3. A avaliação leva de 3 a 10 minutos. No fim aparece o link do relatório.
+ 4. Os relatórios ficam salvos na pasta "relatorios" (dá para imprimir em PDF
+    pelo navegador: Ctrl+P > Salvar como PDF).
+
+Dicas
+-----
+ - Se o robô não achar o site, preencha o campo "Endereço do site".
+ - Marque "Mostrar o navegador" para ver o robô clicando.
+ - A nota é uma ESTIMATIVA. Itens com "?" ou "Conferir" precisam de olhar humano.
+
+Ajustes
+-------
+ - Critérios e palavras procuradas: app\criterios.json
+ - Limites de páginas e tempo: início do arquivo app\robo.py (CONFIG)
+
+Aprendizado
+-----------
+ - A cada avaliação o sistema guarda, na pasta "aprendizado", onde estava cada informação do órgão
+   (a próxima avaliação do mesmo órgão confere esses endereços primeiro) e compara com a nota oficial do PNTP.
+ - No relatório, a coluna "Robô acertou?" recebe a correção da equipe: ✔, ✘ ou 🔗 (link certo).
+   Abra o relatório pelo programa (Relatórios anteriores) para as correções serem gravadas.
+ - Quando o mesmo nome de página se repete em 4 ou mais órgãos, aparece uma regra proposta na tela
+   inicial, seção "Aprendizado". Ela só passa a valer depois de aprovada; dá para desfazer.
+ - Para compartilhar o aprendizado com a equipe, envie a pasta "aprendizado" junto no Git.

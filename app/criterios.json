@@ -1,0 +1,2372 @@
+{
+ "_sobre": "Critérios da Cartilha PNTP 2026 (ATRICON). classe: E=Essencial, O=Obrigatória, R=Recomendada. itens: D=disponibilidade, A=atualidade, S=série histórica, G=gravação de relatórios, F=filtro de pesquisa. poderes: lista de poderes em que o critério vale (executivo, camara, rpps); ausente = todos. palavras: termos procurados (sem acento, em minúsculas) no texto do link/menu, no título e nos cabeçalhos da página. especial: verificado por regra própria do robô. manual: o robô não consegue verificar; vai para 'conferir manualmente'. excluir: termos que, se aparecerem no rótulo, descartam a página para o critério. dias: prazo de atualidade próprio (relatórios periódicos/anuais); sem ele vale 30 dias. pesos_dimensao: peso de cada dimensão no índice (Tabela 2 da cartilha); dentro da dimensão, os critérios se dividem pelo peso da classe (E=2, O=1,5, R=1). poderes: conforme a coluna MATRIZ da Matriz de Critérios oficial 2026 (COMUM vale para todos; EXECUTIVO só Prefeitura; PODER LEGISLATIVO só Câmara; critérios de estatais e consórcios foram removidos). taxas_itens: chance de o avaliador oficial aprovar o item quando a informação existe (respostas oficiais PNTP 2026, todos os municípios do Brasil); usada para os itens que o robô não consegue confirmar. conteudo: termos procurados no texto da página (não só no menu), para informações que ficam dentro de outra página (ex.: sigilo na página de Acesso à Informação). taxa_disponibilidade: fração dos municípios em que o avaliador oficial aprovou a disponibilidade de cada critério (PNTP 2026); usada para dar peso à evidência que não é uma consulta estruturada.",
+ "dimensoes": {
+  "1": "Informações Prioritárias",
+  "2": "Informações Institucionais",
+  "3": "Receita",
+  "4": "Despesa",
+  "5": "Convênios e Transferências",
+  "6": "Recursos Humanos",
+  "7": "Diárias",
+  "8": "Licitações",
+  "9": "Contratos",
+  "10": "Obras",
+  "11": "Planejamento e Prestação de Contas",
+  "12": "Serviço de Informação ao Cidadão (SIC)",
+  "13": "Acessibilidade",
+  "14": "Ouvidorias",
+  "15": "LGPD e Governo Digital",
+  "16": "Renúncias de Receitas",
+  "17": "Emendas Parlamentares",
+  "18": "Saúde",
+  "19": "Educação e Assistência Social",
+  "20": "Legislativo"
+ },
+ "criterios": [
+  {
+   "id": "1.1",
+   "texto": "Possui sítio oficial próprio na internet",
+   "classe": "E",
+   "itens": "D",
+   "especial": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "1.2",
+   "texto": "Possui portal da transparência próprio ou compartilhado",
+   "classe": "E",
+   "itens": "D",
+   "especial": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "1.3",
+   "texto": "Acesso ao portal da transparência visível na capa do site",
+   "classe": "O",
+   "itens": "D",
+   "especial": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "1.4",
+   "texto": "Ferramenta de pesquisa de conteúdo no site e no portal",
+   "classe": "O",
+   "itens": "D",
+   "especial": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "2.1",
+   "texto": "Estrutura organizacional e norma que a institui",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "estrutura organizacional",
+    "organograma"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "2.2",
+   "texto": "Competências e/ou atribuições",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "competencia",
+    "atribuic",
+    "orgaos da prefeitura",
+    "orgaos e secretarias",
+    "estrutura organizacional",
+    "secretarias"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "2.3",
+   "texto": "Nomes dos responsáveis pela gestão",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "dirigentes",
+    "responsaveis",
+    "gestores",
+    "quem e quem",
+    "autoridades",
+    "secretarios",
+    "vereadores",
+    "diretoria",
+    "orgaos da prefeitura",
+    "orgaos e secretarias",
+    "estrutura organizacional"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "2.4",
+   "texto": "Endereços, telefones e e-mails institucionais",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "contato",
+    "fale conosco",
+    "telefones",
+    "enderecos"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "conteudo": [
+    "telefone"
+   ],
+   "conteudo_home": true
+  },
+  {
+   "id": "2.5",
+   "texto": "Horário de atendimento",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "horario",
+    "expediente"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "conteudo": [
+    "horario de atendimento",
+    "horario de funcionamento",
+    "horario de expediente"
+   ],
+   "conteudo_home": true
+  },
+  {
+   "id": "2.6",
+   "texto": "Atos normativos próprios",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "legislac",
+    "atos normativos",
+    "atos oficiais",
+    "diario oficial",
+    "decretos",
+    "portarias",
+    "leis municipais"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "2.7",
+   "texto": "Perguntas e respostas frequentes (FAQ)",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "perguntas frequentes",
+    "faq",
+    "duvidas frequentes"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "2.8",
+   "texto": "Participação em redes sociais com link no site",
+   "classe": "R",
+   "itens": "D",
+   "especial": true,
+   "palavras": [
+    "redes sociais"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "2.9",
+   "texto": "Botão do Radar da Transparência Pública",
+   "classe": "R",
+   "itens": "D",
+   "especial": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "3.1",
+   "texto": "Receitas previstas e realizadas",
+   "classe": "E",
+   "itens": "DASGF",
+   "palavras": [
+    "receita prevista",
+    "receitas",
+    "receita"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "excluir": [
+    "renuncia",
+    "beneficios fiscais",
+    "divida ativa"
+   ]
+  },
+  {
+   "id": "3.2",
+   "texto": "Classificação orçamentária da receita",
+   "classe": "E",
+   "itens": "DASGF",
+   "palavras": [
+    "receita prevista",
+    "receitas orcamentarias",
+    "receitas",
+    "receita"
+   ],
+   "poderes": [
+    "executivo"
+   ],
+   "excluir": [
+    "renuncia",
+    "beneficios fiscais",
+    "divida ativa"
+   ]
+  },
+  {
+   "id": "3.3",
+   "texto": "Lista de inscritos em dívida ativa",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "divida ativa"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "4.1",
+   "texto": "Total de despesas empenhadas, liquidadas e pagas",
+   "classe": "E",
+   "itens": "DASGF",
+   "palavras": [
+    "despesas orcamentarias",
+    "execucao de despesa",
+    "despesa"
+   ],
+   "excluir": [
+    "demonstrativo de despesas com pessoal",
+    "despesas com pessoal",
+    "diaria",
+    "gestao fiscal",
+    "patrocinio",
+    "publicidade",
+    "relatorios resumidos",
+    "rgf",
+    "rreo"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "4.2",
+   "texto": "Despesas por classificação orçamentária",
+   "classe": "E",
+   "itens": "DASGF",
+   "palavras": [
+    "despesas orcamentarias",
+    "despesa por",
+    "despesa"
+   ],
+   "excluir": [
+    "demonstrativo de despesas com pessoal",
+    "despesas com pessoal",
+    "diaria",
+    "gestao fiscal",
+    "patrocinio",
+    "publicidade",
+    "relatorios resumidos",
+    "rgf",
+    "rreo"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "4.3",
+   "texto": "Consulta de empenhos (credor, valor, objeto e licitação)",
+   "classe": "E",
+   "itens": "DASGF",
+   "palavras": [
+    "despesas por credor",
+    "empenho",
+    "credor",
+    "execucao de despesa",
+    "relatorio de despesas",
+    "pagamentos",
+    "gastos diretos"
+   ],
+   "excluir": [
+    "demonstrativo de despesas com pessoal",
+    "despesas com pessoal",
+    "gestao fiscal",
+    "relatorios resumidos",
+    "rgf",
+    "rreo"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "5.1",
+   "texto": "Transferências recebidas por convênios",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "transferencias recebidas por convenio",
+    "convenios recebidos",
+    "convenio",
+    "transferencias voluntarias recebidas",
+    "recursos de convenios"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "excluir_camara": [
+    "transferencias financeiras",
+    "duodecimo"
+   ],
+   "excluir": [
+    "concedid",
+    "duodecimo",
+    "realizad",
+    "repassad",
+    "transferencias financeiras"
+   ]
+  },
+  {
+   "id": "5.2",
+   "texto": "Transferências realizadas por convênios",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "transferencias concedidas por convenio",
+    "transferencias realizadas",
+    "convenios concedidos",
+    "convenios repassados",
+    "repasses de convenios",
+    "convenio",
+    "parcerias",
+    "termo de fomento",
+    "termo de colaboracao",
+    "subvencoes"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "excluir_camara": [
+    "transferencias financeiras",
+    "duodecimo",
+    "repasses",
+    "banner"
+   ],
+   "excluir": [
+    "duodecimo",
+    "recebid",
+    "transferencias financeiras"
+   ]
+  },
+  {
+   "id": "5.3",
+   "texto": "Acordos sem transferência de recursos",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "acordos de cooperacao",
+    "termo de cooperacao",
+    "acordo",
+    "cooperacao"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "conteudo": [
+    "acordo de cooperacao",
+    "acordos de cooperacao",
+    "termo de cooperacao",
+    "termos de cooperacao"
+   ]
+  },
+  {
+   "id": "6.1",
+   "texto": "Relação nominal de servidores, cargos e lotações",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "servidores",
+    "quadro de pessoal",
+    "pessoal",
+    "funcionarios"
+   ],
+   "excluir": [
+    "despesas com pessoal",
+    "gestao fiscal",
+    "relatorios resumidos",
+    "rgf",
+    "rreo"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "6.2",
+   "texto": "Remuneração nominal de cada servidor",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "remunerac",
+    "folha de pagamento",
+    "salario",
+    "vencimento"
+   ],
+   "excluir": [
+    "gestao fiscal",
+    "relatorios resumidos",
+    "rgf",
+    "rreo"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "6.3",
+   "texto": "Tabela de padrão remuneratório dos cargos",
+   "classe": "O",
+   "itens": "DA",
+   "palavras": [
+    "tabela salarial",
+    "padrao remuneratorio",
+    "tabela de vencimento",
+    "cargos e salarios",
+    "plano de cargos",
+    "padrao remuneratorio dos cargos"
+   ],
+   "dias": 400,
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "6.4",
+   "texto": "Lista de estagiários",
+   "classe": "R",
+   "itens": "DASGF",
+   "palavras": [
+    "estagiari"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "6.5",
+   "texto": "Lista de terceirizados",
+   "classe": "R",
+   "itens": "DASGF",
+   "palavras": [
+    "terceiriz"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "6.6",
+   "texto": "Íntegra dos editais de concursos e seleções",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "concurso",
+    "processo seletivo",
+    "processos seletivos",
+    "recursos humanos",
+    "concursos publicos"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "excluir": [
+    "adjudicac",
+    "dispensa",
+    "licitac",
+    "pregao",
+    "tomada de precos"
+   ]
+  },
+  {
+   "id": "6.7",
+   "texto": "Demais atos dos concursos (aprovados e nomeações)",
+   "classe": "O",
+   "itens": "DAF",
+   "palavras": [
+    "concurso",
+    "convocacao de aprovados",
+    "convocacao dos aprovados",
+    "convocados",
+    "edital de convocacao",
+    "aprovados",
+    "homologac",
+    "concursos publicos",
+    "processo seletivo",
+    "nomeacao de candidatos",
+    "nomeacao dos aprovados",
+    "nomeacoes de aprovados",
+    "nomeacoes"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "excluir": [
+    "adjudicac",
+    "audiencia",
+    "campo",
+    "chamamento",
+    "denominac",
+    "dispensa",
+    "estadio",
+    "ginasio",
+    "licitac",
+    "logradouro",
+    "praca",
+    "pregao",
+    "reuniao",
+    "rua ",
+    "sessao",
+    "sessoes",
+    "tomada de precos"
+   ]
+  },
+  {
+   "id": "7.1",
+   "texto": "Diárias: beneficiário, valor, período, motivo e destino",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "diaria"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "7.2",
+   "texto": "Tabela de valores de diárias",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "tabela de diarias",
+    "tabelas de diarias",
+    "tabelas diarias",
+    "tabela diarias",
+    "valores das diarias",
+    "valores de diarias",
+    "valor das diarias",
+    "tabela de valores de diarias",
+    "valores diarias"
+   ],
+   "dias": 400,
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "conteudo": [
+    "tabela de valores de diarias",
+    "tabela de diarias"
+   ],
+   "excluir": [
+    "editais",
+    "edital",
+    "relatorios da lei",
+    "responsabilidade fiscal",
+    "lrf",
+    "educacao",
+    "licitac"
+   ]
+  },
+  {
+   "id": "8.1",
+   "texto": "Relação das licitações",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "processos licitatorios",
+    "licitac"
+   ],
+   "excluir": [
+    "dispensa",
+    "gestao fiscal",
+    "inexigib",
+    "relatorios resumidos",
+    "rgf",
+    "rreo"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "8.2",
+   "texto": "Íntegra dos editais de licitação",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "edital",
+    "editais",
+    "licitac"
+   ],
+   "excluir": [
+    "dispensa",
+    "gestao fiscal",
+    "inexigib",
+    "relatorios resumidos",
+    "rgf",
+    "rreo"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "8.3",
+   "texto": "Demais documentos das fases interna e externa",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "licitac",
+    "processos licitatorios"
+   ],
+   "excluir": [
+    "dispensa",
+    "gestao fiscal",
+    "inexigib",
+    "relatorios resumidos",
+    "rgf",
+    "rreo"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "8.4",
+   "texto": "Documentos de dispensa e inexigibilidade",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "dispensa",
+    "inexigib",
+    "contratacao direta",
+    "contratacoes diretas",
+    "dispensas e inexigibilidades"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "8.5",
+   "texto": "Íntegra das atas de adesão / registro de preços",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "ata de registro",
+    "atas de registro",
+    "registro de preco",
+    "adesao"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "8.6",
+   "texto": "Plano de contratações anual",
+   "classe": "R",
+   "itens": "DA",
+   "palavras": [
+    "plano de contratac",
+    "plano anual de contratac",
+    "pca"
+   ],
+   "dias": 400,
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "8.7",
+   "texto": "Licitantes e contratados sancionados",
+   "classe": "R",
+   "itens": "DASGF",
+   "palavras": [
+    "sancionad",
+    "sancoes",
+    "penalidades",
+    "inidone",
+    "impedidos"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "9.1",
+   "texto": "Relação dos contratos celebrados",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "contrato"
+   ],
+   "excluir": [
+    "atas de registro",
+    "fiscais de contrato",
+    "fiscal de contrato",
+    "gestao fiscal",
+    "registro de preco",
+    "relatorios resumidos",
+    "rgf",
+    "rreo"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "9.2",
+   "texto": "Íntegra dos contratos e termos aditivos",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "contrato",
+    "aditivo"
+   ],
+   "excluir": [
+    "atas de registro",
+    "fiscais de contrato",
+    "fiscal de contrato",
+    "gestao fiscal",
+    "registro de preco",
+    "relatorios resumidos",
+    "rgf",
+    "rreo"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "9.3",
+   "texto": "Relação dos fiscais de cada contrato",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "fiscais de contrato",
+    "fiscal de contrato",
+    "fiscais dos contratos",
+    "gestores e fiscais",
+    "fiscalizacao de contratos",
+    "fiscalizadora de contratos"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "excluir": [
+    "beneficios fiscais",
+    "incentivos fiscais",
+    "nota fiscal",
+    "notas fiscais"
+   ]
+  },
+  {
+   "id": "9.4",
+   "texto": "Ordem cronológica de pagamentos e justificativas",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "ordem cronologica"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "10.1",
+   "texto": "Informações sobre obras",
+   "classe": "R",
+   "itens": "DAGF",
+   "palavras": [
+    "obras"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "excluir": [
+    "alvara",
+    "certidao",
+    "comissao",
+    "comissoes",
+    "habite",
+    "manobras",
+    "urbanismo"
+   ]
+  },
+  {
+   "id": "10.2",
+   "texto": "Quantitativos, preços unitários e totais contratados das obras",
+   "classe": "O",
+   "itens": "DAG",
+   "palavras": [
+    "obras",
+    "medicoes"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "excluir": [
+    "alvara",
+    "certidao",
+    "comissao",
+    "comissoes",
+    "habite",
+    "manobras",
+    "urbanismo"
+   ]
+  },
+  {
+   "id": "10.3",
+   "texto": "Quantitativos executados e preços pagos das obras",
+   "classe": "O",
+   "itens": "DAG",
+   "palavras": [
+    "obras",
+    "medicoes"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "excluir": [
+    "alvara",
+    "certidao",
+    "comissao",
+    "comissoes",
+    "habite",
+    "manobras",
+    "urbanismo"
+   ]
+  },
+  {
+   "id": "10.4",
+   "texto": "Obras paralisadas",
+   "classe": "O",
+   "itens": "DAGF",
+   "palavras": [
+    "paralisad"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "conteudo": [
+    "obras paralisadas",
+    "paralisad"
+   ],
+   "excluir": [
+    "comissao",
+    "comissoes",
+    "manobras"
+   ]
+  },
+  {
+   "id": "11.1",
+   "texto": "Balanço Geral do ano anterior",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "balanco",
+    "prestacao de contas",
+    "contas anuais",
+    "balancos contabeis",
+    "balanco geral"
+   ],
+   "dias": 430,
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "conteudo": [
+    "balanco geral"
+   ]
+  },
+  {
+   "id": "11.2",
+   "texto": "Relatório de Gestão ou de Atividades",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "relatorio de gestao",
+    "relatorio de atividades",
+    "relatorio anual",
+    "rga",
+    "relatorio de gestao anual"
+   ],
+   "dias": 430,
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "11.3",
+   "texto": "Íntegra da decisão do Tribunal de Contas sobre as contas",
+   "classe": "O",
+   "itens": "DAS",
+   "palavras": [
+    "parecer previo",
+    "decisao do tribunal",
+    "tribunal de contas",
+    "parecer do tce",
+    "prestacao de contas anual de governo",
+    "contas do legislativo",
+    "contas da camara",
+    "acordao",
+    "julgamento das contas",
+    "contas pelo tce",
+    "apreciacao das contas"
+   ],
+   "dias": 430,
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "conteudo": [
+    "parecer previo"
+   ]
+  },
+  {
+   "id": "11.4",
+   "texto": "Julgamento das contas do Chefe do Executivo pelo Legislativo",
+   "classe": "O",
+   "itens": "DAS",
+   "palavras": [
+    "julgamento das contas",
+    "decreto legislativo",
+    "parecer previo"
+   ],
+   "poderes": [
+    "executivo"
+   ],
+   "dias": 430,
+   "conteudo": [
+    "julgamento das contas"
+   ]
+  },
+  {
+   "id": "11.5",
+   "texto": "Relatório de Gestão Fiscal (RGF)",
+   "classe": "E",
+   "itens": "DASF",
+   "palavras": [
+    "gestao fiscal",
+    "rgf",
+    "responsabilidade fiscal",
+    "lrf"
+   ],
+   "dias": 150,
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "11.6",
+   "texto": "Relatório Resumido da Execução Orçamentária (RREO)",
+   "classe": "E",
+   "itens": "DASF",
+   "palavras": [
+    "execucao orcamentaria",
+    "rreo",
+    "relatorio resumido",
+    "responsabilidade fiscal",
+    "lrf"
+   ],
+   "poderes": [
+    "executivo"
+   ],
+   "dias": 90
+  },
+  {
+   "id": "11.7",
+   "texto": "Plano estratégico institucional",
+   "classe": "R",
+   "itens": "D",
+   "palavras": [
+    "planejamento estrategico",
+    "plano estrategico",
+    "plano de gestao estrategica",
+    "contrato de gestao",
+    "contratos de gestao"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "excluir": [
+    "contratacoes",
+    "contratacao"
+   ]
+  },
+  {
+   "id": "11.8",
+   "texto": "Lei do PPA e anexos",
+   "classe": "E",
+   "itens": "D",
+   "palavras": [
+    "plano plurianual",
+    "ppa"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "11.9",
+   "texto": "Lei de Diretrizes Orçamentárias (LDO) e anexos",
+   "classe": "E",
+   "itens": "D",
+   "palavras": [
+    "diretrizes orcamentarias",
+    "ldo"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "11.10",
+   "texto": "Lei Orçamentária Anual (LOA) e anexos",
+   "classe": "E",
+   "itens": "D",
+   "palavras": [
+    "orcamentaria anual",
+    "loa",
+    "orcamento anual"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "12.1",
+   "texto": "SIC existe e indica a unidade responsável",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "servico de informacao",
+    "sic",
+    "acesso a informacao"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "12.2",
+   "texto": "Endereço, telefone, e-mail e horário do SIC",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "servico de informacao",
+    "sic",
+    "acesso a informacao"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "12.3",
+   "texto": "Envio eletrônico de pedidos (e-SIC)",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "e-sic",
+    "esic",
+    "pedido de informacao",
+    "solicitacao de informacao",
+    "solicitar informacao",
+    "pedidos de acesso",
+    "acesso a informacao"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "12.4",
+   "texto": "Solicitação eletrônica sem exigências que dificultem a identificação",
+   "classe": "O",
+   "itens": "D",
+   "manual": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "12.5",
+   "texto": "Instrumento normativo local que regulamenta a LAI",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "regulamentacao da lai",
+    "regulamenta a lei de acesso",
+    "lei de acesso a informacao",
+    "12.527",
+    "12527"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "conteudo": [
+    "regulamento municipal da lai",
+    "regulamentacao da lai"
+   ]
+  },
+  {
+   "id": "12.6",
+   "texto": "Prazos de resposta, recursos e autoridades no e-SIC",
+   "classe": "R",
+   "itens": "D",
+   "manual": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "12.7",
+   "texto": "Relatório anual estatístico de pedidos de acesso",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "relatorio estatistico",
+    "relatorios estatisticos",
+    "estatisticas",
+    "relatorio de pedidos"
+   ],
+   "dias": 430,
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "12.8",
+   "texto": "Lista de documentos classificados por grau de sigilo",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "sigilo",
+    "informacoes classificadas",
+    "documentos classificados"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "conteudo": [
+    "grau de sigilo",
+    "informacoes classificadas",
+    "documentos classificados"
+   ]
+  },
+  {
+   "id": "12.9",
+   "texto": "Lista de informações desclassificadas nos últimos 12 meses",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "desclassificad"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "conteudo": [
+    "desclassificad"
+   ]
+  },
+  {
+   "id": "13.1",
+   "texto": "Símbolo de acessibilidade em destaque",
+   "classe": "O",
+   "itens": "D",
+   "especial": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "13.2",
+   "texto": "Exibição do caminho de páginas percorridas (breadcrumb)",
+   "classe": "O",
+   "itens": "D",
+   "especial": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "13.3",
+   "texto": "Opção de alto contraste",
+   "classe": "O",
+   "itens": "D",
+   "especial": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "13.4",
+   "texto": "Ferramenta de redimensionamento de texto",
+   "classe": "O",
+   "itens": "D",
+   "especial": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "13.5",
+   "texto": "Mapa do site",
+   "classe": "R",
+   "itens": "D",
+   "especial": true,
+   "palavras": [],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "14.1",
+   "texto": "Atendimento presencial da Ouvidoria (endereço, telefone, horário)",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "ouvidoria"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "14.2",
+   "texto": "Canal eletrônico com a Ouvidoria",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "ouvidoria",
+    "fala.br",
+    "manifestac"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "14.3",
+   "texto": "Carta de Serviços ao Usuário",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "carta de servico"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "conteudo": [
+    "carta de servicos ao usuario",
+    "carta de servicos:"
+   ]
+  },
+  {
+   "id": "15.1",
+   "texto": "Encarregado de dados (LGPD) e canal de contato",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "encarregado",
+    "lgpd",
+    "protecao de dados"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "exige_conteudo": "nome:\\s*(?!ajuda)[a-z]{3,}\\s+[a-z]{2,}|encarregad[^@]{0,250}@|encarregad[a-z]*:?\\s*(?!pela)[a-z]{3,}\\s+[a-z]{3,}\\s+[a-z]{3,}",
+   "exige_motivo": "a página da LGPD existe, mas não identifica o encarregado (nome/contato em branco)"
+  },
+  {
+   "id": "15.2",
+   "texto": "Política de privacidade e proteção de dados",
+   "classe": "R",
+   "itens": "D",
+   "palavras": [
+    "politica de privacidade",
+    "privacidade"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "15.3",
+   "texto": "Serviços públicos digitais sem necessidade presencial",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "servicos online",
+    "servicos digitais",
+    "servicos ao cidadao",
+    "portal de servicos",
+    "protocolo online",
+    "nota fiscal eletronica",
+    "nfs-e"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "15.4",
+   "texto": "Acesso automatizado em dados abertos, com regras de uso",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "dados abertos"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ]
+  },
+  {
+   "id": "15.5",
+   "texto": "Regulamentação local da Lei 14.129/2021 (Governo Digital)",
+   "classe": "R",
+   "itens": "D",
+   "palavras": [
+    "14.129",
+    "14129",
+    "governo digital",
+    "lei governo digital"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "exige_conteudo": "(decreto|portaria|resolucao|ato normativo|lei municipal|lei complementar)\\s*(municipal\\s*)?(n[o.]*\\s*)?\\d",
+   "exige_motivo": "só há texto explicativo sobre a Lei 14.129/2021, sem a norma local que a regulamenta"
+  },
+  {
+   "id": "15.6",
+   "texto": "Resultados de pesquisas de satisfação",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "pesquisa de satisfacao",
+    "satisfacao",
+    "resultado da pesquisa",
+    "resultados da pesquisa",
+    "feedback",
+    "avaliacao dos servicos",
+    "avaliacao do atendimento"
+   ],
+   "poderes": [
+    "executivo",
+    "camara",
+    "rpps"
+   ],
+   "excluir": [
+    "avalie este portal"
+   ]
+  },
+  {
+   "id": "16.1",
+   "texto": "Desonerações tributárias e fundamentação legal",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "renuncia",
+    "desonerac",
+    "beneficios fiscais",
+    "incentivos fiscais"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "16.2",
+   "texto": "Renúncia fiscal prevista e realizada, por espécie",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "renuncia"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "16.3",
+   "texto": "Beneficiários das desonerações",
+   "classe": "R",
+   "itens": "DASGF",
+   "palavras": [
+    "beneficiarios",
+    "renuncia"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "16.4",
+   "texto": "Projetos de incentivo à cultura e ao esporte",
+   "classe": "R",
+   "itens": "DASGF",
+   "palavras": [
+    "incentivo a cultura",
+    "incentivo ao esporte",
+    "lei de incentivo"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "17.1",
+   "texto": "Emendas parlamentares federais recebidas",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "emenda",
+    "transferencias especiais"
+   ],
+   "poderes": [
+    "executivo"
+   ],
+   "exige_conteudo": "federa|uniao|transferencias especiais|emenda pix",
+   "exige_motivo": "a página de emendas não mostra emendas federais; se não houve, publique declaração",
+   "excluir": [
+    "adiantamento",
+    "emenda a lei",
+    "emenda aditiva",
+    "emenda constitucional",
+    "emenda modificativa",
+    "emenda supressiva",
+    "emendas a lei",
+    "emendas ao projeto",
+    "lei organica",
+    "projeto de emenda",
+    "proposicoes",
+    "repasses financeiros"
+   ]
+  },
+  {
+   "id": "17.2",
+   "texto": "Emendas parlamentares estaduais e municipais",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "emenda"
+   ],
+   "poderes": [
+    "executivo"
+   ],
+   "exige_conteudo": "estadua|municipa|deputad[oa] estadual|vereador",
+   "exige_motivo": "a página de emendas não mostra emendas estaduais/municipais; se não houve, publique declaração",
+   "excluir": [
+    "adiantamento",
+    "emenda a lei",
+    "emenda aditiva",
+    "emenda constitucional",
+    "emenda modificativa",
+    "emenda supressiva",
+    "emendas a lei",
+    "emendas ao projeto",
+    "lei organica",
+    "projeto de emenda",
+    "proposicoes",
+    "repasses financeiros"
+   ]
+  },
+  {
+   "id": "17.3",
+   "texto": "Execução orçamentária e financeira das emendas",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "emenda"
+   ],
+   "poderes": [
+    "executivo"
+   ],
+   "exige_conteudo": "empenhad|liquidad|valor pago|valores pagos",
+   "exige_motivo": "a página de emendas não mostra a execução (empenhado, liquidado, pago)",
+   "excluir": [
+    "adiantamento",
+    "emenda a lei",
+    "emenda aditiva",
+    "emenda constitucional",
+    "emenda modificativa",
+    "emenda supressiva",
+    "emendas a lei",
+    "emendas ao projeto",
+    "lei organica",
+    "projeto de emenda",
+    "proposicoes",
+    "repasses financeiros"
+   ]
+  },
+  {
+   "id": "18.1",
+   "texto": "Plano de saúde, programação anual e relatório de gestão",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "plano municipal de saude",
+    "plano de saude"
+   ],
+   "poderes": [
+    "executivo"
+   ],
+   "dias": 430,
+   "excluir": [
+    "conselho"
+   ]
+  },
+  {
+   "id": "18.2",
+   "texto": "Serviços de saúde (horários, profissionais, especialidades, local)",
+   "classe": "O",
+   "itens": "DAF",
+   "palavras": [
+    "unidades de saude",
+    "servicos de saude",
+    "ubs"
+   ],
+   "poderes": [
+    "executivo"
+   ],
+   "excluir": [
+    "conselho",
+    "programacao",
+    "campanha",
+    "vacinacao",
+    "carnaval",
+    "noticia"
+   ]
+  },
+  {
+   "id": "18.3",
+   "texto": "Lista de espera de regulação",
+   "classe": "R",
+   "itens": "D",
+   "palavras": [
+    "lista de espera da regulacao",
+    "lista de espera de consultas",
+    "lista de espera de exames",
+    "lista de espera de cirurgias",
+    "fila de espera",
+    "regulacao de consultas",
+    "regulacao de exames",
+    "regulacao em saude",
+    "central de regulacao",
+    "sisreg",
+    "lista de espera"
+   ],
+   "poderes": [
+    "executivo"
+   ],
+   "excluir": [
+    "creche",
+    "educacao infantil",
+    "urbana",
+    "fundiaria",
+    "matricula"
+   ]
+  },
+  {
+   "id": "18.4",
+   "texto": "Lista de medicamentos do SUS e de alto custo",
+   "classe": "R",
+   "itens": "DAF",
+   "palavras": [
+    "medicamento",
+    "remume",
+    "medicamentos e estoques"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "18.5",
+   "texto": "Estoques de medicamentos das farmácias públicas",
+   "classe": "O",
+   "itens": "DAF",
+   "palavras": [
+    "estoque",
+    "estoques das farmacias",
+    "estoque dos medicamentos",
+    "medicamentos e estoques"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "18.6",
+   "texto": "Composição e funcionamento do Conselho de Saúde",
+   "classe": "R",
+   "itens": "D",
+   "palavras": [
+    "conselho de saude",
+    "conselho municipal de saude"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "19.1",
+   "texto": "Plano de educação e relatório de resultados",
+   "classe": "R",
+   "itens": "DASF",
+   "palavras": [
+    "plano municipal de educacao",
+    "plano de educacao"
+   ],
+   "poderes": [
+    "executivo"
+   ],
+   "dias": 430,
+   "excluir": [
+    "conselho"
+   ]
+  },
+  {
+   "id": "19.2",
+   "texto": "Lista de espera em creches e critérios de priorização",
+   "classe": "O",
+   "itens": "DA",
+   "palavras": [
+    "lista de espera em creches",
+    "fila de espera",
+    "listas de espera",
+    "lista de espera",
+    "vagas em creche",
+    "fila da creche",
+    "matricula digital"
+   ],
+   "poderes": [
+    "executivo"
+   ],
+   "excluir": [
+    "regulacao",
+    "saude",
+    "consulta medica",
+    "exames",
+    "cirurgia"
+   ]
+  },
+  {
+   "id": "19.3",
+   "texto": "Composição e funcionamento do Conselho do Fundeb",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "fundeb"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "19.4",
+   "texto": "Composição e funcionamento do Conselho de Assistência Social",
+   "classe": "R",
+   "itens": "D",
+   "palavras": [
+    "conselho de assistencia social",
+    "conselho municipal de assistencia social",
+    "cmas"
+   ],
+   "poderes": [
+    "executivo"
+   ]
+  },
+  {
+   "id": "20.1",
+   "texto": "Composição da Casa com biografia dos parlamentares",
+   "classe": "O",
+   "itens": "D",
+   "palavras": [
+    "vereadores",
+    "parlamentares",
+    "composicao",
+    "mesa diretora"
+   ],
+   "poderes": [
+    "camara"
+   ]
+  },
+  {
+   "id": "20.2",
+   "texto": "Leis e atos infralegais",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "legislac",
+    "leis",
+    "resoluc",
+    "atos"
+   ],
+   "poderes": [
+    "camara"
+   ]
+  },
+  {
+   "id": "20.3",
+   "texto": "Projetos de lei e tramitações",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "projetos de lei",
+    "proposic",
+    "tramitac",
+    "materias legislativas",
+    "sapl"
+   ],
+   "poderes": [
+    "camara"
+   ]
+  },
+  {
+   "id": "20.4",
+   "texto": "Pauta das sessões do Plenário",
+   "classe": "O",
+   "itens": "DAGF",
+   "palavras": [
+    "pauta",
+    "ordem do dia"
+   ],
+   "poderes": [
+    "camara"
+   ]
+  },
+  {
+   "id": "20.5",
+   "texto": "Pauta das Comissões",
+   "classe": "O",
+   "itens": "DAGF",
+   "palavras": [
+    "pauta das comissoes",
+    "pautas das comissoes",
+    "pauta de comissao",
+    "pautas de comissoes",
+    "reuniao das comissoes",
+    "reunioes das comissoes"
+   ],
+   "poderes": [
+    "camara"
+   ],
+   "conteudo": [
+    "pauta da reuniao",
+    "pauta das comissoes",
+    "pauta da comissao"
+   ]
+  },
+  {
+   "id": "20.6",
+   "texto": "Atas das sessões com lista de presença",
+   "classe": "O",
+   "itens": "DASGF",
+   "palavras": [
+    "atas",
+    "presenca"
+   ],
+   "poderes": [
+    "camara"
+   ]
+  },
+  {
+   "id": "20.7",
+   "texto": "Votações nominais",
+   "classe": "R",
+   "itens": "DASGF",
+   "palavras": [
+    "votac",
+    "votos"
+   ],
+   "poderes": [
+    "camara"
+   ]
+  },
+  {
+   "id": "20.8",
+   "texto": "Ato que aprecia as contas do Chefe do Executivo e teor do julgamento",
+   "classe": "O",
+   "itens": "DASF",
+   "palavras": [
+    "julgamento das contas",
+    "contas do prefeito",
+    "parecer previo",
+    "decreto legislativo",
+    "contas do executivo"
+   ],
+   "poderes": [
+    "camara"
+   ]
+  },
+  {
+   "id": "20.9",
+   "texto": "Transmissão de sessões e audiências públicas",
+   "classe": "R",
+   "itens": "D",
+   "palavras": [
+    "ao vivo",
+    "transmiss",
+    "tv camara"
+   ],
+   "poderes": [
+    "camara"
+   ]
+  },
+  {
+   "id": "20.10",
+   "texto": "Cotas e verba indenizatória dos parlamentares",
+   "classe": "R",
+   "itens": "DASGF",
+   "palavras": [
+    "verba indenizatoria",
+    "cota parlamentar",
+    "verbas indenizatorias"
+   ],
+   "poderes": [
+    "camara"
+   ]
+  },
+  {
+   "id": "20.11",
+   "texto": "Atividades legislativas dos parlamentares",
+   "classe": "R",
+   "itens": "DASF",
+   "palavras": [
+    "atividade legislativa",
+    "atividades legislativas",
+    "producao legislativa",
+    "atividades parlamentares"
+   ],
+   "poderes": [
+    "camara"
+   ],
+   "atual_por_ano": true
+  }
+ ],
+ "pesos_dimensao": {
+  "1": 2,
+  "2": 2,
+  "3": 4,
+  "4": 4,
+  "5": 1,
+  "6": 3,
+  "7": 1,
+  "8": 3,
+  "9": 3,
+  "10": 2,
+  "11": 4,
+  "12": 2,
+  "13": 1,
+  "14": 1,
+  "15": 1,
+  "16": 1,
+  "17": 1,
+  "18": 1,
+  "19": 1,
+  "20": 3
+ },
+ "taxas_itens": {
+  "executivo": {
+   "F": 0.907,
+   "A": 0.876,
+   "S": 0.838,
+   "G": 0.893
+  },
+  "camara": {
+   "F": 0.893,
+   "A": 0.861,
+   "S": 0.825,
+   "G": 0.876
+  },
+  "rpps": {
+   "F": 0.907,
+   "A": 0.876,
+   "S": 0.838,
+   "G": 0.893
+  }
+ },
+ "taxa_disponibilidade": {
+  "executivo": {
+   "1.1": 0.989,
+   "1.2": 0.988,
+   "1.3": 0.984,
+   "1.4": 0.942,
+   "2.1": 0.772,
+   "2.2": 0.844,
+   "2.3": 0.927,
+   "2.4": 0.942,
+   "2.5": 0.951,
+   "2.6": 0.913,
+   "2.7": 0.795,
+   "2.8": 0.919,
+   "2.9": 0.884,
+   "3.1": 0.923,
+   "3.2": 0.92,
+   "3.3": 0.568,
+   "4.1": 0.921,
+   "4.2": 0.902,
+   "4.3": 0.87,
+   "5.1": 0.645,
+   "5.2": 0.64,
+   "5.3": 0.545,
+   "6.1": 0.813,
+   "6.2": 0.896,
+   "6.3": 0.715,
+   "6.4": 0.671,
+   "6.5": 0.495,
+   "6.6": 0.853,
+   "6.7": 0.783,
+   "7.1": 0.731,
+   "7.2": 0.656,
+   "8.1": 0.866,
+   "8.2": 0.915,
+   "8.3": 0.731,
+   "8.4": 0.756,
+   "8.5": 0.682,
+   "8.6": 0.458,
+   "8.7": 0.601,
+   "9.1": 0.9,
+   "9.2": 0.787,
+   "9.3": 0.654,
+   "9.4": 0.532,
+   "10.1": 0.599,
+   "10.2": 0.523,
+   "10.3": 0.498,
+   "10.4": 0.477,
+   "11.1": 0.797,
+   "11.2": 0.454,
+   "11.3": 0.665,
+   "11.4": 0.574,
+   "11.5": 0.898,
+   "11.6": 0.897,
+   "11.7": 0.3,
+   "11.8": 0.859,
+   "11.9": 0.851,
+   "11.10": 0.856,
+   "12.1": 0.867,
+   "12.2": 0.821,
+   "12.3": 0.91,
+   "12.4": 0.878,
+   "12.5": 0.673,
+   "12.6": 0.669,
+   "12.7": 0.72,
+   "12.8": 0.537,
+   "12.9": 0.538,
+   "13.1": 0.936,
+   "13.2": 0.868,
+   "13.3": 0.923,
+   "13.4": 0.917,
+   "13.5": 0.861,
+   "14.1": 0.836,
+   "14.2": 0.903,
+   "14.3": 0.692,
+   "15.1": 0.555,
+   "15.2": 0.634,
+   "15.3": 0.751,
+   "15.4": 0.629,
+   "15.5": 0.386,
+   "15.6": 0.489,
+   "16.1": 0.472,
+   "16.2": 0.436,
+   "16.3": 0.472,
+   "16.4": 0.491,
+   "17.1": 0.455,
+   "17.2": 0.416,
+   "17.3": 0.41,
+   "18.1": 0.637,
+   "18.2": 0.574,
+   "18.3": 0.283,
+   "18.4": 0.492,
+   "18.5": 0.535,
+   "18.6": 0.472,
+   "19.1": 0.545,
+   "19.2": 0.535,
+   "19.3": 0.509,
+   "19.4": 0.476
+  },
+  "camara": {
+   "1.1": 0.988,
+   "1.2": 0.986,
+   "1.3": 0.979,
+   "1.4": 0.93,
+   "2.1": 0.747,
+   "2.2": 0.796,
+   "2.3": 0.925,
+   "2.4": 0.955,
+   "2.5": 0.96,
+   "2.6": 0.909,
+   "2.7": 0.803,
+   "2.8": 0.887,
+   "2.9": 0.867,
+   "3.1": 0.725,
+   "4.1": 0.894,
+   "4.2": 0.86,
+   "4.3": 0.82,
+   "5.1": 0.665,
+   "5.2": 0.644,
+   "5.3": 0.618,
+   "6.1": 0.765,
+   "6.2": 0.87,
+   "6.3": 0.712,
+   "6.4": 0.66,
+   "6.5": 0.623,
+   "6.6": 0.764,
+   "6.7": 0.736,
+   "7.1": 0.718,
+   "7.2": 0.648,
+   "8.1": 0.794,
+   "8.2": 0.816,
+   "8.3": 0.703,
+   "8.4": 0.744,
+   "8.5": 0.61,
+   "8.6": 0.497,
+   "8.7": 0.608,
+   "9.1": 0.854,
+   "9.2": 0.772,
+   "9.3": 0.612,
+   "9.4": 0.555,
+   "10.1": 0.628,
+   "10.2": 0.607,
+   "10.3": 0.593,
+   "10.4": 0.587,
+   "11.1": 0.699,
+   "11.2": 0.464,
+   "11.3": 0.627,
+   "11.5": 0.841,
+   "11.7": 0.362,
+   "12.1": 0.849,
+   "12.2": 0.822,
+   "12.3": 0.895,
+   "12.4": 0.871,
+   "12.5": 0.595,
+   "12.6": 0.667,
+   "12.7": 0.657,
+   "12.8": 0.566,
+   "12.9": 0.566,
+   "13.1": 0.931,
+   "13.2": 0.863,
+   "13.3": 0.927,
+   "13.4": 0.911,
+   "13.5": 0.888,
+   "14.1": 0.823,
+   "14.2": 0.889,
+   "14.3": 0.653,
+   "15.1": 0.545,
+   "15.2": 0.621,
+   "15.3": 0.582,
+   "15.4": 0.602,
+   "15.5": 0.372,
+   "15.6": 0.474,
+   "20.1": 0.779,
+   "20.2": 0.899,
+   "20.3": 0.758,
+   "20.4": 0.773,
+   "20.5": 0.486,
+   "20.6": 0.816,
+   "20.7": 0.587,
+   "20.8": 0.667,
+   "20.9": 0.832,
+   "20.10": 0.514,
+   "20.11": 0.656
+  },
+  "rpps": {
+   "1.1": 0.989,
+   "1.2": 0.988,
+   "1.3": 0.984,
+   "1.4": 0.942,
+   "2.1": 0.772,
+   "2.2": 0.844,
+   "2.3": 0.927,
+   "2.4": 0.942,
+   "2.5": 0.951,
+   "2.6": 0.913,
+   "2.7": 0.795,
+   "2.8": 0.919,
+   "2.9": 0.884,
+   "3.1": 0.923,
+   "3.2": 0.92,
+   "3.3": 0.568,
+   "4.1": 0.921,
+   "4.2": 0.902,
+   "4.3": 0.87,
+   "5.1": 0.645,
+   "5.2": 0.64,
+   "5.3": 0.545,
+   "6.1": 0.813,
+   "6.2": 0.896,
+   "6.3": 0.715,
+   "6.4": 0.671,
+   "6.5": 0.495,
+   "6.6": 0.853,
+   "6.7": 0.783,
+   "7.1": 0.731,
+   "7.2": 0.656,
+   "8.1": 0.866,
+   "8.2": 0.915,
+   "8.3": 0.731,
+   "8.4": 0.756,
+   "8.5": 0.682,
+   "8.6": 0.458,
+   "8.7": 0.601,
+   "9.1": 0.9,
+   "9.2": 0.787,
+   "9.3": 0.654,
+   "9.4": 0.532,
+   "10.1": 0.599,
+   "10.2": 0.523,
+   "10.3": 0.498,
+   "10.4": 0.477,
+   "11.1": 0.797,
+   "11.2": 0.454,
+   "11.3": 0.665,
+   "11.4": 0.574,
+   "11.5": 0.898,
+   "11.6": 0.897,
+   "11.7": 0.3,
+   "11.8": 0.859,
+   "11.9": 0.851,
+   "11.10": 0.856,
+   "12.1": 0.867,
+   "12.2": 0.821,
+   "12.3": 0.91,
+   "12.4": 0.878,
+   "12.5": 0.673,
+   "12.6": 0.669,
+   "12.7": 0.72,
+   "12.8": 0.537,
+   "12.9": 0.538,
+   "13.1": 0.936,
+   "13.2": 0.868,
+   "13.3": 0.923,
+   "13.4": 0.917,
+   "13.5": 0.861,
+   "14.1": 0.836,
+   "14.2": 0.903,
+   "14.3": 0.692,
+   "15.1": 0.555,
+   "15.2": 0.634,
+   "15.3": 0.751,
+   "15.4": 0.629,
+   "15.5": 0.386,
+   "15.6": 0.489,
+   "16.1": 0.472,
+   "16.2": 0.436,
+   "16.3": 0.472,
+   "16.4": 0.491,
+   "17.1": 0.455,
+   "17.2": 0.416,
+   "17.3": 0.41,
+   "18.1": 0.637,
+   "18.2": 0.574,
+   "18.3": 0.283,
+   "18.4": 0.492,
+   "18.5": 0.535,
+   "18.6": 0.472,
+   "19.1": 0.545,
+   "19.2": 0.535,
+   "19.3": 0.509,
+   "19.4": 0.476
+  }
+ }
+}

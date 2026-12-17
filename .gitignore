@@ -1,0 +1,6 @@
+# ambiente do Python criado pelo 1-instalar.bat
+.venv/
+__pycache__/
+*.pyc
+# relatórios gerados pelas avaliações (dados de clientes)
+relatorios/

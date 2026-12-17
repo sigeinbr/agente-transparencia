@@ -1,0 +1,1096 @@
+"""Robô que encontra o site do órgão, entra no portal da transparência e navega
+pelos menus como uma pessoa, anotando quantos cliques leva até cada informação.
+"""
+import heapq
+import json
+import re
+import time
+from urllib.parse import parse_qs, quote_plus, unquote, urlparse
+
+from avaliacao import carregar_criterios, norm
+
+CONFIG = {
+    "max_paginas": 220,          # páginas abertas no máximo por avaliação
+    "max_paginas_site": 45,
+    "max_paginas_tabela": 6,     # páginas de tabela varridas para achar os exercícios anteriores      # dessas, no máximo quantas fora do portal (site institucional)
+    "max_profundidade": 4,       # cliques a partir da página inicial do site
+    "tempo_max_seg": 1500,       # 20 minutos no máximo
+    "espera_ms": 1500,           # espera depois de abrir cada página (portais em Angular demoram)
+    "timeout_ms": 25000,
+    "args_navegador": [],        # parâmetros extras do Chromium (uso em testes)
+    "navegadores": ["msedge", "chrome", None],  # ordem de preferência (None = navegador interno do Playwright)
+}
+
+EXT_DOCS = (".pdf", ".doc", ".docx", ".xls", ".xlsx", ".csv", ".ods", ".odt", ".zip", ".rar", ".txt", ".xml", ".json")
+HOSTS_IGNORADOS = ("facebook.", "instagram.", "youtube.", "youtu.be", "twitter.", "x.com", "wikipedia.", "linkedin.",
+                   "google.", "tiktok.", "whatsapp.", "jusbrasil.", "ibge.gov.br", "tce", "tcm", "cidade-brasil",
+                   "bing.", "duckduckgo.", "gov.br/pt-br", "mapas.", "waze.", "tripadvisor.")
+TERMOS_NAVEGACAO = ["transparencia", "acesso a informacao", "contas publicas", "financ", "orcament",
+                    "gestao", "prestacao", "publicac", "documentos", "relatorios", "institucional", "servicos",
+                    "consultas", "planejamento", "administracao", "ouvidoria", "legislativo", "previdencia", "atendimento"]
+
+# critérios de atendimento, serviços e legislação que o PNTP aceita em plataformas próprias do órgão fora do portal
+EXTERNOS_SERVICOS = {"2.6", "11.8", "11.9", "11.10", "12.1", "12.2", "12.3", "12.4", "12.5", "12.6", "14.1", "14.2", "14.3",
+                     "15.1", "15.2", "15.3", "15.4", "16.1", "18.1", "18.2", "18.3", "18.4", "18.5", "18.6",
+                     "19.1", "19.2", "19.3", "19.4", "6.6", "6.7", "2.8", "20.2", "20.3", "20.9"}
+
+JS_ABAS = r"""
+async () => {
+  const fora = e => e.closest('header,nav,footer,[role=banner],[role=navigation],.menu,[class*=menu-principal],[class*=navbar],[class*=cookie],[id*=cookie]');
+  const ruim = /imprimir|exportar|baixar|download|pdf|excel|csv|xls|compartilh|fechar|login|entrar|sair|acessibilidade|contraste|fonte|^a ?[+-]$|^[+-]$|libras|whatsapp|facebook|instagram|youtube|anterior|pr[oó]xim|^\d+$|limpar|pesquis|buscar|filtr|cookie|aceitar|rejeitar|concordo|atualizar|enviar|salvar|voltar|ouvir|menu/i;
+  const cands = [...document.querySelectorAll('[role=tab],[data-toggle=tab],[data-toggle=pill],[data-bs-toggle=tab],[data-bs-toggle=pill],.nav-tabs a,.nav-pills a,.tabs a,.tab a,a[href="javascript:;"],a[href="javascript:void(0)"],a[href="javascript:void(0);"],a[href="#"],button:not([type=submit])')]
+    .filter(e => { const t = (e.innerText || e.textContent || '').replace(/\s+/g, ' ').trim();
+                   return t && t.length <= 60 && !ruim.test(t) && !fora(e) && (e.offsetWidth || e.offsetHeight); });
+  const vistos = new Set(); const textos = [];
+  const principal = document.querySelector('main,#conteudo,[role=main]') || document.body;
+  const antes = principal.innerText; let n = 0;
+  for (const e of cands) {
+    const t = (e.innerText || e.textContent).replace(/\s+/g, ' ').trim();
+    if (vistos.has(t)) continue; vistos.add(t);
+    if (++n > 6) break;
+    const url = location.href;
+    try { e.click(); } catch (x) { continue; }
+    await new Promise(r => setTimeout(r, 700));
+    if (location.href !== url) break;
+    const agora = principal.innerText;
+    if (agora !== antes) textos.push('[aba ' + t + '] ' + agora.slice(0, 5000));
+  }
+  return {abas: [...vistos].slice(0, 6), texto: textos.join(' \n ').slice(0, 20000)};
+}
+"""
+
+JS_COLETA = r"""
+() => {
+  const txt = el => ((el.innerText || '').trim() || (el.textContent || '').trim() || el.getAttribute('title') || el.getAttribute('aria-label')
+                     || ((el.querySelector && el.querySelector('img')) ? (el.querySelector('img').getAttribute('alt') || el.querySelector('img').getAttribute('title') || '') : '')
+                     || '').replace(/\s+/g, ' ').trim();
+  const menuDe = a => {  // rótulo do menu suspenso onde o link está (ex.: TRANSPARÊNCIA)
+    const li = a.parentElement && a.parentElement.closest('li');
+    const pai = li && li.parentElement && li.parentElement.closest('li');
+    const primeiro = pai && pai.querySelector('a');
+    return primeiro && primeiro !== a ? txt(primeiro).slice(0, 60) : '';
+  };
+  const links = [...document.querySelectorAll('a[href]')].slice(0, 800).map(a => {
+    const r = a.getBoundingClientRect();
+    let href = a.href;
+    if (typeof href !== 'string') { try { href = new URL(a.getAttribute('href') || '', location.href).href; } catch (e) { href = ''; } }
+    return {href: href, texto: txt(a).slice(0, 160), menu: menuDe(a), visivel: !!(a.offsetWidth || a.offsetHeight || a.getClientRects().length),
+            y: Math.round(r.top + window.scrollY)};
+  });
+  const heads = [...document.querySelectorAll('h1,h2,h3,.breadcrumb,[aria-label*=breadcrumb i]')].slice(0, 4).map(txt).join(' | ').slice(0, 600);
+  const campos = [...document.querySelectorAll('input[type=text],input[type=date],input[type=number],input:not([type]),select')]
+                   .filter(e => (e.offsetWidth || e.offsetHeight) && !e.closest('header,nav,footer,[role=banner],[role=navigation]')).length;
+  const opcoes = [...document.querySelectorAll('select option, mat-option, li[role=option]')].map(o => o.textContent.trim()).join(' ').slice(0, 6000);
+  const botoes = [...document.querySelectorAll('button,a,[role=button],[title],[aria-label]')].slice(0, 1500)
+                   .map(e => txt(e) + ' ' + (e.getAttribute('title') || '') + ' ' + (e.getAttribute('aria-label') || '') + ' ' + (e.getAttribute('href') || ''))
+                   .join(' ').slice(0, 30000);
+  const corpo = (document.body ? document.body.innerText : '').slice(0, 80000);
+  const principal = document.querySelector('main,#conteudo,[role=main]') || document.body;
+  const secoes = [...principal.querySelectorAll('h2,h3')].slice(0, 60).map((h, i) => {
+    let t = '', n = h.nextElementSibling, k = 0;
+    while (n && k < 15 && !/^H[1-3]$/.test(n.tagName)) { t += ' ' + (n.innerText || n.textContent || ''); n = n.nextElementSibling; k++; }
+    if (!t.trim()) {
+      const s = h.closest('section,article');
+      if (s && s !== principal) t = (s.innerText || s.textContent || '').replace(h.innerText || '', '');
+    }
+    const ancora = h.id || (h.closest('section[id],article[id],div[id]') || {}).id || ('secao-' + i);
+    return {titulo: txt(h).slice(0, 140), ancora, texto: t.replace(/\s+/g, ' ').trim().slice(0, 5000)};
+  }).filter(s => s.titulo && s.texto);
+  const h = document.documentElement.outerHTML.toLowerCase();
+  return {
+    titulo: document.title || '', heads, links, campos, opcoes, botoes, corpo, secoes,
+    // só conta como 'exige login' quando o campo de senha está visível e a página quase não tem conteúdo
+    senha: [...document.querySelectorAll('input[type=password]')].some(e => e.offsetWidth || e.offsetHeight)
+           && (document.body ? document.body.innerText.length : 0) < 2500,
+    busca: !!document.querySelector('input[name=s],input[name=q],input[name*=search i],[aria-label*=buscar i],[aria-label*=pesquisar i],[title*=pesquisar i],[title*=buscar i],a[href*="?s="],a[href*="/busca"],a[href*="/pesquisa"],input[type=search],input[name*=busca i],input[name*=pesq i],input[placeholder*=pesquis i],input[placeholder*=busc i],input[aria-label*=pesquis i],input[aria-label*=busca i],[class*=search i] input,[id*=search i] input,[class*=busca i] input'),
+    vlibras: h.includes('vlibras'),
+    contraste: /contrast/.test(h),
+    fonte_html: /(aumentar|diminuir)[-_ ]?(a[-_ ]?|o[-_ ]?)?(fonte|texto|letra)|font[-_]?(size|increase|decrease|plus|minus|maior|menor|up|down)|(increase|decrease)[-_]?font|tamanho[-_]?(da[-_]?|do[-_]?)?(fonte|texto)/.test(h),
+    mapa_html: /mapa[-_ ]do[-_ ]site|sitemap|mapa-site/.test(h),
+    breadcrumb: h.includes('breadcrumb') || /voc[eê] est[aá] aqui/i.test(document.body ? document.body.innerText : ''),
+  };
+}
+"""
+
+JS_FILTRO_BETHA = r"""
+async (precisa) => {
+  const esperar = ms => new Promise(r => setTimeout(r, ms));
+  const b = document.querySelector('button.filtro-button');
+  if (!b) return null;
+  b.click();
+  await esperar(1800);
+  let anos = [...document.querySelectorAll('label[for*="-term-"]')]
+    .filter(l => /^(ano|exerc)/i.test(l.getAttribute('for') || ''))
+    .map(l => (l.innerText || '').trim());
+  b.click();
+  await esperar(500);
+  return anos;
+}
+"""
+
+JS_MENU_BETHA = r"""
+async () => {
+  // Portal padrão da Betha: os itens do menu não têm endereço (navegam por clique).
+  // Clica em cada um, anota para onde foi e volta para a página inicial do portal.
+  // Itens que só abrem um submenu (ex.: #menu-cards) têm os subitens clicados também.
+  const esperar = ms => new Promise(r => setTimeout(r, ms));
+  const inicio = location.href;
+  const rota = h => /#\/[^\/?]+\/.+/.test(h);
+  const txt = a => (a.textContent || '').replace(/\s+/g, ' ').trim();
+  const itens = () => [...document.querySelectorAll('a:not([href])')].filter(a => txt(a) && txt(a).length < 90 && !/^ir para/i.test(txt(a)));
+  const fila = [...new Set(itens().map(txt))].map(t => [t]);
+  const conhecidos = new Set(fila.map(c => c[0]));
+  const vistos = {}, res = [];
+  const minimo = Math.max(1, Math.floor(fila.length / 2));
+  const voltar = async () => {
+    if (location.href === inicio) return;
+    location.href = inicio;
+    for (let k = 0; k < 24 && itens().length < minimo; k++) await esperar(200);
+    await esperar(150);
+  };
+  const clicar = async t => {
+    const el = itens().find(a => txt(a) === t);
+    if (!el) return false;
+    try { el.click(); } catch (e) { return false; }
+    for (let k = 0; k < 8 && !rota(location.href); k++) await esperar(250);
+    await esperar(400);
+    return true;
+  };
+  for (let i = 0; i < fila.length && i < 220; i++) {
+    const caminho = fila[i];
+    await voltar();
+    let ok = true;
+    for (const t of caminho) { if (!(await clicar(t))) { ok = false; break; } if (rota(location.href)) break; }
+    if (!ok) continue;
+    if (rota(location.href)) {
+      if (!vistos[location.href]) {
+        vistos[location.href] = 1;
+        res.push({href: location.href, texto: caminho[caminho.length - 1], menu: 'menu do portal', visivel: true, y: 0});
+      }
+    } else if (caminho.length < 3) {
+      // abriu um submenu na mesma página: enfileira os subitens novos
+      for (const t of [...new Set(itens().map(txt))]) {
+        if (!conhecidos.has(t)) { conhecidos.add(t); fila.push(caminho.concat([t])); }
+      }
+    }
+  }
+  if (location.href !== inicio) location.href = inicio;
+  return res;
+}
+"""
+
+JS_ABRE_MENU_TRANSPARENCIA = r"""
+() => {
+  const a = [...document.querySelectorAll('a,button')].find(e => /transpar[eê]ncia/i.test(e.textContent || '')
+      && (!e.getAttribute('href') || /^(javascript:|#$)/.test(e.getAttribute('href'))));
+  if (!a) return false;
+  a.click();
+  return true;
+}
+"""
+
+JS_MAIS_LINHAS = r"""
+() => {
+  // seleciona a maior opção de "registros por página" (ex.: 20 / 50 / 100)
+  const sel = [...document.querySelectorAll('select')].find(s => s.options.length && [...s.options].every(o => /^\s*\d+\s*$/.test(o.text)));
+  if (!sel) return false;
+  const maior = [...sel.options].reduce((a, o) => (+o.text > +a.text ? o : a));
+  if (sel.value === maior.value) return false;
+  sel.value = maior.value;
+  sel.dispatchEvent(new Event('change', {bubbles: true}));
+  return true;
+}
+"""
+
+JS_PROXIMA_PAGINA = r"""
+() => {
+  // botão "próxima página" da tabela (sem usar a busca)
+  const cands = [...document.querySelectorAll('a, button, li')].filter(e => {
+    const t = (e.innerText || '').trim(), r = ((e.getAttribute('aria-label') || '') + ' ' + (e.getAttribute('title') || '')).toLowerCase();
+    return (/pr[oó]xim|next/.test(r) || /^(›|»|>|pr[oó]xima)$/i.test(t))
+      && !e.disabled && !/disabled/.test(e.className) && !(e.closest('li') && /disabled/.test(e.closest('li').className))
+      && (e.offsetWidth || e.offsetHeight);
+  });
+  if (!cands.length) return false;
+  cands[cands.length - 1].click();
+  return true;
+}
+"""
+
+RE_ATUALIZACAO = re.compile(r"atualiza\w*[^0-9\n]{0,40}?(\d{1,2})/(\d{1,2})/(\d{4})")
+RE_DATA = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b")
+RE_ANO = re.compile(r"\b(20[0-3]\d)\b")
+RE_EXPORTA = re.compile(r"(?<![a-z])(csv|xlsx?|ods|json|xml|txt|planilha|exportar dados|dados abertos)(?![a-z])")
+
+
+
+def _pypdf():
+    """Leitor de PDF; instala sozinho na primeira vez, se faltar."""
+    try:
+        import pypdf
+        return pypdf
+    except ImportError:
+        pass
+    try:
+        import subprocess
+        import sys
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pypdf"], timeout=180, check=False,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        import pypdf
+        return pypdf
+    except Exception:
+        return None
+
+
+def texto_pdf(dados, max_paginas=4):
+    pypdf = _pypdf()
+    if not pypdf:
+        return None
+    import io
+    leitor = pypdf.PdfReader(io.BytesIO(dados))
+    paginas = list(leitor.pages)
+    escolhidas = paginas[:max_paginas] + (paginas[-1:] if len(paginas) > max_paginas else [])
+    return " ".join((p.extract_text() or "") for p in escolhidas)[:20000]
+
+def slug(nome, sep=""):
+    return re.sub(r"[^a-z0-9]+", sep, norm(nome)).strip("-")
+
+
+def host(url):
+    try:
+        return urlparse(url).netloc.lower().replace("www.", "")
+    except Exception:
+        return ""
+
+
+def raiz(url):
+    """Raiz do portal: domínio + identificador do órgão nas plataformas que atendem vários órgãos no mesmo endereço.
+    Ex.: transparencia.betha.cloud#<código>, portal.cr2.co?entidade=placas, transparencia.tetratecnologia.com/pa/placas"""
+    try:
+        u = urlparse(url)
+    except Exception:
+        return ""
+    h = u.netloc.lower().replace("www.", "")
+    frag, path, query = u.fragment, u.path.lower(), parse_qs(u.query)
+    if "betha" in h:
+        m = re.match(r"/?([^/?]+)", frag or "")
+        return h + "#" + m.group(1) if m else h
+    if "entidade" in query:
+        return h + "?entidade=" + norm(query["entidade"][0])
+    m = re.search(r"/entidade/([^/?#]+)", path)
+    if m:
+        return h + "/entidade/" + m.group(1)
+    if "tetratecnologia" in h:
+        partes = [p for p in path.split("/") if p]
+        return h + "/" + "/".join(partes[:2]) if len(partes) >= 2 else h
+    return h
+
+
+def canon(url):
+    u = url.strip()
+    u = re.sub(r"^http://", "https://", u)
+    if "#" in u and not re.search(r"#[/!]", u):
+        u = u.split("#", 1)[0]  # âncoras simples (#, #topo) são a mesma página
+    if u.endswith("/"):
+        u = u[:-1]
+    return u.lower()
+
+
+def eh_documento(url):
+    caminho = urlparse(url).path.lower()
+    return caminho.endswith(EXT_DOCS)
+
+
+class Robo:
+    def __init__(self, cidade, uf, poder, site_informado=None, mostrar=False, log=print):
+        self.cidade, self.uf, self.poder = cidade.strip(), uf.strip().upper(), poder
+        self.site_informado = (site_informado or "").strip()
+        self.mostrar = mostrar
+        self.historico = []
+
+        def registrar(msg):
+            self.historico.append(time.strftime("%H:%M:%S ") + str(msg))
+            log(msg)
+
+        self.log = registrar
+        self.inicio = time.time()
+        self.paginas_abas = 0
+        criterios, _ = carregar_criterios(poder)
+        termos = set(TERMOS_NAVEGACAO)
+        for c in criterios:
+            termos.update(norm(p) for p in c.get("palavras", []))
+        self.termos = sorted(termos)
+
+    # ------------------------------------------------------------ navegador
+    def abrir(self, page, url):
+        t0 = time.time()
+        try:
+            try:
+                resp = page.goto(url, timeout=CONFIG["timeout_ms"], wait_until="domcontentloaded")
+            except Exception as erro:
+                if "chrome-error" not in str(erro) and "interrupted" not in str(erro) and "ERR_CONNECTION" not in str(erro):
+                    raise
+                self.log("  conexão interrompida em %s; tentando de novo..." % url)
+                page.wait_for_timeout(2500)
+                resp = page.goto(url, timeout=CONFIG["timeout_ms"], wait_until="commit")
+                try:
+                    page.wait_for_load_state("domcontentloaded", timeout=CONFIG["timeout_ms"])
+                except Exception:
+                    pass
+            try:
+                page.wait_for_load_state("networkidle", timeout=8000)
+            except Exception:
+                pass
+            page.wait_for_timeout(CONFIG["espera_ms"])
+            if resp is not None and resp.status >= 400:
+                self.log("  %s respondeu com erro %d" % (url, resp.status))
+                return None
+            if "betha" in page.url and "transparencia" in page.url:
+                try:  # consultas da Betha carregam a tabela depois
+                    page.wait_for_function("document.body && /Registros encontrados|atualiza/i.test(document.body.innerText)", timeout=8000)
+                except Exception:
+                    pass
+            info = page.evaluate(JS_COLETA)
+            if len(info.get("links", [])) < 5 and "betha" not in page.url:
+                # página ainda montando (sites lentos ou que reconectam): espera e lê de novo
+                page.wait_for_timeout(5000)
+                try:
+                    page.wait_for_load_state("networkidle", timeout=8000)
+                except Exception:
+                    pass
+                info = page.evaluate(JS_COLETA)
+            info["anos_filtro"] = []
+            info["abas_texto"] = ""
+
+            if "betha" in page.url and "transparencia" in page.url and re.search(r"#/[^/?]+/?(\?.*)?$", page.url):
+                try:
+                    extras = page.evaluate(JS_MENU_BETHA) or []
+                    if extras:
+                        self.log("  menu do portal Betha: %d consultas encontradas clicando nos itens" % len(extras))
+                        info["links"] = info["links"] + extras
+                    # páginas fixas do portal Betha abertas por botões sem link (estatísticas do SIC, LGPD, FAQ)
+                    base_b = page.url.split("?")[0].rstrip("/")
+                    info["links"] = info["links"] + [
+                        {"href": base_b + "/" + sub, "texto": txt_, "menu": "transparencia", "visivel": True, "y": 0}
+                        for sub, txt_ in (("acesso-informacao/estatistica-acesso-informacao", "Estatísticas do acesso à informação"),
+                                          ("lgpd", "LGPD e Governo Digital"), ("perguntas-frequentes", "Perguntas frequentes"))]
+                except Exception as erro:
+                    self.log("  não consegui ler o menu do portal Betha (%s)" % str(erro)[:80])
+            if "betha" in page.url and "transparencia" in page.url:
+                try:
+                    info["anos_filtro"] = page.evaluate(JS_FILTRO_BETHA) or []
+                    ano = int(time.strftime("%Y"))
+                    precisa = [ano - 1, ano - 2, ano - 3]
+                    na_tela = set(RE_ANO.findall(info["corpo"][:30000]))
+                    sem_registros = re.search(r"registros encontrados:? ?0(?!\d)", norm(info["corpo"][:4000]))
+                    if not info["anos_filtro"] and "registros encontrados" in norm(info["corpo"][:3000]) and not sem_registros \
+                            and not all(str(a) in na_tela for a in precisa):
+                        info["anos_filtro"] = [str(a) for a in self.anos_por_varredura(page, page.url, precisa)]
+                except Exception:
+                    pass
+            # abas e botões que só mostram o conteúdo depois do clique (ex.: presenças e votações do vereador, encarregado da LGPD)
+            caminho_pg = urlparse(page.url).path.strip("/")
+            consulta_betha = "betha" in page.url and (re.search(r"/(consulta|consultas|agrupador|incorporacao)/", page.url)
+                                                       or re.search(r"#/[^/?]+/?$", page.url))
+            if not consulta_betha and (caminho_pg or "#/" in page.url) and self.paginas_abas < CONFIG.get("max_paginas_abas", 60):
+                try:
+                    url_antes = page.url
+                    ab = page.evaluate(JS_ABAS) or {}
+                    if ab.get("texto"):
+                        info["abas_texto"] = ab["texto"]
+                        self.paginas_abas += 1
+                    if page.url != url_antes:
+                        page.goto(url_antes, timeout=CONFIG["timeout_ms"], wait_until="domcontentloaded")
+                except Exception:
+                    pass
+            info["url_final"] = page.url
+            info["tempo"] = round(time.time() - t0, 1)
+            return info
+        except Exception as erro:
+            self.log("  não abriu %s (%s)" % (url, str(erro).splitlines()[0][:120]))
+            return None
+
+    def anos_por_varredura(self, page, url, precisa):
+        """Consultas da Betha sem lista de anos no filtro (ex.: RGF, RREO): varre a própria tabela,
+        com o maior número de linhas por página, passando as páginas e lendo os anos das linhas.
+        Não digita nada na busca da consulta (a busca esconderia o resultado)."""
+        achados = set()
+        try:
+            page.goto(url, timeout=CONFIG["timeout_ms"])
+            page.reload(wait_until="domcontentloaded")
+            for _ in range(3):  # a Betha passa por uma página de autenticação e volta
+                try:
+                    page.wait_for_function("document.body && /Registros encontrados/i.test(document.body.innerText)", timeout=8000)
+                    break
+                except Exception:
+                    page.wait_for_timeout(1000)
+            if page.evaluate(JS_MAIS_LINHAS):
+                page.wait_for_timeout(2500)
+            for _ in range(CONFIG["max_paginas_tabela"]):
+                linhas = page.evaluate("[...document.querySelectorAll('table tbody tr')].map(t => t.innerText).join(' ')")
+                achados |= {int(a) for a in RE_ANO.findall(linhas)}
+                if all(a in achados for a in precisa):
+                    break
+                antes = page.evaluate("(document.querySelector('table tbody tr') || {}).innerText || ''")
+                if not page.evaluate(JS_PROXIMA_PAGINA):
+                    break
+                for _ in range(20):  # espera a tabela trocar de página
+                    page.wait_for_timeout(250)
+                    if page.evaluate("(document.querySelector('table tbody tr') || {}).innerText || ''") != antes:
+                        break
+        except Exception as erro:
+            self.log("  varredura da tabela interrompida (%s)" % str(erro)[:80])
+        encontrados = [a for a in precisa if a in achados]
+        self.log("  série histórica pela varredura da tabela: " + (", ".join(map(str, encontrados)) or "nenhum exercício anterior"))
+        return encontrados
+
+    # ------------------------------------------------------------ achar o site
+    def candidatos_padrao(self):
+        s, s2, uf = slug(self.cidade), slug(self.cidade, "-"), self.uf.lower()
+        if self.poder == "executivo":
+            bases = [f"{s}.{uf}.gov.br", f"{s2}.{uf}.gov.br", f"pm{s}.{uf}.gov.br", f"prefeitura{s}.{uf}.gov.br"]
+        elif self.poder == "camara":
+            bases = [f"{s}.{uf}.leg.br", f"{s2}.{uf}.leg.br", f"camara{s}.{uf}.gov.br", f"cm{s}.{uf}.gov.br",
+                     f"cv{s}.{uf}.gov.br", f"camara{s}.{uf}.leg.br"]
+        else:
+            bases = []
+        urls = []
+        for b in bases:
+            urls += [f"https://www.{b}", f"https://{b}"]
+        for b in bases:
+            urls += [f"http://www.{b}"]
+        return urls
+
+    def consulta_busca(self):
+        if self.poder == "executivo":
+            return f"prefeitura municipal de {self.cidade} {self.uf} site oficial"
+        if self.poder == "camara":
+            return f"câmara municipal de {self.cidade} {self.uf} vereadores"
+        return f"instituto de previdência dos servidores municipais {self.cidade} {self.uf} RPPS"
+
+    def buscar_na_web(self, page):
+        consulta = quote_plus(self.consulta_busca())
+        achados = []
+        for url, seletor in ((f"https://html.duckduckgo.com/html/?q={consulta}", "a.result__a"),
+                             (f"https://www.bing.com/search?q={consulta}&setlang=pt-BR", "li.b_algo h2 a")):
+            try:
+                page.goto(url, timeout=CONFIG["timeout_ms"], wait_until="domcontentloaded")
+                page.wait_for_timeout(1200)
+                hrefs = page.eval_on_selector_all(seletor, "els => els.map(e => e.href)")
+            except Exception:
+                hrefs = []
+            for h in hrefs:
+                if "duckduckgo.com/l/" in h:
+                    h = unquote(parse_qs(urlparse(h).query).get("uddg", [h])[0])
+                if any(x in h.lower() for x in HOSTS_IGNORADOS):
+                    continue
+                if h not in achados:
+                    achados.append(h)
+            if achados:
+                break
+        return achados[:8]
+
+    def confere_site(self, info, url):
+        texto = norm(info["titulo"] + " " + info["corpo"][:20000])
+        hst = host(url)
+        cidade_ok = norm(self.cidade) in texto or slug(self.cidade) in hst.replace("-", "")
+        if not cidade_ok:
+            return False
+        if self.poder == "executivo":
+            return "prefeitura" in texto or "municipio" in texto
+        if self.poder == "camara":
+            return "camara" in texto or ".leg.br" in hst or "vereador" in texto
+        return "previd" in texto or "instituto" in texto
+
+    def achar_site(self, page):
+        if self.site_informado:
+            url = self.site_informado if self.site_informado.startswith("http") else "https://" + self.site_informado
+            info = self.abrir(page, url)
+            if info:
+                return url, info, "informado"
+        for url in self.candidatos_padrao():
+            self.log("Testando " + url)
+            info = self.abrir(page, url)
+            if info and self.confere_site(info, info["url_final"]):
+                return info["url_final"], info, "endereço padrão"
+            if info:
+                self.log("  abriu, mas não parece ser o site do órgão: " + (info.get("titulo") or "")[:80])
+        # site registrado na avaliação oficial do PNTP (endereços fora do padrão, ex.: cerrito.sc.gov.br)
+        try:
+            import oficial
+            of = oficial.buscar(self.cidade, self.uf, self.poder)
+        except Exception:
+            of = None
+        if of and of.get("site"):
+            url = of["site"]
+            self.log("Testando o site registrado no PNTP: " + url)
+            info = self.abrir(page, url)
+            if info:
+                return info["url_final"], info, "site registrado no PNTP"
+        self.log("Endereço padrão não funcionou; buscando na internet…")
+        for url in self.buscar_na_web(page):
+            self.log("Testando resultado da busca: " + url)
+            info = self.abrir(page, url)
+            if info and self.confere_site(info, info["url_final"]):
+                return info["url_final"], info, "busca na internet"
+        return None, None, None
+
+    # ------------------------------------------------------------ sinais da página
+    def sinais(self, info):
+        b = norm(info["botoes"] + " " + info["corpo"][:5000])
+        hrefs = " ".join(l["href"].lower() for l in info["links"])
+        return {
+            "busca": info["busca"] or any(re.search(r"busca|pesquis", (l.get("href") or "").lower() + " " + norm(l.get("texto") or ""))
+                                          for l in info["links"] if isinstance(l.get("href"), str)),
+            "redes": bool(re.search(r"(facebook|instagram|youtube|twitter|x)\.com|tiktok\.com", hrefs)),
+            "radar": "radardatransparencia" in hrefs or "radar da transparencia" in b,
+            "acessibilidade": info["vlibras"] or "acessibilidade" in b,
+            "contraste": "contraste" in b or bool(info.get("contraste")),
+            "fonte": bool(re.search(r"(?<![a-z])a\s?\+|aumentar (a )?(fonte|letra|texto)|diminuir (a )?(fonte|letra|texto)|tamanho (da|do) (fonte|texto)", b))
+                     or bool(info.get("fonte_html")),
+            "mapa": "mapa do site" in b or bool(info.get("mapa_html")) or bool(re.search(r"mapa-do-site|sitemap|mapa-site", hrefs)),
+            "breadcrumb": info["breadcrumb"],
+        }
+
+    def nos_de_secoes(self, info, prof, caminho):
+        """Cada seção (título + texto até o próximo título) vira uma evidência própria,
+        avaliada pelo que está escrito nela — como faz um avaliador humano."""
+        secoes = info.get("secoes") or []
+        if len(secoes) < 2:
+            return []
+        nos = []
+        hoje = time.strftime("%Y-%m-%d")
+        for s_ in secoes:
+            texto = s_["texto"]
+            datas = set()
+            for d, m, a in RE_DATA.findall(texto):
+                try:
+                    iso = "%04d-%02d-%02d" % (int(a), int(m), int(d))
+                    time.strptime(iso, "%Y-%m-%d")
+                    if iso != hoje:
+                        datas.add(iso)
+                except ValueError:
+                    pass
+            no = {"url": info["url_final"].split("#")[0] + "#" + s_["ancora"], "tipo": "pagina", "secao": True,
+                  "pagina": info["url_final"].split("#")[0], "prof": prof, "caminho": caminho + [s_["titulo"]],
+                  "texto_link": s_["titulo"], "titulo": s_["titulo"], "rotulo": norm(s_["titulo"]),
+                  "conteudo": norm(texto), "datas": sorted(datas),
+                  "anos": sorted({int(a) for a in RE_ANO.findall(texto)}),
+                  "exporta": bool(RE_EXPORTA.search(norm(texto))), "filtros": 0, "breadcrumb": info["breadcrumb"]}
+            m_ = RE_ATUALIZACAO.search(norm(texto))
+            if m_:
+                no["atualizado_em"] = "%04d-%02d-%02d" % (int(m_.group(3)), int(m_.group(2)), int(m_.group(1)))
+            nos.append(no)
+        return nos
+
+    def resumo_no(self, info, url, prof, caminho, texto_link, tipo="pagina"):
+        no = {"url": url, "tipo": tipo, "prof": prof, "caminho": caminho, "texto_link": texto_link}
+        if tipo == "documento":
+            no["ext"] = urlparse(url).path.rsplit(".", 1)[-1].lower()
+            nome_arq = unquote(urlparse(url).path.rsplit("/", 1)[-1])
+            no["rotulo"] = norm(texto_link + " " + nome_arq.replace("_", " ").replace("-", " "))
+            no["anos"] = sorted({int(a) for a in RE_ANO.findall(texto_link + " " + nome_arq)})
+            return no
+        hoje = time.strftime("%Y-%m-%d")
+        datas = set()
+        for d, m, a in RE_DATA.findall(info["corpo"] + " " + info.get("abas_texto", "")):
+            try:
+                iso = "%04d-%02d-%02d" % (int(a), int(m), int(d))
+                time.strptime(iso, "%Y-%m-%d")
+                if iso != hoje:  # datas geradas pelo sistema no dia da consulta não contam
+                    datas.add(iso)
+            except ValueError:
+                pass
+        textos = info["opcoes"] + " " + info["corpo"][:30000] + " " + info.get("abas_texto", "")[:20000]
+        corpo_n = norm(info["corpo"])
+        m = RE_ATUALIZACAO.search(corpo_n[:5000])
+        if m and "betha" not in url and m.start() > len(corpo_n) - 1500:
+            m = None  # carimbo de atualização do rodapé do site inteiro, não da informação
+        if m:
+            try:
+                no["atualizado_em"] = "%04d-%02d-%02d" % (int(m.group(3)), int(m.group(2)), int(m.group(1)))
+            except ValueError:
+                pass
+        no["anos_filtro"] = sorted({int(a) for a in info.get("anos_filtro", []) if a.isdigit()})
+        caminho_url = re.sub(r"[^a-z0-9]+", " ", urlparse(url).path.lower())
+        no.update({
+            "titulo": info["titulo"], "rotulo": norm(texto_link + " | " + info["titulo"] + " | " + info["heads"] + " | " + caminho_url),
+            "datas": sorted(datas), "anos": sorted({int(a) for a in RE_ANO.findall(textos)}),
+            "exporta": bool(RE_EXPORTA.search(norm(info["botoes"]))),
+            "filtros": info["campos"], "breadcrumb": info["breadcrumb"],
+            "conteudo": norm(info["corpo"][:8000] + (" " + info["abas_texto"][:8000] if info.get("abas_texto") else "")),
+            "rodape": norm(info["corpo"][-3000:]),
+        })
+        # consultas com tabela: quantidade de registros (0 = consulta vazia)
+        mreg = re.search(r"registros encontrados:? ?(\d+)|(\d+) (?:obras?|registros?) localizad", norm(info["corpo"][:20000]))
+        if mreg:
+            no["registros"] = int(mreg.group(1) or mreg.group(2))
+        return no
+
+    def ler_pdfs(self, page, coleta):
+        docs = [n for n in coleta["nos"] if n["tipo"] == "documento" and n.get("ext") == "pdf" and "conteudo" not in n]
+        docs.sort(key=lambda n: n["prof"])
+        lidos = 0
+        for n in docs[:CONFIG.get("max_pdfs", 25)]:
+            if time.time() - self.inicio > CONFIG["tempo_max_seg"]:
+                break
+            try:
+                r = page.request.get(n["url"], timeout=20000)
+                if not r.ok:
+                    continue
+                dados = r.body()
+                if len(dados) > 8 * 1024 * 1024 or not dados.startswith(b"%PDF"):
+                    continue
+                texto = texto_pdf(dados)
+                if texto is None:
+                    self.log("  leitor de PDF indisponível; os PDFs serão avaliados só pelo nome")
+                    return
+                if not texto.strip():
+                    continue  # PDF escaneado (imagem), sem texto
+                hoje = time.strftime("%Y-%m-%d")
+                datas = set()
+                for d, m, a in RE_DATA.findall(texto):
+                    try:
+                        iso = "%04d-%02d-%02d" % (int(a), int(m), int(d))
+                        time.strptime(iso, "%Y-%m-%d")
+                        if iso <= hoje:
+                            datas.add(iso)
+                    except ValueError:
+                        pass
+                n["conteudo"] = norm(texto[:8000])
+                n["datas"] = sorted(datas)
+                n["anos"] = sorted(set(n.get("anos", [])) | {int(a) for a in RE_ANO.findall(texto) if int(a) <= int(hoje[:4])})
+                lidos += 1
+            except Exception:
+                continue
+        if lidos:
+            self.log("PDFs lidos por dentro: %d" % lidos)
+
+    def relevante(self, texto):
+        t = norm(texto)
+        return any(re.search(r"(?<![a-z0-9])" + re.escape(p), t) for p in self.termos)
+
+    # ------------------------------------------------------------ execução
+    def executar(self):
+        coleta = {"cidade": self.cidade, "uf": self.uf, "poder": self.poder, "site": {"ok": False},
+                  "portal": {}, "nos": [], "avisos": []}
+        self._com_navegador(lambda page: self._executar(page, coleta))
+        coleta["duracao_seg"] = round(time.time() - self.inicio)
+        coleta["andamento"] = self.historico[-400:]
+        return coleta
+
+    def reconferir(self, coleta_antiga, alvos):
+        """Confere de novo só as pendências de uma avaliação salva.
+        alvos: {criterio: {"urls": [...], "palavras": [...]}} — abre as evidências antigas, os links oficiais
+        e os links novos do site/portal que tenham as palavras desses critérios."""
+        import copy
+        coleta = copy.deepcopy(coleta_antiga)
+        coleta["andamento"] = []
+        coleta["avisos"] = [a for a in coleta.get("avisos", []) if "limite de páginas" not in a]
+
+        def trabalho(page):
+            por_url = {}
+            for n in coleta["nos"]:
+                por_url.setdefault(canon(n["url"]), []).append(n)
+            fila = []
+            for cid, alvo in alvos.items():
+                for u in alvo.get("urls", []):
+                    if u and u.startswith("http") and u not in [f[0] for f in fila]:
+                        fila.append((u, cid))
+            palavras = sorted({norm(p_) for a in alvos.values() for p_ in a.get("palavras", []) if len(p_) >= 5})
+            # páginas de entrada: site e portal, para achar o que foi publicado depois da última avaliação
+            for u in [coleta.get("site", {}).get("url"), coleta.get("portal", {}).get("url")]:
+                if not u:
+                    continue
+                info = self.abrir(page, u)
+                if not info:
+                    continue
+                for lk in info.get("links", []):
+                    href, texto = lk.get("href"), norm(lk.get("texto") or "")
+                    if isinstance(href, str) and href.startswith("http") and any(
+                            re.search(r"(?<![a-z0-9])" + re.escape(p_), texto) for p_ in palavras):
+                        if canon(href) not in por_url and href not in [f[0] for f in fila]:
+                            fila.append((href, None))
+            self.log("Conferindo %d páginas ligadas a %d pendências…" % (len(fila[:60]), len(alvos)))
+            for url, cid in fila[:60]:
+                antigos = por_url.get(canon(url), [])
+                base = antigos[0] if antigos else {"prof": 2, "caminho": ["conferência das pendências"], "texto_link": ""}
+                if eh_documento(url):
+                    continue
+                info = self.abrir(page, url)
+                if not info:
+                    for n in antigos:  # a página saiu do ar
+                        n["fora_do_ar"] = True
+                    continue
+                novo = self.resumo_no(info, url, base["prof"], base.get("caminho", []), base.get("texto_link") or info["titulo"])
+                for k in ("criterio_oficial", "criterios_oficiais", "servico_externo", "raiz", "raiz_ok"):
+                    if k in base:
+                        novo[k] = base[k]
+                if "raiz_ok" not in novo:
+                    base_site = host(coleta.get("site", {}).get("url") or "")
+                    r_, h_ = raiz(url), host(url)
+                    novo["raiz"] = r_
+                    novo["raiz_ok"] = r_ in coleta.get("raizes", []) or h_ == base_site or \
+                        (bool(base_site) and h_.endswith("." + base_site) and r_ == h_)
+                coleta["nos"] = [n for n in coleta["nos"] if canon(n["url"]) != canon(url)] + [novo]
+                self.log("  conferido: %s" % (base.get("texto_link") or info["titulo"] or url)[:90])
+
+        self._com_navegador(trabalho)
+        coleta["reconferencia"] = {"data": time.strftime("%Y-%m-%d"), "criterios": sorted(alvos)}
+        coleta["duracao_seg"] = round(time.time() - self.inicio)
+        coleta["andamento"] = self.historico[-400:]
+        return coleta
+
+    def _com_navegador(self, trabalho):
+        from playwright.sync_api import sync_playwright
+
+        with sync_playwright() as p:
+            nav = None
+            # 1º: o Microsoft Edge instalado no Windows (navegador comum, atualizado, aceito pelos sites)
+            # 2º: o Chrome instalado; 3º: o navegador interno do Playwright
+            for canal in CONFIG["navegadores"]:
+                try:
+                    nav = p.chromium.launch(channel=canal, headless=not self.mostrar, args=CONFIG["args_navegador"]) if canal \
+                        else p.chromium.launch(headless=not self.mostrar, args=CONFIG["args_navegador"])
+                    self.log("Navegador do robô: %s %s" % (canal or "Chromium (interno)", nav.version))
+                    break
+                except Exception:
+                    continue
+            versao = (nav.version or "150").split(".")[0]
+            agente = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                      "Chrome/%s.0.0.0 Safari/537.36 Edg/%s.0.0.0" % (versao, versao))
+            ctx = nav.new_context(locale="pt-BR", viewport={"width": 1366, "height": 900}, ignore_https_errors=True,
+                                  user_agent=agente, extra_http_headers={"Accept-Language": "pt-BR,pt;q=0.9"})
+            page = ctx.new_page()
+            try:
+                trabalho(page)
+            finally:
+                ctx.close()
+                nav.close()
+
+    def _executar(self, page, coleta):
+        self.log(f"Procurando o site: {self.cidade}/{self.uf} ({self.poder})")
+        url_site, home, como = self.achar_site(page)
+        if not url_site:
+            coleta["avisos"].append("Site oficial não encontrado. Informe o endereço no campo opcional e tente de novo.")
+            self.log("Site não encontrado.")
+            return
+        self.log(f"Site encontrado ({como}): {url_site}")
+        coleta["site"] = {"ok": True, "url": url_site, "como": como, "tempo": home["tempo"]}
+        coleta["orgao"] = home["titulo"][:120]
+        coleta["home"] = {"sinais": self.sinais(home)}
+        coleta["nos"].append(self.resumo_no(home, url_site, 0, [], "Página inicial"))
+
+        # link do portal da transparência na página inicial
+        def volta_para_inicio(href):
+            return isinstance(href, str) and canon(href) in (canon(url_site), canon(home.get("url_final", url_site)))
+
+        def links_transparencia(h):
+            return [l for l in h["links"] if isinstance(l.get("href"), str) and l["href"].startswith("http")
+                    and "transparencia" in norm(l["texto"] + " " + l["href"]) and not volta_para_inicio(l["href"])
+                    and "radar" not in norm(l["texto"] + " " + l["href"])]
+
+        if not any("transparencia" in norm(l.get("menu", "")) for l in home["links"]):
+            try:  # menu "Transparência" que só carrega as opções depois do clique
+                if page.evaluate(JS_ABRE_MENU_TRANSPARENCIA):
+                    page.wait_for_timeout(2500)
+                    antes = {l.get("href") for l in home["links"]}
+                    depois = page.evaluate(JS_COLETA)["links"]
+                    novos = [dict(l, menu="Transparência") for l in depois
+                             if l.get("href") not in antes and isinstance(l.get("href"), str) and l["href"].startswith("http")]
+                    if novos:
+                        self.log("Menu Transparência aberto com clique: %d opções" % len(novos))
+                        home["links"] = home["links"] + novos
+            except Exception:
+                pass
+
+        links_transp = [l for l in home["links"] if isinstance(l.get("href"), str) and l["href"].startswith("http")
+                        and "transparencia" in norm(l["texto"] + " " + l["href"]) and not volta_para_inicio(l["href"])
+                        and "radar" not in norm(l["texto"] + " " + l["href"])]
+        def raiz_betha(href):  # página inicial do portal Betha (e não uma consulta específica)
+            return bool(re.search(r"betha\.cloud/?#/[^/?]+/?$", href))
+
+        links_transp.sort(key=lambda l: (not l["visivel"], "portal" not in norm(l["texto"]) and not raiz_betha(l["href"]),
+                                         "transparencia" not in norm(l["texto"]) and not raiz_betha(l["href"]), l["y"]))
+        menu_transp = [l for l in home["links"] if "transparencia" in norm(l.get("menu", ""))]
+        portal = coleta["portal"]
+        if menu_transp and not any("portal" in norm(l["texto"]) or raiz_betha(l["href"]) for l in links_transp[:1]):
+            # o portal é um menu suspenso "Transparência" na própria página inicial
+            portal.update(link_na_capa=True, link_texto=menu_transp[0]["menu"] + " (menu)", link_no_topo=True, menu=True,
+                          url=url_site, tempo=home["tempo"], cliques=0, login=home["senha"],
+                          betha=any("betha" in (l.get("href") or "") for l in menu_transp), sinais=self.sinais(home))
+            self.log('Portal da transparência: menu "%s" com %d opções na página inicial' % (menu_transp[0]["menu"], len(menu_transp)))
+        elif links_transp:
+            lk = links_transp[0]
+            portal.update(link_na_capa=lk["visivel"] or bool(lk.get("menu")),  # item de menu suspenso também está na capa
+                           link_texto=lk["texto"] or lk["href"], link_no_topo=lk["y"] < 900,
+                          alvo=lk["href"])
+            self.log(f'Link do portal na página inicial: "{portal["link_texto"]}"')
+        else:
+            self.log("Não achei link de transparência na página inicial; vou procurar navegando.")
+            if len(home.get("links", [])) < 10:
+                aviso = ("O site oficial abriu quase vazio para o robô (%d links) — provável proteção contra robôs. "
+                         "A nota abaixo NÃO representa o portal: rode de novo marcando 'Mostrar o navegador' "
+                         "ou informe o endereço do portal da transparência no campo opcional." % len(home.get("links", [])))
+                self.log(aviso)
+                coleta.setdefault("avisos", []).append(aviso)
+                coleta["site_bloqueado"] = True
+
+        base_site = host(url_site)
+        raizes = {raiz(url_site)}
+        if portal.get("alvo"):
+            raizes.add(raiz(portal["alvo"]))
+        fora_da_raiz = coleta.setdefault("fora_da_raiz", [])
+
+        def raiz_aceita(url):
+            r_ = raiz(url)
+            if r_ in raizes:
+                return True
+            h_ = host(url)
+            # subdomínios do próprio site (ex.: esic.cidade.uf.gov.br), mas não plataformas multi-órgão
+            return h_ == base_site or (h_.endswith("." + base_site) and r_ == h_)
+
+        # navegação em largura: sempre abre primeiro o que está a menos cliques
+        fila, seq = [], 0
+        visitados = {canon(url_site)}
+        docs_vistos = set()
+
+        links_do_portal = set()
+
+        def dentro_portal(url):
+            if canon(url) in links_do_portal:
+                return True
+            hst = host(url)
+            if "betha" in hst and "transparencia" in hst:
+                return True
+            if not portal.get("url") or portal.get("menu"):
+                return False
+            if host(portal["url"]) != host(url_site):
+                return host(url) == host(portal["url"])
+            base = canon(portal["url"]).split("?")[0].split("#")[0]
+            base = re.sub(r"/(index|default|inicio|home)[^/]*$", "", base)
+            return canon(url).startswith(base)
+
+        def enfileirar(info, prof, caminho, origem_portal=False):
+            nonlocal seq
+            for l in info["links"]:
+                href = l.get("href")
+                if not isinstance(href, str) or not href.startswith("http") or any(x in href.lower() for x in ("mailto:", "javascript:", "tel:")):
+                    continue
+                texto = l.get("texto") or ""
+                # detalhes de registros, avaliação e impressão não são menus
+                if "/detalhe/" in href or re.search(r"ver detalhamento|avalie (este|nosso) portal|imprimir|ir para o|alternativas$", norm(texto)) \
+                        or re.search(r"betha\.cloud/?#/?$", href):
+                    continue
+                # notícias e chamadas longas não são menus
+                if len(texto) > 90 or re.match(r"^\s*\d{1,2}/\d{1,2}/\d{2,4}", texto) or len(texto.split()) >= 10:
+                    continue  # manchetes de notícia não são menus
+                if re.search(r"/noticia|/imprensa/noticias|/news/", href.lower()) or re.search(r"betha\.cloud/?#(?!/)", href):
+                    continue  # notícias e âncoras internas do portal Betha (#card-consulta, #menu-cards)
+                mapa_site = prof == 0 and re.match(r"mapa do site|mapa do portal|sitemap", norm(texto)) and not dentro_portal(href)
+                if mapa_site and canon(href) not in visitados:
+                    seq += 1
+                    heapq.heappush(fila, (prof + 1, 0, seq, href, caminho + [texto], texto))
+                    continue
+                if eh_documento(href):
+                    if canon(href) not in docs_vistos and (self.relevante(texto) or self.relevante(unquote(href).replace("-", " ").replace("_", " "))):
+                        docs_vistos.add(canon(href))
+                        coleta["nos"].append(self.resumo_no(None, href, prof + 1, caminho + [texto], texto, "documento"))
+                    continue
+                hst = host(href)
+                # portal Betha do próprio órgão: aceito quando é linkado pelo site ou pelo portal, e só um código de órgão
+                if "betha" in hst and "transparencia" in hst and raiz(href) not in raizes \
+                        and not any(r_.startswith(hst) for r_ in raizes) and (prof <= 1 or origem_portal):
+                    raizes.add(raiz(href))
+                    self.log("Raiz do portal Betha do órgão: " + raiz(href))
+                e_portal = portal.get("alvo") and canon(href) == canon(portal["alvo"])
+                if not raiz_aceita(href) and not e_portal:
+                    if raiz(href) not in [x["raiz"] for x in fora_da_raiz] and not any(x in hst for x in HOSTS_IGNORADOS) \
+                            and self.relevante(texto):
+                        fora_da_raiz.append({"raiz": raiz(href), "url": href, "texto": texto[:80]})
+                    # serviços externos (Fala.BR, e-SIC de terceiros) ficam anotados, sem visitar; só valem para canais de atendimento
+                    if self.relevante(texto) and not any(x in hst for x in HOSTS_IGNORADOS) and canon(href) not in docs_vistos:
+                        docs_vistos.add(canon(href))
+                        no_link = self.resumo_no(None, href, prof + 1, caminho + [texto], texto, "documento")
+                        no_link.update(tipo="link", ext="")
+                        coleta["nos"].append(no_link)
+                    if self.relevante(texto) and not any(x in hst for x in HOSTS_IGNORADOS) and canon(href) not in docs_vistos:
+                        docs_vistos.add(canon(href))
+                        no_link = self.resumo_no(None, href, prof + 1, caminho + [texto], texto, "documento")
+                        no_link.update(tipo="link", ext="")
+                        coleta["nos"].append(no_link)
+                    continue
+                if any(x in hst for x in HOSTS_IGNORADOS):
+                    continue
+                # no site institucional só seguimos menus relevantes; dentro do portal, seguimos tudo
+                no_portal = dentro_portal(href) or (origem_portal and self.relevante(texto)) \
+                    or "transparencia" in norm(l.get("menu", ""))
+                if not (e_portal or no_portal or self.relevante(texto)):
+                    continue
+                if canon(href) in visitados:
+                    continue
+                if no_portal:
+                    links_do_portal.add(canon(href))  # link oferecido pelo próprio portal
+                prioridade = 0 if (e_portal or no_portal) else 1
+                seq += 1
+                heapq.heappush(fila, (prof + 1, prioridade, seq, href, caminho + [texto or href], texto))
+
+        enfileirar(home, 0, [])
+        paginas = 1
+        paginas_site = 1
+        while fila:
+            if paginas >= CONFIG["max_paginas"] or time.time() - self.inicio > CONFIG["tempo_max_seg"]:
+                coleta["avisos"].append("A navegação parou no limite de páginas/tempo; parte do portal pode não ter sido vista.")
+                break
+            prof, _, _, url, caminho, texto = heapq.heappop(fila)
+            if canon(url) in visitados or prof > CONFIG["max_profundidade"]:
+                continue
+            fora_do_portal = portal.get("url") and not dentro_portal(url) and not (
+                portal.get("alvo") and canon(url) == canon(portal["alvo"]))
+            if fora_do_portal or not portal.get("url"):
+                if paginas_site >= CONFIG["max_paginas_site"] and portal.get("url"):
+                    continue
+                paginas_site += 1
+            visitados.add(canon(url))
+            self.log(f"[{prof} clique(s)] {' › '.join(caminho)[-140:]}")
+            info = self.abrir(page, url)
+            paginas += 1
+            if not info:
+                continue
+            visitados.add(canon(info["url_final"]))
+            no = self.resumo_no(info, info["url_final"], prof, caminho, texto)
+            coleta["nos"].append(no)
+            coleta["nos"].extend(self.nos_de_secoes(info, prof, caminho))
+
+            # primeira página do portal da transparência
+            e_portal = (portal.get("alvo") and canon(url) == canon(portal["alvo"])) or \
+                       (not portal.get("url") and "transparencia" in norm(texto) and prof <= 2)
+            if e_portal and not portal.get("url"):
+                portal.update(url=info["url_final"], tempo=info["tempo"], cliques=prof, login=info["senha"],
+                              betha="betha" in info["url_final"].lower() or "betha" in norm(info["corpo"][-3000:] + info["botoes"][-3000:]),
+                              sinais=self.sinais(info))
+                raizes.add(raiz(info["url_final"]))
+                self.log(f"Portal da transparência: {info['url_final']} (raiz: {raiz(info['url_final'])})")
+                if info["senha"]:
+                    coleta["avisos"].append("O portal pediu login: portais com login não são avaliados pela ATRICON.")
+            if prof < CONFIG["max_profundidade"]:
+                enfileirar(info, prof, caminho, origem_portal=bool(e_portal) or (bool(portal.get("url")) and dentro_portal(url)))
+
+        # confere as evidências da avaliação oficial do PNTP que a navegação não alcançou
+        try:
+            import oficial
+            of = oficial.buscar(self.cidade, self.uf, self.poder)
+        except Exception:
+            of = None
+        if of:
+            todos = [(cid, lk) for cid, lk in of["links"].items() if lk.startswith("http") and "D" in of["criterios"].get(cid, "")]
+            coleta["raizes_oficiais"] = sorted({raiz(lk) for _, lk in todos})
+            # serviços próprios do órgão em outra plataforma (saúde, matrícula, ouvidoria, leis municipais):
+            # valem para os critérios de atendimento/legislação quando o endereço é do próprio município
+            apelidos = {slug(self.cidade)}
+            rotulo_site = host(url_site).split(".")[0] if url_site else ""
+            if len(rotulo_site) >= 5 and rotulo_site not in ("prefeitura", "camara", "portal"):
+                apelidos.add(re.sub(r"^(pm|cm|camara|prefeitura)", "", rotulo_site) or rotulo_site)
+            apelidos.discard("")
+            def servico_do_orgao(cid, lk):
+                limpo = re.sub(r"[^a-z0-9]", "", lk.lower())
+                return cid in EXTERNOS_SERVICOS and any(a in limpo for a in apelidos) and "transparencia" not in host(lk)
+            outra_raiz = [(cid, lk) for cid, lk in todos if not raiz_aceita(lk) and not servico_do_orgao(cid, lk)]
+            if outra_raiz:
+                self.log("A avaliação oficial usou %d evidências em outra raiz (%s); elas não serão contadas."
+                         % (len(outra_raiz), ", ".join(sorted({raiz(lk) for _, lk in outra_raiz}))[:200]))
+            coleta["oficial_outra_raiz"] = [{"criterio": c_, "url": l_} for c_, l_ in outra_raiz]
+            # páginas oficiais que a navegação já abriu: marca o critério nelas
+            por_url = {}
+            for n_ in coleta["nos"]:
+                por_url.setdefault(canon(n_["url"]), []).append(n_)
+            for cid, lk in todos:
+                for n_ in por_url.get(canon(lk), []):
+                    n_.setdefault("criterios_oficiais", [])
+                    if cid not in n_["criterios_oficiais"]:
+                        n_["criterios_oficiais"].append(cid)
+            pendentes = [(cid, lk) for cid, lk in todos if (raiz_aceita(lk) or servico_do_orgao(cid, lk))
+                         and canon(lk) not in visitados and canon(lk) not in por_url]
+            if pendentes:
+                self.log(f"Conferindo {len(pendentes)} evidências da avaliação oficial do PNTP {of['ciclo']}...")
+            for cid, lk in pendentes[:60]:
+                if time.time() - self.inicio > CONFIG["tempo_max_seg"] + 300:
+                    break
+                if eh_documento(lk):
+                    no = self.resumo_no(None, lk, 9, ["link da avaliação oficial"], "link oficial " + cid, "documento")
+                else:
+                    info = self.abrir(page, lk)
+                    paginas += 1
+                    if not info:
+                        if servico_do_orgao(cid, lk):
+                            # sites de legislação e serviços costumam bloquear robôs: fica anotado o link para conferência
+                            no = self.resumo_no(None, lk, 9, ["link da avaliação oficial"], "link oficial " + cid, "documento")
+                            no.update(tipo="link", ext="", criterio_oficial=cid, servico_externo=True)
+                            coleta["nos"].append(no)
+                            self.log(f"  {cid}: o site {host(lk)} bloqueou o robô; link anotado para conferência")
+                            continue
+                        self.log(f"  {cid}: link oficial não abre mais")
+                        continue
+                    no = self.resumo_no(info, info["url_final"], 9, ["link da avaliação oficial"], "link oficial " + cid)
+                no["criterio_oficial"] = cid
+                no["servico_externo"] = not raiz_aceita(lk)
+                coleta["nos"].append(no)
+
+        # memória do órgão: onde cada informação estava na última avaliação, ou onde a equipe indicou
+        try:
+            import aprendizado
+            memoria = aprendizado.memoria_orgao(aprendizado.chave_orgao(self.cidade, self.uf, self.poder))
+        except Exception:
+            memoria = {}
+        if memoria:
+            por_url_m = {}
+            for n_ in coleta["nos"]:
+                por_url_m.setdefault(canon(n_["url"]), []).append(n_)
+            abrir_m = []
+            for cid, m in memoria.items():
+                campo = "criterios_equipe" if m.get("fonte") == "equipe" else "criterios_memoria"
+                ja = por_url_m.get(canon(m.get("url") or ""), [])
+                for n_ in ja:
+                    n_.setdefault(campo, [])
+                    if cid not in n_[campo]:
+                        n_[campo].append(cid)
+                if not ja and m.get("url") and (m.get("fonte") == "equipe" or raiz_aceita(m["url"])):
+                    abrir_m.append((cid, m, campo))
+            self.log("Memória do órgão: %d informações já localizadas antes; conferindo %d endereços que a navegação não abriu."
+                     % (len(memoria), len(abrir_m)))
+            for cid, m, campo in abrir_m[:40]:
+                if time.time() - self.inicio > CONFIG["tempo_max_seg"] + 400:
+                    break
+                url_m = m["url"]
+                if eh_documento(url_m):
+                    no = self.resumo_no(None, url_m, 9, ["memória do órgão"], m.get("frase") or ("memória " + cid), "documento")
+                else:
+                    info = self.abrir(page, url_m)
+                    paginas += 1
+                    if not info:
+                        self.log(f"  {cid}: o endereço guardado saiu do ar ({url_m[:80]})")
+                        continue
+                    no = self.resumo_no(info, info["url_final"], 9, ["memória do órgão"], m.get("frase") or info["titulo"])
+                no[campo] = [cid]
+                coleta["nos"].append(no)
+
+        # lê o texto dos PDFs encontrados (data, exercício, número da norma), até o limite
+        self.ler_pdfs(page, coleta)
+
+        coleta["raizes"] = sorted(raizes)
+        for n_ in coleta["nos"]:
+            n_["raiz"] = raiz(n_["url"])
+            n_["raiz_ok"] = (n_["tipo"] == "documento" and not n_.get("criterio_oficial")) or raiz_aceita(n_["url"])
+        coleta["paginas_visitadas"] = paginas
+        self.log(f"Navegação concluída: {paginas} páginas abertas, {len([n for n in coleta['nos'] if n['tipo'] == 'documento'])} documentos anotados.")
+
+
+if __name__ == "__main__":
+    import sys
+    from avaliacao import avaliar, gerar_html
+    cidade, uf, poder = sys.argv[1], sys.argv[2], sys.argv[3]
+    coleta = Robo(cidade, uf, poder, mostrar=True).executar()
+    res = avaliar(coleta)
+    with open("teste.html", "w", encoding="utf-8") as f:
+        f.write(gerar_html(res))
+    print(json.dumps({"indice": res["indice"], "nivel": res["nivel"]}, ensure_ascii=False))

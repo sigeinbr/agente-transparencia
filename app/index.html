@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Avaliador de Transparência — piloto</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;margin:0;background:#f4f5f7;color:#222}
+.pg{max-width:980px;margin:0 auto;padding:24px}
+header{background:#1d3557;color:#fff;padding:18px 24px;border-radius:10px}
+header h1{margin:0;font-size:22px} header p{margin:4px 0 0;opacity:.85}
+section{background:#fff;border-radius:10px;padding:18px 22px;margin:16px 0;box-shadow:0 1px 3px #0002}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input[type=text],select{width:100%;padding:9px;font-size:15px;border:1px solid #bbb;border-radius:6px;box-sizing:border-box}
+.linha{display:flex;gap:16px} .linha>div{flex:1}
+button{margin-top:16px;background:#e63946;color:#fff;border:0;padding:11px 26px;font-size:16px;border-radius:6px;cursor:pointer}
+button:disabled{background:#999;cursor:wait}
+#log{background:#10161f;color:#cfe3ff;font-family:Consolas,monospace;font-size:12px;padding:12px;border-radius:6px;height:260px;overflow:auto;white-space:pre-wrap}
+.res{font-size:18px;margin:10px 0} a{color:#1d3557}
+small{color:#666} li{margin:4px 0}
+#anteriores{list-style:none;padding:0;margin:0}
+ul.apr{list-style:none;padding:0;margin:0}
+ul.apr li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 8px;border-bottom:1px solid #eee;margin:0;font-size:14px}
+ul.apr .q{color:#666;font-size:12px}
+.tagp{display:inline-block;font-size:11px;padding:1px 7px;border-radius:9px;color:#fff;margin-right:6px}
+.tagp.palavras{background:#2e7d32} .tagp.excluir{background:#c62828}
+li.rel{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 8px;border-bottom:1px solid #eee;margin:0}
+li.rel:hover{background:#f6f8fb}
+.rel-acoes{display:flex;gap:6px;flex-shrink:0}
+.ico{position:relative;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;margin:0;border:1px solid #d5dbe5;border-radius:6px;background:#fff;color:#1d3557;cursor:pointer}
+.ico:hover{background:#1d3557;color:#fff;border-color:#1d3557}
+.ico[data-dica]:hover::after,.ico[data-dica]:focus-visible::after{content:attr(data-dica);position:absolute;bottom:calc(100% + 8px);right:0;background:#222;color:#fff;font-size:12px;font-weight:400;white-space:nowrap;padding:5px 9px;border-radius:5px;z-index:10;pointer-events:none}
+.ico[data-dica]:hover::before,.ico[data-dica]:focus-visible::before{content:"";position:absolute;bottom:calc(100% + 3px);right:11px;border:5px solid transparent;border-top-color:#222;z-index:10}
+button.sec{background:#fff;color:#1d3557;border:1px solid #1d3557;margin-left:8px}
+#fila{margin-top:12px} .chip{display:inline-block;background:#eef2f7;border-radius:14px;padding:4px 10px;margin:3px;font-size:13px}
+.chip b{cursor:pointer;color:#c62828;margin-left:6px}
+#lista_lote{font-size:13px;margin-bottom:8px} #lista_lote div{padding:3px 0;border-bottom:1px solid #f0f0f0}
+</style></head><body><div class="pg">
+<header><h1>Avaliador de Transparência</h1><p>Critérios da Cartilha PNTP 2026 (ATRICON) · facilidade de acesso · regra dos 3 cliques — versão piloto</p></header>
+
+<section>
+  <div class="linha">
+    <div><label for="mun">Cidade</label>
+      <input type="text" id="mun" list="lista" placeholder="Carregando municípios…" autocomplete="off">
+      <datalist id="lista"></datalist><small>Comece a digitar e escolha na lista (Cidade/UF).</small></div>
+    <div style="max-width:260px"><label for="poder">Poder</label>
+      <select id="poder"><option value="executivo">Executivo (Prefeitura)</option><option value="camara">Câmara Municipal</option><option value="rpps">RPPS (Previdência)</option></select></div>
+  </div>
+  <label for="site">Endereço do site (opcional)</label>
+  <input type="text" id="site" placeholder="Só se o robô não encontrar sozinho. Ex.: www.cidade.sc.gov.br">
+  <label style="font-weight:400"><input type="checkbox" id="mostrar"> Mostrar o navegador enquanto o robô trabalha</label>
+  <button id="btn">Avaliar</button>
+  <button id="btn_add" class="sec" title="Para avaliar vários órgãos em sequência">+ Adicionar à fila</button>
+  <div id="fila"></div>
+</section>
+
+<section id="andamento" style="display:none">
+  <h2 style="margin-top:0">Andamento</h2>
+  <div id="lista_lote"></div>
+  <div id="log"></div>
+  <div class="res" id="res"></div>
+</section>
+
+<section><h2 style="margin-top:0">Relatórios anteriores</h2><ul id="anteriores"><li><small>Nenhum ainda.</small></li></ul></section>
+
+<section id="sec_aprendizado"><h2 style="margin-top:0">Aprendizado</h2>
+  <p id="apr_resumo"><small>Carregando…</small></p>
+  <h3 style="font-size:15px;margin:14px 0 6px">Regras propostas <small>(precisam da sua aprovação para valer)</small></h3>
+  <ul id="apr_propostas" class="apr"></ul>
+  <h3 style="font-size:15px;margin:14px 0 6px">Regras aprovadas</h3>
+  <ul id="apr_aprovadas" class="apr"></ul>
+</section>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+fetch('/api/municipios').then(r => r.json()).then(l => {
+  if (!Array.isArray(l)) throw new Error(l.erro || 'falha');
+  $('lista').innerHTML = l.map(m => '<option value="' + m + '">').join('');
+  $('mun').placeholder = 'Ex.: Criciúma/SC';
+}).catch(() => { $('mun').placeholder = 'Digite no formato Cidade/UF (lista do IBGE indisponível)'; });
+
+const ICONES = {
+  doc: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h6"/></svg>',
+  refazer: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>',
+  pendencias: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6a1 1 0 0 1 1 1v1H8V5a1 1 0 0 1 1-1z"/><path d="M16 5h2a2 2 0 0 1 2 2v5"/><path d="M8 5H6a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h6"/><path d="M8 12l2 2 3-3"/><circle cx="17.5" cy="17.5" r="3"/><path d="M20 20l2 2"/></svg>',
+  planilha: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg>',
+};
+const NOME_PODER = {executivo: 'Prefeitura', camara: 'Câmara', rpps: 'RPPS'};
+
+function nomeRelatorio(a) {
+  // 2026-12-17_pinheiral-rj_executivo.html -> "Pinheiral/RJ – Prefeitura", "17/12/2026"
+  const m = a.match(/^(\d{4})-(\d{2})-(\d{2})_(.+)-([a-z]{2})_(executivo|camara|rpps)\.html$/);
+  const l = a.match(/^(\d{4})-(\d{2})-(\d{2})_(\d{2})(\d{2})_lote\.csv$/);
+  if (l) return {titulo: 'Planilha da fila de avaliações', data: l[3] + '/' + l[2] + '/' + l[1] + ' ' + l[4] + ':' + l[5]};
+  if (!m) return {titulo: a.replace(/\.(html|csv)$/, '').replace(/_/g, ' '), data: ''};
+  const cidade = m[4].split('-').map(p => p.length > 2 ? p[0].toUpperCase() + p.slice(1) : p).join(' ');
+  return {titulo: cidade + '/' + m[5].toUpperCase() + ' – ' + NOME_PODER[m[6]], data: m[3] + '/' + m[2] + '/' + m[1], poder: m[6]};
+}
+
+const ICO_APROVAR = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>';
+const ICO_IGNORAR = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const ICO_DESFAZER = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>';
+function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c])); }
+
+async function aprendizado() {
+  let d;
+  try { const r = await fetch('/api/aprendizado'); if (!r.ok) throw 0; d = await r.json(); }
+  catch (e) { $('apr_resumo').innerHTML = '<small>Disponível depois de reiniciar o programa (feche a janela preta e abra o 2-iniciar.bat).</small>'; return; }
+  $('apr_resumo').innerHTML = 'O sistema já guardou onde estão as informações de <b>' + d.orgaos + '</b> órgão(s), comparou <b>' + d.avaliacoes_oficiais
+    + '</b> avaliação(ões) com a nota oficial e recebeu <b>' + d.correcoes + '</b> correção(ões) da equipe. Uma regra só é proposta quando o mesmo nome de página se repete em pelo menos '
+    + d.minimo_orgaos + ' órgãos.';
+  $('apr_propostas').innerHTML = d.propostas.length ? d.propostas.map(p =>
+    '<li><span><span class="tagp ' + p.tipo + '">' + (p.tipo === 'palavras' ? 'procurar' : 'ignorar') + '</span>'
+    + '<b>' + esc(p.criterio) + '</b> ' + esc(p.texto_criterio) + ': "' + esc(p.frase) + '"'
+    + '<br><span class="q">' + (p.tipo === 'palavras' ? 'aceito pelo PNTP ou pela equipe' : 'recusado pelo PNTP ou pela equipe') + ' em '
+    + (p.tipo === 'palavras' ? p.aceitos : p.recusados) + ' casos, contra ' + (p.tipo === 'palavras' ? p.recusados : p.aceitos)
+    + (p.equipe ? ' · inclui ' + p.equipe + ' correção(ões) da equipe' : '') + ' · ' + esc(p.orgaos.join(', ')) + '</span></span>'
+    + '<span class="rel-acoes"><button type="button" class="ico" data-apr="aprovar" data-id="' + esc(p.id) + '" data-dica="Aprovar: a regra passa a valer nas próximas avaliações">' + ICO_APROVAR + '</button>'
+    + '<button type="button" class="ico" data-apr="ignorar" data-id="' + esc(p.id) + '" data-dica="Ignorar esta proposta">' + ICO_IGNORAR + '</button></span></li>').join('')
+    : '<li><small>Nenhuma proposta por enquanto. Elas aparecem conforme o sistema avalia órgãos com nota oficial e recebe correções.</small></li>';
+  const ap = [];
+  Object.entries(d.aprovadas || {}).forEach(([cid, r]) => ['palavras', 'excluir'].forEach(t => (r[t] || []).forEach(f => ap.push({cid, t, f}))));
+  $('apr_aprovadas').innerHTML = ap.length ? ap.map(a =>
+    '<li><span><span class="tagp ' + a.t + '">' + (a.t === 'palavras' ? 'procurar' : 'ignorar') + '</span><b>' + esc(a.cid) + '</b>: "' + esc(a.f) + '"</span>'
+    + '<span class="rel-acoes"><button type="button" class="ico" data-apr="desfazer" data-id="' + esc(a.cid + '|' + a.t + '|' + a.f) + '" data-dica="Desfazer: a regra deixa de valer">' + ICO_DESFAZER + '</button></span></li>').join('')
+    : '<li><small>Nenhuma ainda.</small></li>';
+}
+$('sec_aprendizado').addEventListener('click', async (ev) => {
+  const b = ev.target.closest('button[data-apr]');
+  if (!b) return;
+  const r = await fetch('/api/aprendizado', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({acao: b.dataset.apr, id: b.dataset.id})});
+  if (!r.ok) { alert((await r.json()).erro || 'Não foi possível salvar.'); return; }
+  aprendizado();
+});
+aprendizado();
+
+function anteriores() {
+  fetch('/api/relatorios').then(r => r.json()).then(l => {
+    if (!l.length) return;
+    $('anteriores').innerHTML = l.map(a => {
+      const n = nomeRelatorio(a), csv = a.endsWith('.csv');
+      return '<li class="rel"><span class="rel-nome">' + n.titulo + (n.data ? ' <small>· ' + n.data + '</small>' : '') + '</span><span class="rel-acoes">'
+        + '<a class="ico" target="_blank" href="/relatorios/' + a + '" data-dica="' + (csv ? 'Baixar a planilha do lote' : 'Ver o relatório completo') + '">' + (csv ? ICONES.planilha : ICONES.doc) + '</a>'
+        + (csv ? '' : '<button type="button" class="ico" data-dica="Avaliar de novo do zero (cerca de 20 minutos)" data-acao="refazer" data-rel="' + a + '">' + ICONES.refazer + '</button>'
+          + '<button type="button" class="ico" data-dica="Conferir só as pendências desta avaliação (2 a 5 minutos)" data-acao="pendencias" data-rel="' + a + '">' + ICONES.pendencias + '</button>')
+        + '</span></li>';
+    }).join('');
+  });
+}
+$('anteriores').addEventListener('click', (ev) => {
+  const b = ev.target.closest('button.ico');
+  if (!b) return;
+  if (b.dataset.acao === 'pendencias') reconferir(b.dataset.rel);
+  if (b.dataset.acao === 'refazer') refazer(b.dataset.rel);
+});
+
+async function refazer(rel) {
+  const n = nomeRelatorio(rel);
+  // o nome da cidade com acentos vem do próprio relatório
+  let municipio = '';
+  try {
+    const html = await (await fetch('/relatorios/' + rel)).text();
+    const p = new DOMParser().parseFromString(html, 'text/html').querySelector('header p');
+    municipio = ((p && p.textContent) || '').split('·')[1].trim();
+  } catch (e) {}
+  if (!municipio.includes('/')) municipio = n.titulo.split(' – ')[0];
+  if (!confirm('Avaliar de novo, do zero, ' + municipio + ' – ' + NOME_PODER[n.poder] + '? Leva cerca de 20 minutos.')) return;
+  const r = await fetch('/api/avaliar', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({municipio, poder: n.poder, site: '', mostrar: false})});
+  const d = await r.json();
+  if (!r.ok) { alert(d.erro); return; }
+  acompanharJob(d.id);
+}
+anteriores();
+
+const NOMES = {executivo: 'Prefeitura', camara: 'Câmara', rpps: 'RPPS'};
+let fila = [];
+function desenharFila() {
+  $('fila').innerHTML = fila.length ? '<small>Fila (' + fila.length + '):</small> ' + fila.map((f, i) =>
+    '<span class="chip">' + f.municipio + ' – ' + NOMES[f.poder] + '<b onclick="fila.splice(' + i + ',1);desenharFila()">✕</b></span>').join('') : '';
+  $('btn').textContent = fila.length ? 'Avaliar a fila (' + fila.length + ')' : 'Avaliar';
+}
+$('btn_add').onclick = () => {
+  const m = $('mun').value.trim();
+  if (!m.includes('/')) { alert('Escolha a cidade na lista (Cidade/UF).'); return; }
+  fila.push({municipio: m, poder: $('poder').value}); $('mun').value = ''; desenharFila(); $('mun').focus();
+};
+let loteId = null;
+async function acompanharLote() {
+  const l = await (await fetch('/api/lote?id=' + loteId)).json();
+  if (l.status === 'desconhecido') { localStorage.removeItem('lote'); $('btn').disabled = false; return; }
+  $('andamento').style.display = 'block';
+  const icone = {'na fila': '⏳', rodando: '▶', pronto: '✔', erro: '✘', cancelado: '–'};
+  $('lista_lote').innerHTML = l.itens.map((it, i) => '<div>' + (icone[it.status] || '') + ' ' + (i + 1) + '/' + l.itens.length + ' · <b>' + it.municipio + '</b> – ' + NOMES[it.poder]
+    + (it.indice != null ? ' · <b>' + it.indice.toFixed(1) + '%</b> ' + it.nivel + ' · <a target="_blank" href="/relatorios/' + it.relatorio + '">relatório</a>'
+       + (it.cliente ? ' · <a target="_blank" href="/relatorios/' + it.cliente + '">versão do cliente</a>' : '') : '')
+    + (it.status === 'erro' ? ' <span style="color:#c62828">falhou</span>' : '') + '</div>').join('');
+  const atual = l.itens.find(it => it.status === 'rodando');
+  if (atual && atual.id) {
+    const s = await (await fetch('/api/status?id=' + atual.id)).json();
+    $('log').textContent = s.log.join('\n'); $('log').scrollTop = 1e9;
+  }
+  if (l.status === 'pronto') {
+    $('btn').disabled = false; anteriores(); localStorage.removeItem('lote');
+    $('res').innerHTML = 'Fila concluída. ' + (l.planilha ? '<a href="/relatorios/' + l.planilha + '">Baixar a planilha com o resumo</a>' : '');
+    return;
+  }
+  setTimeout(acompanharLote, 2000);
+}
+try { loteId = localStorage.getItem('lote'); if (loteId) { $('btn').disabled = true; acompanharLote(); } } catch (e) {}
+
+function acompanharJob(id) {
+  // guarda o trabalho em andamento: se a página for atualizada, o acompanhamento continua
+  try { localStorage.setItem('job', id); } catch (e) {}
+  $('btn').disabled = true; $('andamento').style.display = 'block'; $('res').innerHTML = ''; $('log').textContent = ''; $('lista_lote').innerHTML = '';
+  $('andamento').scrollIntoView({behavior: 'smooth'});
+  const t = setInterval(async () => {
+    let s;
+    try { s = await (await fetch('/api/status?id=' + id)).json(); } catch (e) { return; }  // programa reiniciando: tenta de novo
+    if (s.status === 'desconhecido') {  // o programa foi fechado/reiniciado e o trabalho se perdeu
+      clearInterval(t); try { localStorage.removeItem('job'); } catch (e) {}
+      $('btn').disabled = false;
+      $('res').innerHTML = '<span style="color:#c62828">O programa foi reiniciado e essa avaliação foi interrompida. Rode de novo.</span>';
+      return;
+    }
+    $('log').textContent = s.log.join('\n'); $('log').scrollTop = 1e9;
+    if (s.status === 'pronto' || s.status === 'erro') {
+      clearInterval(t); $('btn').disabled = false; anteriores(); try { localStorage.removeItem('job'); } catch (e) {}
+      $('res').innerHTML = s.status === 'pronto'
+        ? 'Índice estimado: <b>' + s.indice.toFixed(1) + '%</b> — nível <b>' + s.nivel + '</b> · <a target="_blank" href="/relatorios/' + s.relatorio + '">Abrir relatório</a>'
+          + (s.cliente ? ' · <a target="_blank" href="/relatorios/' + s.cliente + '">Versão para o cliente</a>' : '')
+        : '<span style="color:#c62828">Falhou. Veja a última linha do andamento.</span>';
+    }
+  }, 1500);
+}
+async function reconferir(rel) {
+  if (!confirm('Conferir de novo só os itens que estavam pendentes em ' + rel.replace('.html', '') + '?')) return;
+  const r = await fetch('/api/reconferir', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({relatorio: rel})});
+  const d = await r.json();
+  if (!r.ok) { alert(d.erro); return; }
+  acompanharJob(d.id);
+}
+
+// ao abrir ou atualizar a página: retoma o que estiver rodando
+(async () => {
+  let job = null, lote = null;
+  try { job = localStorage.getItem('job'); lote = localStorage.getItem('lote'); } catch (e) {}
+  if (lote) return;  // a fila já é retomada pelo acompanhamento do lote
+  if (job) { acompanharJob(job); return; }
+  try {
+    const a = await (await fetch('/api/atual')).json();  // trabalho aberto em outra aba ou antes de atualizar
+    if (a.lote) { loteId = a.lote; try { localStorage.setItem('lote', loteId); } catch (e) {} $('btn').disabled = true; acompanharLote(); }
+    else if (a.job) acompanharJob(a.job);
+  } catch (e) {}
+})();
+
+try { const q = new URLSearchParams(location.search).get('reconferir'); if (q) { history.replaceState(null, '', '/'); setTimeout(() => reconferir(q), 300); } } catch (e) {}
+
+$('btn').onclick = async () => {
+  if (fila.length && $('mun').value.trim().includes('/')) fila.push({municipio: $('mun').value.trim(), poder: $('poder').value});
+  if (fila.length > 1) {
+    const lista = fila.map(f => f.municipio + ' - ' + f.poder).join('\n');
+    const r = await fetch('/api/lote', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({lista})});
+    const d = await r.json();
+    if (!r.ok) { alert(d.erro); return; }
+    loteId = d.id; try { localStorage.setItem('lote', loteId); } catch (e) {}
+    fila = []; desenharFila(); $('mun').value = '';
+    $('btn').disabled = true; $('andamento').style.display = 'block'; $('res').innerHTML = ''; $('log').textContent = '';
+    acompanharLote(); return;
+  }
+  if (fila.length === 1) { $('mun').value = fila[0].municipio; $('poder').value = fila[0].poder; fila = []; desenharFila(); }
+  $('lista_lote').innerHTML = '';
+  const corpo = {municipio: $('mun').value.trim(), poder: $('poder').value, site: $('site').value.trim(), mostrar: $('mostrar').checked};
+  const r = await fetch('/api/avaliar', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(corpo)});
+  const d = await r.json();
+  if (!r.ok) { alert(d.erro); return; }
+  acompanharJob(d.id);
+};
+
+</script></body></html>
