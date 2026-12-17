@@ -24,3 +24,7 @@ Os relatórios ficam na pasta `relatorios/` (fora do Git).
 | `app/divergencia.json` | Calibração: diferença medida entre o robô e o PNTP (faixa provável) |
 | `app/dados/` | Dados abertos do PNTP 2026 compactados (notas, respostas e datas) |
 | `app/index.html` | Tela do programa |
+
+## Documentação
+
+Como o sistema funciona, de onde vêm os dados oficiais do PNTP, o aprendizado e a manutenção: [docs/DOCUMENTACAO.md](docs/DOCUMENTACAO.md).
