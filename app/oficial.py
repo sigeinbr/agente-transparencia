@@ -3,6 +3,9 @@
 Arquivos em app/dados/ (gerados a partir de https://pntp.atricon.org.br/dados-abertos/):
   avaliacoes_2026.json.gz  -> índice, nível e site oficial de cada órgão
   respostas_2026.json.gz   -> resposta final de cada item de cada critério (D A S G F; maiúscula = atende)
+  etapas_2026.json.gz      -> disponibilidade em cada etapa: o que o órgão declarou, o que o Tribunal validou e o final
+                              ("T"=sim, "F"=não, "N"=sem resposta; ex.: "TFF" = órgão disse sim, Tribunal recusou)
+                              e a taxa de aceite de cada Tribunal por UF/poder/critério
 """
 import gzip
 import json
@@ -53,8 +56,14 @@ def buscar(cidade, uf, poder):
         datas = _carregar("datas_%d.json.gz" % CICLO).get(ent_id)  # [primeira, última] resposta registrada
     except Exception:
         datas = None
+    try:
+        etapas_arq = _carregar("etapas_%d.json.gz" % CICLO)
+        etapas = etapas_arq.get("entidades", {}).get(ent_id, {})
+    except Exception:
+        etapas = {}
     return {
         "datas": datas,
+        "etapas": etapas,
         "ciclo": CICLO, "entidade_id": ent_id, "nome": a.get("nome"), "indice": a.get("indice"),
         "nivel": a.get("nivel"), "essenciais": a.get("essenciais"), "site": a.get("site"),
         "criterios": {k: v for k, v in respostas.items() if not k.startswith("_")},
@@ -72,3 +81,14 @@ def resumo_criterio(itens):
     total = sum(pesos.get(c.upper(), 0) for c in itens)
     ganho = sum(pesos.get(c, 0) for c in itens if c.isupper())
     return True, (ganho / total if total else 0.0)
+
+
+def aceite_tribunal(uf, poder, criterio=None):
+    """Fração do que os órgãos declararam como disponível que o Tribunal de Contas da UF aceitou (ciclo 2026)."""
+    tab = _carregar("etapas_%d.json.gz" % CICLO).get("aceite_tribunal", {})
+    pod = "camara" if poder == "camara" else "executivo"
+    for chave in (["%s|%s|%s" % (uf.upper(), pod, criterio)] if criterio else []) + ["%s|%s|*" % (uf.upper(), pod)]:
+        v = tab.get(chave)
+        if v and v[1] >= 30:
+            return v[0] / v[1]
+    return None

@@ -88,6 +88,10 @@
     "executivo",
     "camara",
     "rpps"
+   ],
+   "excluir": [
+    "remuneracao",
+    "remuneracoes"
    ]
   },
   {
@@ -577,7 +581,9 @@
     "dispensa",
     "licitac",
     "pregao",
-    "tomada de precos"
+    "tomada de precos",
+    "sigilos",
+    "documentos sigilosos"
    ]
   },
   {
@@ -622,7 +628,9 @@
     "rua ",
     "sessao",
     "sessoes",
-    "tomada de precos"
+    "tomada de precos",
+    "sigilos",
+    "documentos sigilosos"
    ]
   },
   {
@@ -761,6 +769,9 @@
     "executivo",
     "camara",
     "rpps"
+   ],
+   "excluir": [
+    "dispensario"
    ]
   },
   {
@@ -923,7 +934,10 @@
     "comissoes",
     "habite",
     "manobras",
-    "urbanismo"
+    "urbanismo",
+    "secretaria municipal de obras",
+    "secretaria de obras",
+    "fluxo de caixa"
    ]
   },
   {
@@ -947,7 +961,10 @@
     "comissoes",
     "habite",
     "manobras",
-    "urbanismo"
+    "urbanismo",
+    "secretaria municipal de obras",
+    "secretaria de obras",
+    "fluxo de caixa"
    ]
   },
   {
@@ -971,7 +988,10 @@
     "comissoes",
     "habite",
     "manobras",
-    "urbanismo"
+    "urbanismo",
+    "secretaria municipal de obras",
+    "secretaria de obras",
+    "fluxo de caixa"
    ]
   },
   {
@@ -1152,6 +1172,10 @@
    ],
    "poderes": [
     "executivo"
+   ],
+   "excluir": [
+    "fluxos de caixa",
+    "fluxo de caixa"
    ]
   },
   {
@@ -1165,6 +1189,10 @@
    ],
    "poderes": [
     "executivo"
+   ],
+   "excluir": [
+    "fluxos de caixa",
+    "fluxo de caixa"
    ]
   },
   {
@@ -1179,6 +1207,10 @@
    ],
    "poderes": [
     "executivo"
+   ],
+   "excluir": [
+    "fluxos de caixa",
+    "fluxo de caixa"
    ]
   },
   {
@@ -1195,6 +1227,12 @@
     "executivo",
     "camara",
     "rpps"
+   ],
+   "excluir": [
+    "estatistica",
+    "estatisticas",
+    "lgpd",
+    "governo digital"
    ]
   },
   {
@@ -1211,6 +1249,12 @@
     "executivo",
     "camara",
     "rpps"
+   ],
+   "excluir": [
+    "estatistica",
+    "estatisticas",
+    "lgpd",
+    "governo digital"
    ]
   },
   {
@@ -1231,6 +1275,12 @@
     "executivo",
     "camara",
     "rpps"
+   ],
+   "excluir": [
+    "estatistica",
+    "estatisticas",
+    "lgpd",
+    "governo digital"
    ]
   },
   {
@@ -1639,7 +1689,9 @@
     "lei organica",
     "projeto de emenda",
     "proposicoes",
-    "repasses financeiros"
+    "repasses financeiros",
+    "lei complementar",
+    "insalubridade"
    ]
   },
   {
@@ -1667,7 +1719,9 @@
     "lei organica",
     "projeto de emenda",
     "proposicoes",
-    "repasses financeiros"
+    "repasses financeiros",
+    "lei complementar",
+    "insalubridade"
    ]
   },
   {
@@ -1695,7 +1749,9 @@
     "lei organica",
     "projeto de emenda",
     "proposicoes",
-    "repasses financeiros"
+    "repasses financeiros",
+    "lei complementar",
+    "insalubridade"
    ]
   },
   {

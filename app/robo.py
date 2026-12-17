@@ -59,6 +59,15 @@ async () => {
 }
 """
 
+JS_COLUNAS = r"""
+() => {
+  const vis = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
+  const t = Array.from(document.querySelectorAll('th, [role=columnheader]')).filter(vis)
+    .map(e => (e.innerText || '').replace(/\s+/g, ' ').trim()).filter(x => x && x.length < 80);
+  return Array.from(new Set(t)).slice(0, 80);
+}
+"""
+
 JS_COLETA = r"""
 () => {
   const txt = el => ((el.innerText || '').trim() || (el.textContent || '').trim() || el.getAttribute('title') || el.getAttribute('aria-label')
@@ -347,10 +356,16 @@ class Robo:
                 return None
             if "betha" in page.url and "transparencia" in page.url:
                 try:  # consultas da Betha carregam a tabela depois
-                    page.wait_for_function("document.body && /Registros encontrados|atualiza/i.test(document.body.innerText)", timeout=8000)
+                    padrao = r"/Registros encontrados|Nenhum registro|nenhum resultado/i" if "/consulta" in page.url else r"/Registros encontrados|atualiza/i"
+                    page.wait_for_function("document.body && %s.test(document.body.innerText)" % padrao,
+                                           timeout=12000 if "/consulta" in page.url else 8000)
                 except Exception:
                     pass
             info = page.evaluate(JS_COLETA)
+            try:  # cabeçalhos das tabelas: mostram se a consulta traz os campos que a pergunta do PNTP exige
+                info["colunas"] = page.evaluate(JS_COLUNAS) or []
+            except Exception:
+                info["colunas"] = []
             if len(info.get("links", [])) < 5 and "betha" not in page.url:
                 # página ainda montando (sites lentos ou que reconectam): espera e lê de novo
                 page.wait_for_timeout(5000)
@@ -584,6 +599,7 @@ class Robo:
         return nos
 
     def resumo_no(self, info, url, prof, caminho, texto_link, tipo="pagina"):
+        no_colunas = norm(" | ".join((info or {}).get("colunas") or []))[:1500]
         no = {"url": url, "tipo": tipo, "prof": prof, "caminho": caminho, "texto_link": texto_link}
         if tipo == "documento":
             no["ext"] = urlparse(url).path.rsplit(".", 1)[-1].lower()
@@ -621,6 +637,8 @@ class Robo:
             "conteudo": norm(info["corpo"][:8000] + (" " + info["abas_texto"][:8000] if info.get("abas_texto") else "")),
             "rodape": norm(info["corpo"][-3000:]),
         })
+        if no_colunas:
+            no["colunas"] = no_colunas
         # consultas com tabela: quantidade de registros (0 = consulta vazia)
         mreg = re.search(r"registros encontrados:? ?(\d+)|(\d+) (?:obras?|registros?) localizad", norm(info["corpo"][:20000]))
         if mreg:

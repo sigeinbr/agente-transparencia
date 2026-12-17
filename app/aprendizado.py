@@ -127,7 +127,8 @@ def urls_erradas(chave):
 # ------------------------------------------------------------------ faixa provável
 
 def residuos():
-    return _ler("residuos.json", {})
+    """Diferença nota oficial − nota provável de cada órgão já avaliado (só as calculadas pela regra atual)."""
+    return {k: v for k, v in _ler("residuos.json", {}).items() if v.get("base") == "provavel"}
 
 
 # ------------------------------------------------------------------ aprender com uma avaliação
@@ -185,7 +186,8 @@ def registrar_avaliacao(res, coleta):
                     _marcar(obs, cid, f, "aceitos", chave)
         oficial = res.get("oficial") or {}
         if oficial.get("indice") is not None and res.get("indice") is not None:
-            resid[chave] = {"diferenca": round(oficial["indice"] - res["indice"], 2), "data": hoje}
+            base = res.get("indice_provavel", res["indice"])
+            resid[chave] = {"diferenca": round(oficial["indice"] - base, 2), "data": hoje, "base": "provavel"}
         _gravar("observacoes.json", obs)
         _gravar("memoria.json", mem)
         _gravar("residuos.json", resid)

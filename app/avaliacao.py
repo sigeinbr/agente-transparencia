@@ -81,13 +81,16 @@ def _divergencia():
         return {"global": {"fp": 0.15, "fn": 0.1}, "criterios": {}}
 
 
+RIGOR_TRIBUNAL = 0.5
+
+
 def _faixa(indice):
     """Faixa provável da nota numa avaliação oficial do PNTP: a nota do sistema ajustada pela diferença
     observada entre sistema e avaliadores oficiais nos órgãos calibrados (divergencia.json)."""
     f = _divergencia().get("faixa") or {"p10": -10.0, "mediana": -4.0, "p90": 3.0, "amostras": 0}
     try:  # com 10 ou mais órgãos avaliados que têm nota oficial, a faixa passa a vir deles (calibração contínua)
         import aprendizado
-        v = sorted(x["diferenca"] for x in aprendizado.residuos().values() if abs(x["diferenca"]) <= 15)
+        v = sorted(x["diferenca"] for x in aprendizado.residuos().values() if abs(x["diferenca"]) <= 30)
         if len(v) >= 10:
             q = lambda p: v[int(round((len(v) - 1) * p))]
             f = {"p10": q(.1), "mediana": q(.5), "p90": q(.9), "amostras": len(v)}
@@ -446,8 +449,41 @@ def avaliar_criterio(c, coleta, hoje, taxas=None, taxa_d=None):
             conf = max(conf, CONF_TITULO)
         r["confianca"] = round(conf, 2)
         r["nota"] = round(r["nota"] * conf, 4)
+    # campos que a pergunta oficial exige: conferidos nos cabeçalhos da tabela (quando o robô conseguiu lê-los)
+    exig = CAMPOS_EXIGIDOS.get(c["id"])
+    if exig and no.get("colunas"):
+        faltam = [rotulo for rotulo, alternativas in exig if not any(a_ in no["colunas"] for a_ in alternativas)]
+        if faltam:
+            r["campos_faltando"] = faltam
     r["melhorias"] = _melhoria(c, r)
+    if r.get("campos_faltando"):
+        r["melhorias"] = (r.get("melhorias") or []) + [
+            "A tabela não mostra: %s. O Tribunal costuma recusar quando falta algum dado exigido na pergunta." % ", ".join(r["campos_faltando"])]
     return r
+
+
+# dados mínimos que a pergunta oficial do PNTP exige, procurados nos cabeçalhos da tabela (texto sem acento)
+CAMPOS_EXIGIDOS = {
+    "3.1": [("previsão", ["previs", "orcad", "estimad"]), ("arrecadação", ["arrecad", "realizad"])],
+    "4.2": [("empenho", ["empenh"]), ("liquidação", ["liquid"]), ("pagamento", ["pago", "pagament"])],
+    "4.3": [("credor/favorecido", ["credor", "favorecid", "fornecedor", "beneficiari"]), ("valor", ["valor"])],
+    "5.1": [("concedente/origem", ["concedent", "origem", "orgao"]), ("objeto", ["objeto", "finalidade"]), ("valor", ["valor"]),
+            ("vigência", ["vigencia", "inicio", "termino"])],
+    "5.2": [("beneficiário", ["beneficiari", "convenent", "entidade", "favorecid"]), ("objeto", ["objeto", "finalidade"]),
+            ("valor", ["valor"]), ("vigência", ["vigencia", "inicio", "termino"])],
+    "6.1": [("cargo/função", ["cargo", "funcao"]), ("lotação", ["lotacao", "lotado", "secretaria", "setor", "orgao"]),
+            ("admissão", ["admiss", "nomeac", "posse"])],
+    "6.2": [("remuneração", ["remunera", "salario", "vencimento", "bruto", "liquido", "proventos"])],
+    "7.1": [("destino", ["destino"]), ("motivo/finalidade", ["motivo", "finalidade", "objetivo"]), ("valor", ["valor"])],
+    "8.1": [("modalidade", ["modalidade"]), ("objeto", ["objeto"]), ("situação", ["situacao", "status"])],
+    "9.1": [("contratado", ["contratad", "fornecedor", "credor", "empresa"]), ("objeto", ["objeto"]), ("valor", ["valor"]),
+            ("vigência", ["vigencia", "inicio", "termino"])],
+    "10.1": [("objeto", ["objeto", "descricao", "obra"]), ("situação", ["situacao", "status"]),
+             ("empresa contratada", ["empresa", "contratad", "fornecedor"]), ("início", ["inicio"]),
+             ("percentual executado", ["percentual", "execucao", "executad", "%"])],
+    "17.1": [("autor", ["autor", "parlamentar"]), ("número da emenda", ["numero", "n emenda", "emenda"]), ("valor", ["valor"])],
+    "17.2": [("autor", ["autor", "parlamentar"]), ("número da emenda", ["numero", "n emenda", "emenda"]), ("valor", ["valor"])],
+}
 
 
 def nivel(indice, essenciais_ok):
@@ -510,8 +546,24 @@ def avaliar(coleta, hoje=None):
         rs = [r for r in contam if r["id"].split(".")[0] == dim]
         w = sum(PESO_CLASSE[r["classe"]] for r in rs)
         for r in rs:
-            r["ganho"] = round(100 * pesos_dim.get(dim, 1.0) * PESO_CLASSE[r["classe"]] * max(0.0, 1 - r["nota"]) / w / soma_pd, 2)
+            r["peso_indice"] = 100 * pesos_dim.get(dim, 1.0) * PESO_CLASSE[r["classe"]] / w / soma_pd  # pontos do índice por critério
+            r["ganho"] = round(r["peso_indice"] * max(0.0, 1 - r["nota"]), 2)
 
+
+    # nota provável no PNTP: parte do que o robô encontrou costuma ser recusada pelo Tribunal de Contas da UF.
+    # Desconta metade da taxa de recusa de cada critério (calibração com 21 órgãos: erro médio de 12,2 para 10,4 pontos)
+    ajuste_tribunal, aceite_uf = 0.0, None
+    try:
+        import oficial as _of
+        aceite_uf = _of.aceite_tribunal(coleta["uf"], coleta["poder"]) if coleta.get("poder") in ("executivo", "camara") else None
+        if aceite_uf is not None:
+            for r in contam:
+                if r["status"] in ("atende", "parcial") and "peso_indice" in r:
+                    a_ = _of.aceite_tribunal(coleta["uf"], coleta["poder"], r["id"]) or aceite_uf
+                    ajuste_tribunal += RIGOR_TRIBUNAL * r["nota"] * r["peso_indice"] * (1 - a_)
+    except Exception:
+        ajuste_tribunal = 0.0
+    indice_provavel = round(max(0.0, indice - ajuste_tribunal), 1)
 
     encontrados = [r for r in resultados if r["cliques"] is not None and r["status"] in ("atende", "parcial")]
     ate3 = [r for r in encontrados if r["cliques"] <= LIMITE_CLIQUES]
@@ -531,7 +583,10 @@ def avaliar(coleta, hoje=None):
                          "acima": [r["id"] for r in encontrados if r["cliques"] > LIMITE_CLIQUES]},
         "paginas_visitadas": coleta.get("paginas_visitadas", 0),
         "oficial": _comparar_oficial(coleta, resultados, lambda cid, no: _avaliar_so_pagina(cid, no, criterios, coleta, hoje, taxas, taxa_d)),
-        "faixa": _faixa(indice),
+        "indice_provavel": indice_provavel,
+        "ajuste_tribunal": round(ajuste_tribunal, 1),
+        "aceite_tribunal_uf": aceite_uf,
+        "faixa": _faixa(indice_provavel),
         "plano": _plano(indice, essenciais_ok, [r for r in essenciais if r.get("nota_itens", r["nota"]) < 0.999], contam),
     }
 
@@ -572,7 +627,58 @@ def _comparar_oficial(coleta, resultados, avaliar_pagina=None):
     except Exception:
         ev = None
     return {k: of.get(k) for k in ("ciclo", "nome", "indice", "nivel", "essenciais", "site", "datas")} | {
-        "concordancia": round(100 * iguais / comparados) if comparados else None, "comparados": comparados, "evidencias": ev}
+        "concordancia": round(100 * iguais / comparados) if comparados else None, "comparados": comparados, "evidencias": ev,
+        "etapas": _analisar_etapas(coleta, resultados, of)}
+
+
+ETAPA_ROTULO = {
+    "nao_declarado": "O órgão não declarou (respondeu \u201cnão\u201d no questionário), mas a informação está publicada",
+    "recusado_tribunal": "O órgão declarou, mas o Tribunal de Contas recusou na validação",
+    "robo_nao_achou": "O PNTP aceitou, mas o robô não encontrou",
+}
+
+
+def _analisar_etapas(coleta, resultados, of):
+    """Separa a diferença entre a nota técnica (robô) e a oficial pelas etapas do PNTP:
+    o que o órgão deixou de declarar, o que o Tribunal recusou e o que o robô não achou."""
+    etapas = of.get("etapas") or {}
+    if not etapas:
+        return None
+    try:
+        import oficial
+        aceite_uf = oficial.aceite_tribunal(coleta["uf"], coleta["poder"])
+    except Exception:
+        oficial, aceite_uf = None, None
+    grupos = {k: [] for k in ETAPA_ROTULO}
+    pontos = {k: 0.0 for k in ETAPA_ROTULO}
+    pontos["itens"] = 0.0
+    for r in resultados:
+        o = r.get("oficial")
+        if not o or r["status"] == "manual" or "peso_indice" not in r:
+            continue
+        cod = etapas.get(r["id"], "")
+        r["etapa"] = cod
+        robo_ok = r["status"] in ("atende", "parcial")
+        nota_of = o["nota"] or 0.0
+        dif = (r["nota"] - nota_of) * r["peso_indice"]
+        if robo_ok and not o["atende"]:
+            grupo = "nao_declarado" if cod[:1] in ("F", "N") else "recusado_tribunal"
+        elif not robo_ok and o["atende"]:
+            grupo = "robo_nao_achou"
+        else:
+            pontos["itens"] += dif
+            continue
+        pontos[grupo] += dif
+        item = {"id": r["id"], "texto": r["texto"], "classe": r["classe"], "pontos": round(dif, 2),
+                "evidencia": r.get("evidencia"), "link_pntp": o.get("link")}
+        if grupo == "recusado_tribunal" and oficial:
+            item["aceite_tribunal"] = oficial.aceite_tribunal(coleta["uf"], coleta["poder"], r["id"])
+        grupos[grupo].append(item)
+    for g in grupos.values():
+        g.sort(key=lambda x: -abs(x["pontos"]))
+    oficial_ajustado = (of.get("indice") or 0) + pontos["nao_declarado"]
+    return {"grupos": grupos, "pontos": {k: round(v, 1) for k, v in pontos.items()},
+            "oficial_se_declarasse": round(oficial_ajustado, 1), "aceite_tribunal_uf": aceite_uf}
 
 
 # ---------------------------------------------------------------- relatório
@@ -693,6 +799,74 @@ def _secao_evidencias(res):
         resumo, len(ev["linhas"]), "".join(linhas))
 
 
+def _pts(v):
+    return ("%+.1f" % v).replace(".", ",")
+
+
+def _secao_etapas(res, cliente=False):
+    """Explica a diferença entre a nota técnica (o que está publicado) e a nota oficial do PNTP pelas etapas:
+    autoavaliação do órgão, validação do Tribunal de Contas e o que o robô não achou."""
+    of = res.get("oficial") or {}
+    et = of.get("etapas")
+    if not et:
+        return ""
+    g, p = et["grupos"], et["pontos"]
+    nd = g["nao_declarado"]
+    if cliente:
+        if not nd:
+            return ""
+        linhas = "".join("<li><b>%s</b> %s <span class='tag %s'>%s</span> <span class='ganho'>%s pts</span></li>" % (
+            _e(x["id"]), _e(x["texto"]), x["classe"], NOME_CLASSE[x["classe"]], _pts(x["pontos"])) for x in nd)
+        return ("<section><h2>Pontos que o órgão deixou de ganhar no PNTP %s</h2>"
+                "<p>Estas informações já estão publicadas, mas o órgão respondeu “não” no questionário do PNTP. "
+                "Basta declará-las, com o link, no próximo ciclo: juntas valem cerca de <b>%s pontos</b> no índice.</p><ul>%s</ul></section>") % (
+            of.get("ciclo", ""), ("%.1f" % p["nao_declarado"]).replace(".", ","), linhas)
+
+    def tabela(itens, extra=False):
+        if not itens:
+            return "<p class='aviso'>Nenhum.</p>"
+        cab = "<tr><th>Nº</th><th>Critério</th><th>Pontos</th><th>Página do robô</th><th>Link do PNTP</th>%s</tr>" % (
+            "<th>Aceite do Tribunal neste critério</th>" if extra else "")
+        lin = []
+        for x in itens:
+            ac = x.get("aceite_tribunal")
+            lin.append("<tr><td>%s</td><td>%s%s</td><td>%s</td><td>%s</td><td>%s</td>%s</tr>" % (
+                _e(x["id"]), _e(x["texto"]), _icone_ajuda(x["id"], res["coleta"]["poder"]), _pts(x["pontos"]),
+                ("<a href='%s' target='_blank'>abrir</a>" % _e(x["evidencia"])) if x.get("evidencia") else "—",
+                ("<a href='%s' target='_blank'>abrir</a>" % _e(x["link_pntp"])) if str(x.get("link_pntp") or "").startswith("http") else "—",
+                ("<td>%d%%</td>" % round(100 * ac) if ac is not None else "<td>—</td>") if extra else ""))
+        return "<table>%s%s</table>" % (cab, "".join(lin))
+
+    au = et.get("aceite_tribunal_uf")
+    resumo = (
+        "<table class='info'>"
+        "<tr><th>Nota técnica do robô (o que está publicado hoje)</th><td><b>%s%%</b></td></tr>"
+        "<tr><th>Nota oficial do PNTP</th><td><b>%s%%</b></td></tr>"
+        "<tr><th>Diferença explicada por:</th><td></td></tr>"
+        "<tr><th>&nbsp;&nbsp;O órgão não declarou o que publica (%d critérios)</th><td>%s pts</td></tr>"
+        "<tr><th>&nbsp;&nbsp;O Tribunal recusou o que o órgão declarou (%d critérios)</th><td>%s pts</td></tr>"
+        "<tr><th>&nbsp;&nbsp;O robô não achou o que o PNTP aceitou (%d critérios)</th><td>%s pts</td></tr>"
+        "<tr><th>&nbsp;&nbsp;Itens de atualidade, série, gravação e filtro</th><td>%s pts</td></tr>"
+        "<tr><th>Nota oficial se o órgão tivesse declarado tudo o que publica</th><td><b>%s%%</b></td></tr>"
+        "%s</table>") % (
+        ("%.1f" % res["indice"]).replace(".", ","), ("%.2f" % (of.get("indice") or 0)).replace(".", ","),
+        len(nd), _pts(p["nao_declarado"]), len(g["recusado_tribunal"]), _pts(p["recusado_tribunal"]),
+        len(g["robo_nao_achou"]), _pts(p["robo_nao_achou"]), _pts(p["itens"]),
+        ("%.1f" % et["oficial_se_declarasse"]).replace(".", ","),
+        ("<tr><th>Rigor do Tribunal de Contas (%s)</th><td>aceitou %d%% do que os órgãos declararam no ciclo</td></tr>" % (
+            _e(res["coleta"]["uf"]), round(100 * au))) if au is not None else "")
+    return ("<section id='etapas_pntp'><h2>Por que a nota oficial é diferente</h2>"
+            "<p>No PNTP, o próprio órgão responde o questionário e o Tribunal de Contas valida as respostas. "
+            "O robô olha o portal como está publicado. A diferença entre as duas notas vem destas etapas:</p>%s"
+            "<details><summary>O órgão não declarou, mas está publicado (%d) — pontos fáceis de recuperar</summary>%s</details>"
+            "<details><summary>O Tribunal recusou (%d) — conferir se a página tem tudo o que a pergunta exige</summary>%s"
+            "<p class='aviso'>Use o ícone ? para ver a pergunta completa: o Tribunal costuma recusar quando falta algum dado exigido "
+            "(ex.: número do empenho, credor, situação da obra) ou quando a consulta está vazia ou desatualizada.</p></details>"
+            "<details><summary>O robô não achou (%d) — ensine pelo botão 🔗 na tabela de critérios</summary>%s</details>"
+            "</section>") % (resumo, len(nd), tabela(nd), len(g["recusado_tribunal"]), tabela(g["recusado_tribunal"], True),
+                             len(g["robo_nao_achou"]), tabela(g["robo_nao_achou"]))
+
+
 def _quando_oficial(datas):
     if not datas:
         return ""
@@ -707,10 +881,14 @@ def _card_faixa(res):
     fx = res.get("faixa")
     if not fx:
         return ""
-    return ('<div class="card"><div>Faixa provável numa avaliação oficial</div><div class="nota" style="color:#1d3557">{p}%</div>'
-            '<small>Entre <b>{a}%</b> e <b>{b}%</b>. Os avaliadores do PNTP costumam ser um pouco mais rigorosos que o robô: '
-            'a faixa vem da diferença medida em {n} órgãos com nota oficial (calibração).</small></div>').format(
-        p=("%.1f" % fx["provavel"]).replace(".", ","), a=("%.1f" % fx["min"]).replace(".", ","),
+    au = res.get("aceite_tribunal_uf")
+    rigor = ("O Tribunal de Contas de %s aceitou %d%% do que os órgãos declararam no último ciclo; "
+             "por isso a nota provável desconta %s pontos da nota técnica. " % (
+                 _e(res["coleta"].get("uf")), round(100 * au), ("%.1f" % res.get("ajuste_tribunal", 0)).replace(".", ","))) if au else ""
+    return ('<div class="card"><div>Nota provável no PNTP</div><div class="nota" style="color:#1d3557">{p}%</div>'
+            '<small>{rigor}Faixa: entre <b>{a}%</b> e <b>{b}%</b> (diferença medida em {n} órgãos com nota oficial). '
+            'Se o órgão deixar de declarar o que publica, a nota oficial fica abaixo da faixa.</small></div>').format(
+        p=("%.1f" % fx["provavel"]).replace(".", ","), a=("%.1f" % fx["min"]).replace(".", ","), rigor=rigor,
         b=("%.1f" % fx["max"]).replace(".", ","), n=fx.get("amostras") or "vários")
 
 
@@ -901,12 +1079,13 @@ pre{{white-space:pre-wrap;background:#fafafa;border:1px solid #ddd;padding:12px;
 </style></head><body><div class="pg">
 <header><h1>{orgao}</h1><p>{poder} · {cidade}/{uf} · avaliado em {data}</p></header>
 <div class="cards">
- <div class="card"><div>Índice estimado (PNTP)</div><div class="nota">{indice:.1f}%</div><small>Mínimo garantido: {indice_min:.1f}% (se nenhum item "?" for aceito)</small></div>
+ <div class="card"><div>Nota técnica (o que está publicado)</div><div class="nota">{indice:.1f}%</div><small>Pela fórmula do PNTP, com o que o robô encontrou no portal. Mínimo garantido: {indice_min:.1f}% (se nenhum item "?" for aceito)</small></div>
  <div class="card"><div>Nível</div><div class="nivel">{nivel}</div><small>{essenciais}</small></div>
  {card_faixa}
  {card_oficial}
  <div class="card"><div>Regra dos {lim} cliques</div><div class="nota" style="color:#1d3557">{ate3}/{enc}</div><small>informações a até {lim} cliques contados desde a página inicial do site oficial, incluindo o clique para entrar no portal</small></div>
 </div>
+{etapas}
 <section><h2>Facilidade de acesso</h2><table class="info">{acesso}</table></section>
 <section><h2>Nota por dimensão</h2><table class="info">{dims}</table></section>
 {anterior}
@@ -958,7 +1137,7 @@ pre{{white-space:pre-wrap;background:#fafafa;border:1px solid #ddd;padding:12px;
         orgao_js=json.dumps(_chave_orgao(col)).replace("<", "\\u003c"),
         rel_js=json.dumps((res.get("arquivo_cliente") or "").replace("_cliente.html", ".html")).replace("<", "\\u003c"),
         anterior=_secao_anterior(res), plano=_secao_plano(res), declaracoes=_secao_declaracoes(res),
-        evidencias=_secao_evidencias(res),
+        evidencias=_secao_evidencias(res), etapas=_secao_etapas(res),
         link_cliente=('<p><a href="%s" target="_blank">Abrir a versão resumida para enviar ao cliente</a></p>' % _e(res["arquivo_cliente"])
                       if res.get("arquivo_cliente") else ""))
 
@@ -1197,12 +1376,14 @@ pre{{white-space:pre-wrap;background:#fafafa;border:1px solid #ddd;padding:12px;
 <div class="cards"><div class="card"><div>Índice estimado</div><div class="nota">{indice:.1f}%</div></div>
 <div class="card"><div>Nível</div><div class="nivel">{nivel}</div></div>
 <div class="card"><div>Numa avaliação oficial do PNTP</div><div class="nivel" style="color:#1d3557">entre {fmin} e {fmax}%</div><small>mais provável: {fprov}%</small></div></div>
+{etapas}
 <section><h2>Situação por área</h2><table class="areas">{dims}</table></section>
 <section><h2>O que fazer, em ordem de impacto</h2>{plano}</section>
 {declaracoes}
 <p class="aviso">Diagnóstico automático e estimado, com base na Cartilha PNTP 2026 da ATRICON. O resultado oficial é o da avaliação validada pelo Tribunal de Contas.</p>
 </div></body></html>""".format(orgao=_e(_nome_orgao(col)), data=data_br, cor=cor, indice=res["indice"], nivel=_e(res["nivel"]),
                                dims=dims, plano=_secao_plano(res, cliente=True), declaracoes=_secao_declaracoes(res),
+                               etapas=_secao_etapas(res, cliente=True),
                                fmin=("%.0f" % res.get("faixa", {}).get("min", res["indice"])),
                                fmax=("%.0f" % res.get("faixa", {}).get("max", res["indice"])),
                                fprov=("%.0f" % res.get("faixa", {}).get("provavel", res["indice"])))
