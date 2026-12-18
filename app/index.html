@@ -85,13 +85,15 @@ const ICONES = {
 const NOME_PODER = {executivo: 'Prefeitura', camara: 'Câmara', rpps: 'RPPS'};
 
 function nomeRelatorio(a) {
-  // 2026-12-17_pinheiral-rj_executivo.html -> "Pinheiral/RJ – Prefeitura", "17/12/2026"
-  const m = a.match(/^(\d{4})-(\d{2})-(\d{2})_(.+)-([a-z]{2})_(executivo|camara|rpps)\.html$/);
+  // 2026-12-17-1430_pinheiral-rj_executivo.html -> "Pinheiral/RJ – Prefeitura", "17/12/2026 14:30"
+  // (relatórios antigos não têm a hora: 2026-12-17_pinheiral-rj_executivo.html)
+  const m = a.match(/^(\d{4})-(\d{2})-(\d{2})(?:-(\d{2})(\d{2})[a-z]?)?_(.+)-([a-z]{2})_(executivo|camara|rpps)\.html$/);
   const l = a.match(/^(\d{4})-(\d{2})-(\d{2})_(\d{2})(\d{2})_lote\.csv$/);
   if (l) return {titulo: 'Planilha da fila de avaliações', data: l[3] + '/' + l[2] + '/' + l[1] + ' ' + l[4] + ':' + l[5]};
   if (!m) return {titulo: a.replace(/\.(html|csv)$/, '').replace(/_/g, ' '), data: ''};
-  const cidade = m[4].split('-').map(p => p.length > 2 ? p[0].toUpperCase() + p.slice(1) : p).join(' ');
-  return {titulo: cidade + '/' + m[5].toUpperCase() + ' – ' + NOME_PODER[m[6]], data: m[3] + '/' + m[2] + '/' + m[1], poder: m[6]};
+  const cidade = m[6].split('-').map(p => p.length > 2 ? p[0].toUpperCase() + p.slice(1) : p).join(' ');
+  const hora = m[4] ? ' ' + m[4] + ':' + m[5] : '';
+  return {titulo: cidade + '/' + m[7].toUpperCase() + ' – ' + NOME_PODER[m[8]], data: m[3] + '/' + m[2] + '/' + m[1] + hora, poder: m[8]};
 }
 
 const ICO_APROVAR = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>';

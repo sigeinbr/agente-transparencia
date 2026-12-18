@@ -32,6 +32,7 @@ Dicas
 
 Ajustes
 -------
+ - Depois de mexer no código ou nas regras, rode 5-testes.bat: confere em segundos se nada quebrou.
  - Critérios e palavras procuradas: app\criterios.json
  - Limites de páginas e tempo: início do arquivo app\robo.py (CONFIG)
 

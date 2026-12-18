@@ -47,6 +47,8 @@ O robô coleta o portal, o motor avalia com as regras e a base oficial e gera os
 | `app/dados/` | Dados oficiais do PNTP convertidos (ver seção Fontes de dados oficiais) e lista de municípios | Novo ciclo ou nova versão da base da ATRICON |
 | `aprendizado/` | Arquivos que o sistema escreve sozinho: `memoria.json`, `observacoes.json`, `correcoes.json`, `regras.json`, `residuos.json` | Não editar à mão; aprovar regras pela tela |
 | `relatorios/` | Relatórios gerados (`.html` técnico, `_cliente.html`, `.json` com a coleta, `.csv` do lote). Fica fora do Git (`.gitignore`) porque tem dados de clientes | Nunca enviar ao Git |
+| `testes/` | Testes automáticos (`unittest`, sem navegador nem internet): funções de texto, itens D/A/S/G/F, escolha de página, nível, fluxo completo com portal fictício, fila e nomes de relatório. Rodar com `5-testes.bat` | Ao mudar regra ou fórmula: ajustar ou acrescentar o teste do caso |
+| `requirements.txt` | Versões fixas de Playwright, pypdf e openpyxl, usadas pelo `1-instalar.bat` | Para atualizar um componente: mudar a versão, rodar `1-instalar.bat` e `5-testes.bat` |
 | `1-instalar.bat`, `2-iniciar.bat` | Instalação e início no Windows. O 3-atualizar-dados-pntp.bat atualiza a base oficial do PNTP (script em ferramentas/atualizar\_dados\_pntp.py) | — |
 
 ## Como uma avaliação funciona
@@ -58,7 +60,7 @@ Uma avaliação leva de 5 a 25 minutos e passa por seis etapas, sempre nesta ord
 3. **Escolher a página de cada critério.** Para cada um dos critérios da Matriz (`criterios.json`), separa as páginas candidatas pelas palavras do critério, descarta as que têm palavras de exclusão e escolhe a melhor nesta ordem de prioridade: (1) tem a informação hoje; (2) é sobre o critério pelo nome do link ou título (ou foi indicada pela equipe ou pela memória); (3) mais itens confirmados; (4) maior nota; (5) não é página genérica; (6) mais específica; (7) mais perto da página inicial.
 4. **Conferir os itens.** D = disponibilidade; A = atualidade (30 dias por padrão; tabelas 365 dias; documentos anuais até 400 dias); S = série histórica (3 anos); G = gravação em formato editável (CSV, XLS, ODS, JSON...; sem formato editável o item fica “?”, porque o PNTP aceitou PDF em 23 de 38 casos da calibração); F = filtro de pesquisa. Consulta com 0 registros e sem declaração de inexistência = D falso. Item que o robô não consegue confirmar (“?”) vale a taxa de aprovação daquele item no PNTP no mesmo estado e poder (e no mesmo critério, quando há 30 ou mais casos); sem amostra, a média nacional. Itens listados em \`itens\_presumidos\` no critério (hoje: filtro e série do 12.7) ficam “?” em vez de “não”. Páginas fora das consultas estruturadas da Betha recebem um fator de confiança (0,92 quando o título diz exatamente o que é).
 5. **Calcular o índice (fórmula oficial).** Pesos dos itens: D 30%, A 30%, S 20%, G 10%, F 10%; sem D o critério vale zero. Pesos das classes: Essencial 2, Obrigatória 1,5, Recomendada 1. Cada dimensão tem o seu peso (`pesos_dimensao`). Níveis: Diamante ≥ 95, Ouro ≥ 85, Prata ≥ 75 (os três exigem 100% dos essenciais); Elevado ≥ 75, Intermediário ≥ 50, Básico ≥ 30, Inicial acima de 0. Também mede a **regra dos 3 cliques**, contando desde a página inicial do site, inclusive o clique para entrar no portal.
-6. **Gerar os relatórios.** Relatório técnico (`.html`), relatório do cliente (`_cliente.html`), coleta completa (`.json`) e, em lote, planilha `.csv`. O técnico traz: notas, comparação com o PNTP, plano de melhoria ordenado pelo ganho em pontos, modelos de declaração de inexistência, tabela de critérios com evidência e cliques, comparação de evidências e os botões de correção da equipe. Por fim, chama o aprendizado.
+6. **Gerar os relatórios.** Relatório técnico (`.html`), relatório do cliente (`_cliente.html`), coleta completa (`.json`), todos com data e hora no nome (ex.: `2026-12-18-1430_pinheiral-rj_executivo.html`) e, em lote, planilha `.csv`. O técnico traz: notas, comparação com o PNTP, plano de melhoria ordenado pelo ganho em pontos, modelos de declaração de inexistência, tabela de critérios com evidência e cliques, comparação de evidências e os botões de correção da equipe. Por fim, chama o aprendizado.
 
 **Reconferir:** o botão “Conferir de novo só as pendências” reabre só as páginas dos critérios pendentes (2 a 5 minutos) e compara com a avaliação anterior.
 
@@ -166,6 +168,7 @@ A maior parte da manutenção é de dados e regras, não de código. Toda mudan�
 - O repositório é **público**. A pasta `relatorios` nunca vai para o Git (tem dados de clientes); `aprendizado` vai e contém endereços de portais públicos.
 - Não editar à mão os arquivos de `aprendizado/`; usar a tela.
 - Depois de mudar `app.py`, reiniciar o programa.
+- Antes de commit, rodar `5-testes.bat`. Se um erro aparecer durante uma avaliação, o detalhe completo fica na janela preta e em `/api/status`.
 
 ## Calibração e limitações
 

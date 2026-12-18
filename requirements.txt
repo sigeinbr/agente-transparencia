@@ -1,0 +1,5 @@
+# Componentes do Avaliador de Transparência (instalados pelo 1-instalar.bat).
+# Versões fixas para que todos da equipe rodem o mesmo robô. Para atualizar, mude aqui e rode o 1-instalar.bat de novo.
+playwright==1.66.0
+pypdf==7.4.1
+openpyxl==3.1.5

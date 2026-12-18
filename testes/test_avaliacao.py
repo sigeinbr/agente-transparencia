@@ -1,0 +1,148 @@
+"""Testes do motor de avaliação (avaliacao.py), sem navegador e sem internet.
+
+Rodar na pasta do repositório:  .venv\\Scripts\\python.exe -m unittest discover -s testes -v
+(ou dois cliques em 5-testes.bat)
+"""
+import datetime
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "app"))
+
+import avaliacao as av  # noqa: E402
+
+HOJE = datetime.date(2026, 12, 18)
+
+
+def pagina(url, rotulo, **extra):
+    """Página coletada pelo robô, com os campos mínimos que o motor lê."""
+    no = {"url": url, "tipo": "pagina", "rotulo": av.norm(rotulo), "texto_link": rotulo, "titulo": rotulo,
+          "prof": 2, "caminho": ["Início", rotulo], "conteudo": "", "raiz_ok": True}
+    no.update(extra)
+    return no
+
+
+def criterio(cid):
+    lista, _ = av.carregar_criterios("executivo")
+    return next(c for c in lista if c["id"] == cid)
+
+
+def coleta_com(*nos):
+    return {"cidade": "Cidade Teste", "uf": "ZZ", "poder": "executivo", "nos": list(nos), "_urls_erradas": {}}
+
+
+class TextoTest(unittest.TestCase):
+    def test_norm_tira_acento_e_espacos(self):
+        self.assertEqual(av.norm("  Licitações   e CONTRATOS "), "licitacoes e contratos")
+        self.assertEqual(av.norm(None), "")
+
+    def test_tem_palavra_prefixo(self):
+        self.assertTrue(av.tem_palavra("licitacoes em andamento", "licitac"))
+        self.assertFalse(av.tem_palavra("prelicitacoes", "licitac"))
+
+    def test_sigla_curta_so_palavra_inteira(self):
+        self.assertTrue(av.tem_palavra("e-sic do municipio", "sic"))
+        self.assertFalse(av.tem_palavra("siconfi", "sic"))
+
+
+class NivelTest(unittest.TestCase):
+    def test_faixas(self):
+        self.assertEqual(av.nivel(0, True), "Inexistente")
+        self.assertEqual(av.nivel(96, True), "Diamante")
+        self.assertEqual(av.nivel(90, True), "Ouro")
+        self.assertEqual(av.nivel(80, True), "Prata")
+        self.assertEqual(av.nivel(96, False), "Elevado")  # sem 100% dos essenciais não há selo
+        self.assertEqual(av.nivel(60, False), "Intermediário")
+        self.assertEqual(av.nivel(40, False), "Básico")
+        self.assertEqual(av.nivel(10, False), "Inicial")
+
+    def test_pesos_dos_itens_somam_um(self):
+        self.assertAlmostEqual(sum(av.PESO_ITEM.values()), 1.0)
+
+
+class ItensTest(unittest.TestCase):
+    def test_gravacao(self):
+        doc = {"tipo": "documento", "url": "https://x.gov.br/dados.csv", "ext": "csv"}
+        self.assertIs(av._item_gravacao(doc)[0], True)
+        self.assertIs(av._item_gravacao(dict(doc, url="https://x.gov.br/a.pdf", ext="pdf"))[0], False)
+        self.assertIs(av._item_gravacao({"tipo": "pagina", "url": "u", "exporta": True})[0], True)
+        self.assertIsNone(av._item_gravacao({"tipo": "pagina", "url": "u"})[0])
+
+    def test_filtro(self):
+        self.assertIs(av._item_filtro({"tipo": "pagina", "url": "u", "filtros": 2})[0], True)
+        self.assertIs(av._item_filtro({"tipo": "pagina", "url": "https://betha.cloud/x", "filtros": 0})[0], False)
+        self.assertIsNone(av._item_filtro({"tipo": "pagina", "url": "https://x.gov.br", "filtros": 0})[0])
+
+    def test_serie_historica(self):
+        no = {"tipo": "pagina", "url": "u", "anos": [2023, 2024, 2025]}
+        self.assertIs(av._item_serie(no, HOJE)[0], True)
+        self.assertIs(av._item_serie(dict(no, anos=[2025], url="https://betha.cloud/x"), HOJE)[0], False)
+
+    def test_atualidade(self):
+        recente = pagina("u", "x", atualizado_em="2026-12-10")
+        self.assertIs(av._item_atualidade(recente, HOJE)[0], True)
+        velha = pagina("u", "x", datas=["2024-01-01"])
+        self.assertIs(av._item_atualidade(velha, HOJE)[0], False)
+        self.assertIsNone(av._item_atualidade(pagina("u", "x"), HOJE)[0])
+
+
+class CriterioTest(unittest.TestCase):
+    def test_nao_encontrado(self):
+        r = av.avaliar_criterio(criterio("3.1"), coleta_com(), HOJE)
+        self.assertEqual(r["status"], "nao_encontrado")
+        self.assertEqual(r["nota"], 0.0)
+
+    def test_consulta_completa_atende(self):
+        no = pagina("https://e-gov.betha.com.br/transparencia/01/consulta/receitas", "Receitas",
+                    atualizado_em="2026-12-15", anos=[2023, 2024, 2025, 2026], filtros=3, exporta=True, registros=120)
+        no["url"] = "https://transparencia.betha.cloud/#/abc/consulta/123"
+        r = av.avaliar_criterio(criterio("3.1"), coleta_com(no), HOJE)
+        self.assertEqual(r["status"], "atende")
+        self.assertAlmostEqual(r["nota"], 1.0)
+        self.assertEqual(r["cliques"], 2)
+
+    def test_consulta_vazia_nao_atende(self):
+        no = pagina("https://x.gov.br/receitas", "Receitas", registros=0)
+        r = av.avaliar_criterio(criterio("3.1"), coleta_com(no), HOJE)
+        self.assertEqual(r["status"], "nao_atende")
+        self.assertIs(r["itens"]["D"][0], False)
+
+    def test_palavra_de_exclusao_descarta_pagina(self):
+        no = pagina("https://x.gov.br/renuncia", "Renúncia de receitas")
+        r = av.avaliar_criterio(criterio("3.1"), coleta_com(no), HOJE)
+        self.assertEqual(r["status"], "nao_encontrado")
+
+    def test_url_marcada_errada_pela_equipe_e_ignorada(self):
+        no = pagina("https://x.gov.br/receitas", "Receitas", atualizado_em="2026-12-15")
+        col = coleta_com(no)
+        col["_urls_erradas"] = {"3.1": {av._canon_url(no["url"])}}
+        self.assertEqual(av.avaliar_criterio(criterio("3.1"), col, HOJE)["status"], "nao_encontrado")
+
+    def test_prefere_pagina_com_informacao(self):
+        vazia = pagina("https://x.gov.br/receitas-a", "Receitas", registros=0, prof=1)
+        cheia = pagina("https://x.gov.br/receitas-b", "Receitas", registros=50, atualizado_em="2026-12-15", prof=3)
+        r = av.avaliar_criterio(criterio("3.1"), coleta_com(vazia, cheia), HOJE)
+        self.assertEqual(r["evidencia"], cheia["url"])
+
+
+class AvaliacaoCompletaTest(unittest.TestCase):
+    """Fluxo inteiro com um portal fictício: nota, nível e os dois relatórios em HTML."""
+
+    def test_portal_vazio(self):
+        res = av.avaliar(coleta_com(), HOJE)
+        self.assertGreaterEqual(res["indice"], 0)
+        self.assertLess(res["indice"], 30)
+        self.assertEqual(res["data"], "2026-12-18")
+        self.assertIn("<html", av.gerar_html(res).lower())
+        self.assertIn("<html", av.gerar_html_cliente(res).lower())
+
+    def test_mais_paginas_nao_baixa_a_nota(self):
+        vazio = av.avaliar(coleta_com(), HOJE)["indice"]
+        no = pagina("https://transparencia.betha.cloud/#/abc/consulta/123", "Receitas", atualizado_em="2026-12-15",
+                    anos=[2023, 2024, 2025, 2026], filtros=3, exporta=True, registros=120)
+        self.assertGreater(av.avaliar(coleta_com(no), HOJE)["indice"], vazio)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -43,7 +43,38 @@ def municipios():
     return lista
 
 
-def trabalhar(tid, cidade, uf, poder, site, mostrar):
+def nome_relatorio(cidade, uf, poder, agora=None):
+    """Nome base dos arquivos de uma avaliação: data e hora + órgão (ex.: 2026-12-18-1430_pinheiral-rj_executivo).
+
+    A hora evita que uma segunda avaliação do mesmo órgão no mesmo dia apague a primeira. O órgão fica no fim do
+    nome porque avaliacao.buscar_anterior procura a avaliação anterior pelo final do nome.
+    """
+    agora = agora or datetime.datetime.now()
+    orgao = "%s-%s_%s" % (slug(cidade, "-"), uf.lower(), poder)
+    for extra in [""] + list("bcdefghijklmnopqrstuvwxyz"):  # duas no mesmo minuto (raro): 1430b, 1430c...
+        nome = "%s%s_%s" % (agora.strftime("%Y-%m-%d-%H%M"), extra, orgao)  # letra ordena depois de "_": a mais nova fica por último
+        if not os.path.exists(os.path.join(PASTA_REL, nome + ".json")):
+            break
+    return nome
+
+
+def _modulos():
+    """Recarrega as regras a cada avaliação: mudanças nesses arquivos valem sem reiniciar o programa."""
+    import importlib
+    import aprendizado as _ap
+    import avaliacao as _av
+    import evidencias as _evm
+    import robo as _rb
+    for m in (_ap, _evm, _av, _rb):
+        importlib.reload(m)
+    return _av, _rb
+
+
+def _executar(tid, etapa):
+    """Roda uma avaliação (completa ou reconferência) na vez dela e grava os relatórios.
+
+    `etapa(av, rb, log)` faz a coleta e devolve (coleta, mensagem_extra); `mensagem_extra(res)` dá o texto final.
+    """
     job = TRABALHOS[tid]
 
     def log(msg):
@@ -52,80 +83,56 @@ def trabalhar(tid, cidade, uf, poder, site, mostrar):
     with TRAVA:
         try:
             job["status"] = "rodando"
-            # recarrega as regras a cada avaliação: atualizações valem sem reiniciar o programa
-            import importlib
-            import avaliacao as _av
-            import robo as _rb
-            import aprendizado as _ap
-            import evidencias as _evm
-            importlib.reload(_ap)
-            importlib.reload(_evm)
-            importlib.reload(_av)
-            importlib.reload(_rb)
-            coleta = _rb.Robo(cidade, uf, poder, site, mostrar, log).executar()
+            _av, _rb = _modulos()
+            coleta, mensagem = etapa(_av, _rb, log)
             log("Calculando a nota…")
             res = _av.avaliar(coleta)
-            nome = "%s_%s-%s_%s" % (datetime.date.today().isoformat(), slug(cidade, "-"), uf.lower(), poder)
-            if hasattr(_av, "pos_processar"):  # comparação com a anterior e versão para o cliente
-                res = _av.pos_processar(res, coleta, PASTA_REL, nome)
+            nome = nome_relatorio(coleta["cidade"], coleta["uf"], coleta["poder"])
+            res = _av.pos_processar(res, coleta, PASTA_REL, nome)  # aprendizado, comparação com a anterior, versão do cliente
             with open(os.path.join(PASTA_REL, nome + ".html"), "w", encoding="utf-8") as f:
                 f.write(_av.gerar_html(res))
             with open(os.path.join(PASTA_REL, nome + ".json"), "w", encoding="utf-8") as f:
                 json.dump({"resultado": res, "coleta": coleta}, f, ensure_ascii=False, indent=1, default=str)
             for aviso in coleta.get("avisos", []):
                 log("Aviso: " + aviso)
-            log("Pronto! Índice %.1f%% — nível %s." % (res["indice"], res["nivel"]))
+            log(mensagem(res))
             job.update(status="pronto", relatorio=nome + ".html", indice=res["indice"], nivel=res["nivel"],
                        cliente=res.get("arquivo_cliente"), res={k: v for k, v in res.items() if k not in ("resultados", "coleta")})
         except Exception as erro:
             log("Erro: %s" % erro)
-            job["detalhe"] = traceback.format_exc()
-            job["status"] = "erro"
+            job.update(status="erro", erro=str(erro), detalhe=traceback.format_exc())
+            print(job["detalhe"])  # fica também na janela preta, para diagnóstico
+
+
+def trabalhar(tid, cidade, uf, poder, site, mostrar):
+    def etapa(_av, _rb, log):
+        coleta = _rb.Robo(cidade, uf, poder, site, mostrar, log).executar()
+        return coleta, lambda res: "Pronto! Índice %.1f%% — nível %s." % (res["indice"], res["nivel"])
+    _executar(tid, etapa)
 
 
 def reconferir(tid, arquivo):
     """Confere de novo só as pendências de uma avaliação salva (bem mais rápido que avaliar tudo)."""
-    job = TRABALHOS[tid]
+    def etapa(_av, _rb, log):
+        with open(os.path.join(PASTA_REL, arquivo), encoding="utf-8") as f:
+            salvo = json.load(f)
+        antigo, coleta_antiga = salvo["resultado"], salvo["coleta"]
+        alvos = _av.alvos_reconferir(antigo)
+        log("Avaliação de %s: %d pendências para conferir de novo." % (antigo.get("data"), len(alvos)))
+        robo = _rb.Robo(coleta_antiga["cidade"], coleta_antiga["uf"], coleta_antiga["poder"], None, False, log)
+        coleta = robo.reconferir(coleta_antiga, alvos)
 
-    def log(msg):
-        job["log"].append(datetime.datetime.now().strftime("%H:%M:%S ") + msg)
-
-    with TRAVA:
-        try:
-            job["status"] = "rodando"
-            import importlib
-            import avaliacao as _av
-            import robo as _rb
-            import aprendizado as _ap
-            import evidencias as _evm
-            importlib.reload(_ap)
-            importlib.reload(_evm)
-            importlib.reload(_av)
-            importlib.reload(_rb)
-            with open(os.path.join(PASTA_REL, arquivo), encoding="utf-8") as f:
-                salvo = json.load(f)
-            antigo, coleta_antiga = salvo["resultado"], salvo["coleta"]
-            alvos = _av.alvos_reconferir(antigo)
-            log("Avaliação de %s: %d pendências para conferir de novo." % (antigo.get("data"), len(alvos)))
-            robo = _rb.Robo(coleta_antiga["cidade"], coleta_antiga["uf"], coleta_antiga["poder"], None, False, log)
-            coleta = robo.reconferir(coleta_antiga, alvos)
-            log("Calculando a nota…")
-            res = _av.avaliar(coleta)
-            nome = "%s_%s-%s_%s" % (datetime.date.today().isoformat(), slug(coleta["cidade"], "-"), coleta["uf"].lower(),
-                                    coleta["poder"])
-            res = _av.pos_processar(res, coleta, PASTA_REL, nome)
-            with open(os.path.join(PASTA_REL, nome + ".html"), "w", encoding="utf-8") as f:
-                f.write(_av.gerar_html(res))
-            with open(os.path.join(PASTA_REL, nome + ".json"), "w", encoding="utf-8") as f:
-                json.dump({"resultado": res, "coleta": coleta}, f, ensure_ascii=False, indent=1, default=str)
+        def mensagem(res):
             an = res.get("anterior") or {}
-            log("Pronto! Índice %.1f%% (antes %.1f%%) — %d itens melhoraram, %d pioraram." % (
-                res["indice"], an.get("indice") or 0, len(an.get("melhorou", [])), len(an.get("piorou", []))))
-            job.update(status="pronto", relatorio=nome + ".html", indice=res["indice"], nivel=res["nivel"],
-                       cliente=res.get("arquivo_cliente"))
-        except Exception as erro:
-            log("ERRO: %s" % erro)
-            job.update(status="erro", erro=str(erro))
+            return "Pronto! Índice %.1f%% (antes %.1f%%) — %d itens melhoraram, %d pioraram." % (
+                res["indice"], an.get("indice") or 0, len(an.get("melhorou", [])), len(an.get("piorou", [])))
+        return coleta, mensagem
+    _executar(tid, etapa)
+
+
+def ocupado():
+    """Já tem avaliação ou fila rodando? (a fila solta a trava entre um órgão e outro)"""
+    return TRAVA.locked() or any(l.get("status") == "rodando" for l in LOTES.values())
 
 
 def _modulo_aprendizado():
@@ -265,7 +272,7 @@ class Tela(BaseHTTPRequestHandler):
             arquivo = os.path.basename(dados.get("relatorio", "")).replace(".html", ".json")
             if not re.fullmatch(r"[\w.\-]+\.json", arquivo) or not os.path.exists(os.path.join(PASTA_REL, arquivo)):
                 return self.responder({"erro": "Avaliação não encontrada."}, codigo=404)
-            if TRAVA.locked():
+            if ocupado():
                 return self.responder({"erro": "Já tem uma avaliação rodando. Espere terminar."}, codigo=409)
             tid = uuid.uuid4().hex[:10]
             TRABALHOS[tid] = {"status": "na fila", "log": [], "municipio": arquivo, "poder": ""}
@@ -294,7 +301,7 @@ class Tela(BaseHTTPRequestHandler):
         poder = dados.get("poder")
         if "/" not in municipio or poder not in ("executivo", "camara", "rpps"):
             return self.responder({"erro": "Escolha a cidade na lista (formato Cidade/UF) e o poder."}, codigo=400)
-        if TRAVA.locked():
+        if ocupado():
             return self.responder({"erro": "Já tem uma avaliação rodando. Espere ela terminar."}, codigo=409)
         cidade, uf = municipio.rsplit("/", 1)
         tid = uuid.uuid4().hex[:10]

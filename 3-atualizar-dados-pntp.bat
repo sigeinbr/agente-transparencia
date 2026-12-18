@@ -14,7 +14,7 @@ if not exist ".venv\Scripts\python.exe" (
   pause
   exit /b 1
 )
-".venv\Scripts\python.exe" -m pip install openpyxl >nul 2>nul
+".venv\Scripts\python.exe" -m pip install -r requirements.txt >nul 2>nul
 set /p ZIP="Arquivo ZIP: "
 set ZIP=%ZIP:"=%
 ".venv\Scripts\python.exe" ferramentas\atualizar_dados_pntp.py "%ZIP%"

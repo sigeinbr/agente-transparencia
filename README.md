@@ -10,7 +10,9 @@ dos 3 cliques, confere cada critério e gera a nota, o nível e um plano de melh
 2. `2-iniciar.bat` — abre o programa no navegador (http://127.0.0.1:8765).
 3. Escolha a cidade e o poder e clique em **Avaliar**, ou monte uma fila com **+ Adicionar à fila**.
 
-Os relatórios ficam na pasta `relatorios/` (fora do Git).
+Os relatórios ficam na pasta `relatorios/` (fora do Git), com data e hora no nome: avaliar o mesmo órgão duas vezes no dia não apaga a primeira.
+
+Antes de enviar uma mudança de código ao Git, rode `5-testes.bat` (menos de 1 minuto, sem navegador).
 
 ## Pastas e arquivos
 
@@ -24,6 +26,8 @@ Os relatórios ficam na pasta `relatorios/` (fora do Git).
 | `app/divergencia.json` | Calibração: diferença medida entre o robô e o PNTP (faixa provável) |
 | `app/dados/` | Dados abertos do PNTP 2026 compactados (notas, respostas e datas) |
 | `app/index.html` | Tela do programa |
+| `testes/` | Testes automáticos do motor e do servidor (`5-testes.bat`) |
+| `requirements.txt` | Versões fixas dos componentes instalados pelo `1-instalar.bat` |
 
 ## Documentação
 
