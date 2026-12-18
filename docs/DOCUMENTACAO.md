@@ -168,6 +168,9 @@ A maior parte da manutenção é de dados e regras, não de código. Toda mudan�
 - O repositório é **público**. A pasta `relatorios` nunca vai para o Git (tem dados de clientes); `aprendizado` vai e contém endereços de portais públicos.
 - Não editar à mão os arquivos de `aprendizado/`; usar a tela.
 - Depois de mudar `app.py`, reiniciar o programa.
+- O programa só aceita pedidos da própria tela: endereço `127.0.0.1` ou `localhost`, pedidos de escrita só em JSON e sem origem de outro site. Assim, um site aberto no navegador não consegue aprovar regras, registrar correções nem iniciar avaliações. A tela Aprendizado só aprova regras que o sistema propôs.
+- A pasta `aprendizado/` tem uma trava entre programas (`aprendizado/.trava`, fora do Git): a calibração e a tela podem rodar juntas sem apagar o que a outra gravou.
+- Nos relatórios, só endereços `http(s)` viram link clicável. Os links da base do PNTP são digitados pelos órgãos e trazem também `javascript:` e `file:///`.
 - Antes de commit, rodar `5-testes.bat`. Se um erro aparecer durante uma avaliação, o detalhe completo fica na janela preta e em `/api/status`.
 
 ## Calibração e limitações

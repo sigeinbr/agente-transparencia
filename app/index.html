@@ -175,7 +175,7 @@ const NOMES = {executivo: 'Prefeitura', camara: 'Câmara', rpps: 'RPPS'};
 let fila = [];
 function desenharFila() {
   $('fila').innerHTML = fila.length ? '<small>Fila (' + fila.length + '):</small> ' + fila.map((f, i) =>
-    '<span class="chip">' + f.municipio + ' – ' + NOMES[f.poder] + '<b onclick="fila.splice(' + i + ',1);desenharFila()">✕</b></span>').join('') : '';
+    '<span class="chip">' + esc(f.municipio) + ' – ' + NOMES[f.poder] + '<b onclick="fila.splice(' + i + ',1);desenharFila()">✕</b></span>').join('') : '';
   $('btn').textContent = fila.length ? 'Avaliar a fila (' + fila.length + ')' : 'Avaliar';
 }
 $('btn_add').onclick = () => {
@@ -189,7 +189,7 @@ async function acompanharLote() {
   if (l.status === 'desconhecido') { localStorage.removeItem('lote'); $('btn').disabled = false; return; }
   $('andamento').style.display = 'block';
   const icone = {'na fila': '⏳', rodando: '▶', pronto: '✔', erro: '✘', cancelado: '–'};
-  $('lista_lote').innerHTML = l.itens.map((it, i) => '<div>' + (icone[it.status] || '') + ' ' + (i + 1) + '/' + l.itens.length + ' · <b>' + it.municipio + '</b> – ' + NOMES[it.poder]
+  $('lista_lote').innerHTML = l.itens.map((it, i) => '<div>' + (icone[it.status] || '') + ' ' + (i + 1) + '/' + l.itens.length + ' · <b>' + esc(it.municipio) + '</b> – ' + NOMES[it.poder]
     + (it.indice != null ? ' · <b>' + it.indice.toFixed(1) + '%</b> ' + it.nivel + ' · <a target="_blank" href="/relatorios/' + it.relatorio + '">relatório</a>'
        + (it.cliente ? ' · <a target="_blank" href="/relatorios/' + it.cliente + '">versão do cliente</a>' : '') : '')
     + (it.status === 'erro' ? ' <span style="color:#c62828">falhou</span>' : '') + '</div>').join('');

@@ -27,6 +27,18 @@ os.makedirs(PASTA_DADOS, exist_ok=True)
 
 TRABALHOS = {}
 TRAVA = threading.Lock()
+MAX_TRABALHOS = 200  # trabalhos terminados guardados na memória (os relatórios ficam no disco)
+MAX_CORPO = 1_000_000  # tamanho máximo de um pedido (1 MB)
+
+
+def novo_trabalho(**dados):
+    """Registra um trabalho na fila e esquece os terminados mais antigos, para a memória não crescer sem fim."""
+    terminados = [t for t, j in TRABALHOS.items() if j.get("status") in ("pronto", "erro")]
+    for t in terminados[:max(0, len(TRABALHOS) - MAX_TRABALHOS)]:
+        TRABALHOS.pop(t, None)
+    tid = uuid.uuid4().hex[:10]
+    TRABALHOS[tid] = dict({"status": "na fila", "log": []}, **dados)
+    return tid
 
 
 def municipios():
@@ -174,8 +186,7 @@ def rodar_lote(lid):
             it["status"] = "cancelado"
             continue
         cidade, uf = it["municipio"].rsplit("/", 1)
-        tid = uuid.uuid4().hex[:10]
-        TRABALHOS[tid] = {"status": "na fila", "log": [], "municipio": it["municipio"], "poder": it["poder"]}
+        tid = novo_trabalho(municipio=it["municipio"], poder=it["poder"])
         it.update(id=tid, status="rodando", inicio=datetime.datetime.now().strftime("%H:%M"))
         trabalhar(tid, cidade, uf, it["poder"], None, False)
         job = TRABALHOS[tid]
@@ -192,6 +203,30 @@ def rodar_lote(lid):
     lote["fim"] = datetime.datetime.now().strftime("%H:%M")
 
 
+HOSTS_LOCAIS = {"127.0.0.1", "localhost"}
+
+
+def host_local(host):
+    """O cabeçalho Host é deste computador? (barra o ataque de DNS rebinding, em que um site usa um nome próprio
+    apontado para 127.0.0.1 para ler as respostas do programa)"""
+    try:
+        return urlparse("//" + (host or "")).hostname in HOSTS_LOCAIS
+    except ValueError:
+        return False
+
+
+def origem_local(origem):
+    try:
+        u = urlparse(origem or "")
+        return u.scheme == "http" and u.hostname in HOSTS_LOCAIS
+    except ValueError:
+        return False
+
+
+class PedidoInvalido(Exception):
+    pass
+
+
 class Tela(BaseHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -204,10 +239,47 @@ class Tela(BaseHTTPRequestHandler):
         self.send_response(codigo)
         self.send_header("Content-Type", tipo)
         self.send_header("Content-Length", str(len(corpo)))
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("X-Frame-Options", "SAMEORIGIN")
+        self.send_header("Referrer-Policy", "no-referrer")  # não manda o endereço do relatório aos portais abertos por ele
         self.end_headers()
         self.wfile.write(corpo)
 
+    def recusa(self, escrita=False):
+        """Motivo para recusar o pedido, ou None. Só a tela do próprio programa pode usá-lo: um site aberto no
+        navegador não pode aprovar regras, registrar correções nem iniciar avaliações (CSRF)."""
+        if not host_local(self.headers.get("Host")):
+            return "Endereço não permitido. Abra o programa por http://127.0.0.1:%d" % PORTA
+        if escrita:
+            origem = self.headers.get("Origin")
+            if origem is not None and not origem_local(origem):
+                return "Pedido vindo de outro site recusado."
+            if self.headers.get("Sec-Fetch-Site") == "cross-site":
+                return "Pedido vindo de outro site recusado."
+            # formulários e fetch "simples" de outros sites não conseguem mandar application/json sem permissão
+            if not (self.headers.get("Content-Type") or "").lower().startswith("application/json"):
+                return "Pedido precisa ser JSON (Content-Type: application/json)."
+        return None
+
+    def ler_json(self):
+        try:
+            tamanho = int(self.headers.get("Content-Length") or 0)
+        except ValueError:
+            raise PedidoInvalido("Content-Length inválido.")
+        if tamanho < 0 or tamanho > MAX_CORPO:
+            raise PedidoInvalido("Pedido grande demais.")
+        try:
+            dados = json.loads(self.rfile.read(tamanho) or b"{}")
+        except (ValueError, UnicodeDecodeError):
+            raise PedidoInvalido("Pedido com JSON inválido.")
+        if not isinstance(dados, dict):
+            raise PedidoInvalido("Pedido com JSON inválido.")
+        return dados
+
     def do_GET(self):
+        motivo = self.recusa()
+        if motivo:
+            return self.responder({"erro": motivo}, codigo=403)
         u = urlparse(self.path)
         if u.path in ("/", "/index.html"):
             with open(os.path.join(PASTA, "index.html"), encoding="utf-8") as f:
@@ -226,7 +298,9 @@ class Tela(BaseHTTPRequestHandler):
             return self.responder({"lote": lote, "job": None if lote else job})
         if u.path == "/api/status":
             tid = parse_qs(u.query).get("id", [""])[0]
-            return self.responder(TRABALHOS.get(tid, {"status": "desconhecido", "log": []}))
+            job = TRABALHOS.get(tid, {"status": "desconhecido", "log": []})
+            # cópia: a avaliação continua escrevendo no trabalho enquanto a resposta é montada
+            return self.responder(dict(job, log=list(job.get("log", []))))
         if u.path == "/api/lote":
             lid = parse_qs(u.query).get("id", [""])[0]
             lote = LOTES.get(lid)
@@ -257,59 +331,58 @@ class Tela(BaseHTTPRequestHandler):
         return self.responder({"erro": "não encontrado"}, codigo=404)
 
     def do_POST(self):
-        if urlparse(self.path).path in ("/api/feedback", "/api/aprendizado"):
-            tamanho = int(self.headers.get("Content-Length", 0))
-            dados = json.loads(self.rfile.read(tamanho) or b"{}")
+        motivo = self.recusa(escrita=True)
+        if motivo:
+            return self.responder({"erro": motivo}, codigo=403)
+        try:
+            dados = self.ler_json()
+        except PedidoInvalido as erro:
+            return self.responder({"erro": str(erro)}, codigo=400)
+        rota = urlparse(self.path).path
+        if rota in ("/api/feedback", "/api/aprendizado"):
             apr = _modulo_aprendizado()
-            if urlparse(self.path).path == "/api/feedback":
-                r = apr.registrar_feedback(dados)
-            else:
-                r = apr.decidir(dados, _todos_criterios())
+            r = apr.registrar_feedback(dados) if rota == "/api/feedback" else apr.decidir(dados, _todos_criterios())
             return self.responder(r, codigo=400 if r.get("erro") else 200)
-        if urlparse(self.path).path == "/api/reconferir":
-            tamanho = int(self.headers.get("Content-Length", 0))
-            dados = json.loads(self.rfile.read(tamanho) or b"{}")
-            arquivo = os.path.basename(dados.get("relatorio", "")).replace(".html", ".json")
+        if rota == "/api/reconferir":
+            arquivo = os.path.basename(str(dados.get("relatorio") or "")).replace(".html", ".json")
             if not re.fullmatch(r"[\w.\-]+\.json", arquivo) or not os.path.exists(os.path.join(PASTA_REL, arquivo)):
                 return self.responder({"erro": "Avaliação não encontrada."}, codigo=404)
             if ocupado():
                 return self.responder({"erro": "Já tem uma avaliação rodando. Espere terminar."}, codigo=409)
-            tid = uuid.uuid4().hex[:10]
-            TRABALHOS[tid] = {"status": "na fila", "log": [], "municipio": arquivo, "poder": ""}
+            tid = novo_trabalho(municipio=arquivo, poder="")
             threading.Thread(target=reconferir, args=(tid, arquivo), daemon=True).start()
             return self.responder({"id": tid})
-        if urlparse(self.path).path == "/api/lote":
-            tamanho = int(self.headers.get("Content-Length", 0))
-            dados = json.loads(self.rfile.read(tamanho) or b"{}")
+        if rota == "/api/lote":
             if dados.get("cancelar"):
                 if dados["cancelar"] in LOTES:
                     LOTES[dados["cancelar"]]["cancelado"] = True
                 return self.responder({"ok": True})
-            itens = ler_lista(dados.get("lista", ""))
+            itens = ler_lista(str(dados.get("lista") or ""))
             if not itens:
                 return self.responder({"erro": "Nenhuma linha válida. Use uma por linha: Cidade/UF - Prefeitura, Câmara ou RPPS."}, codigo=400)
+            if ocupado():
+                return self.responder({"erro": "Já tem uma avaliação ou fila rodando. Espere terminar."}, codigo=409)
             lid = uuid.uuid4().hex[:10]
             LOTES[lid] = {"status": "rodando", "itens": itens, "inicio": datetime.datetime.now().strftime("%H:%M"),
                           "nome": datetime.datetime.now().strftime("%Y-%m-%d_%H%M") + "_lote"}
             threading.Thread(target=rodar_lote, args=(lid,), daemon=True).start()
             return self.responder({"id": lid, "itens": len(itens)})
-        if urlparse(self.path).path != "/api/avaliar":
+        if rota != "/api/avaliar":
             return self.responder({"erro": "não encontrado"}, codigo=404)
-        tamanho = int(self.headers.get("Content-Length", 0))
-        dados = json.loads(self.rfile.read(tamanho) or b"{}")
-        municipio = (dados.get("municipio") or "").strip()
+        municipio = str(dados.get("municipio") or "").strip()
         poder = dados.get("poder")
         if "/" not in municipio or poder not in ("executivo", "camara", "rpps"):
             return self.responder({"erro": "Escolha a cidade na lista (formato Cidade/UF) e o poder."}, codigo=400)
+        site = str(dados.get("site") or "").strip() or None
+        if site and not re.match(r"^(https?://)?[\w.-]+\.[a-z]{2,}([/:?#]|$)", site, re.I):
+            return self.responder({"erro": "Endereço do site inválido."}, codigo=400)
         if ocupado():
             return self.responder({"erro": "Já tem uma avaliação rodando. Espere ela terminar."}, codigo=409)
         cidade, uf = municipio.rsplit("/", 1)
-        tid = uuid.uuid4().hex[:10]
-        TRABALHOS[tid] = {"status": "na fila", "log": [], "municipio": municipio, "poder": poder}
+        tid = novo_trabalho(municipio=municipio, poder=poder)
         threading.Thread(target=trabalhar, daemon=True,
-                         args=(tid, cidade, uf, poder, dados.get("site"), bool(dados.get("mostrar")))).start()
+                         args=(tid, cidade, uf, poder, site, bool(dados.get("mostrar")))).start()
         return self.responder({"id": tid})
-
 
 if __name__ == "__main__":
     servidor = ThreadingHTTPServer(("127.0.0.1", PORTA), Tela)

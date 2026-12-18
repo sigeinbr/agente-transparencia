@@ -733,6 +733,18 @@ def _e(x):
     return html.escape(str(x if x is not None else ""))
 
 
+def _a(url, texto="abrir"):
+    """Link para uma página externa. Só vira link clicável se for http(s): os links da base do PNTP são digitados
+    pelos órgãos e trazem de tudo (javascript:, file:///C:/Users/..., blob:), e um javascript: rodaria dentro do
+    programa ao ser clicado."""
+    u = str(url or "").strip()
+    if not u:
+        return "—"
+    if not re.match(r"https?://", u, re.I):
+        return '<span title="%s">%s (link não é http)</span>' % (_e(u), _e(texto))
+    return '<a href="%s" target="_blank" rel="noopener noreferrer">%s</a>' % (_e(u), _e(texto))
+
+
 def _icone(ok):
     return "✔" if ok is True else ("✘" if ok is False else "?")
 
@@ -823,10 +835,10 @@ def _secao_evidencias(res):
             marcas.append(_e(_ev.MOTIVO[l["motivo"]]) + (": " + _e(l["motivo_detalhe"]) if l.get("motivo_detalhe") else ""))
         if l.get("robo_generico") and not l["generico"]:
             marcas.append("robô indicou página genérica")
-        robo = ('<a href="%s" target="_blank">abrir</a>' % _e(l["evidencia_robo"])) if l["evidencia_robo"] else "—"
-        linhas.append("<tr><td>%s</td><td>%s</td><td><a href='%s' target='_blank' title='%s'>abrir</a></td><td>%s</td>"
+        robo = _a(l["evidencia_robo"])
+        linhas.append("<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td>"
                       "<td><span class='st %s'%s>%s</span></td><td><small>%s</small></td></tr>" % (
-                          _e(l["id"]), _e(l["texto"]), _e(l["link_pntp"]), _e(l["link_pntp"]), robo,
+                          _e(l["id"]), _e(l["texto"]), _a(l["link_pntp"]), robo,
                           cor[l["categoria"]] if l["pntp_atende"] and not l["generico"] else "",
                           "" if l["pntp_atende"] and not l["generico"] else " style='color:#888;font-weight:400'",
                           _e(_ev.ROTULO[l["categoria"]]), " · ".join(marcas)))
@@ -871,8 +883,8 @@ def _secao_etapas(res, cliente=False):
             ac = x.get("aceite_tribunal")
             lin.append("<tr><td>%s</td><td>%s%s</td><td>%s</td><td>%s</td><td>%s</td>%s</tr>" % (
                 _e(x["id"]), _e(x["texto"]), _icone_ajuda(x["id"], res["coleta"]["poder"]), _pts(x["pontos"]),
-                ("<a href='%s' target='_blank'>abrir</a>" % _e(x["evidencia"])) if x.get("evidencia") else "—",
-                ("<a href='%s' target='_blank'>abrir</a>" % _e(x["link_pntp"])) if str(x.get("link_pntp") or "").startswith("http") else "—",
+                _a(x.get("evidencia")),
+                _a(x["link_pntp"]) if str(x.get("link_pntp") or "").startswith("http") else "—",
                 ("<td>%d%%</td>" % round(100 * ac) if ac is not None else "<td>—</td>") if extra else ""))
         return "<table>%s%s</table>" % (cab, "".join(lin))
 
@@ -1038,7 +1050,7 @@ def gerar_html(res):
         return "<tr><th>%s</th><td>%s</td></tr>" % (_e(rotulo), valor)
 
     def link(url):
-        return '<a href="%s" target="_blank">%s</a>' % (_e(url), _e(url)) if url else "—"
+        return _a(url, url)
 
     def sim_nao(v):
         return '<span class="ok">Sim</span>' if v else '<span class="nao">Não</span>'
@@ -1082,14 +1094,14 @@ def gerar_html(res):
             pc = portal.get("cliques")
             if r["cliques"] is not None and pc and r["cliques"] > pc:
                 cliques += "<br><small>%d até o portal + %d no portal</small>" % (pc, r["cliques"] - pc)
-            evid = '<a href="%s" target="_blank">abrir</a>' % _e(r["evidencia"]) if r["evidencia"] else "—"
+            evid = _a(r["evidencia"])
             caminho = " › ".join(r.get("caminho") or [])
             of = r.get("oficial")
             if of:
                 of_itens = " ".join('<span class="it">%s %s</span>' % (ch.upper(), "✔" if ch.isupper() else "✘") for ch in sorted(of["itens"], key=lambda c: "DASGF".index(c.upper())))
                 of_cel = "<span class='st %s'>%s</span><br>%s" % ("ok" if of["atende"] else "nao", "Atende" if of["atende"] else "Não atende", of_itens)
                 if of.get("link"):
-                    of_cel += '<br><a href="%s" target="_blank">evidência oficial</a>' % _e(of["link"])
+                    of_cel += '<br>' + _a(of["link"], "evidência oficial")
                 diverge = r["status"] != "manual" and (r["status"] in ("atende", "parcial")) != bool(of["atende"])
             else:
                 of_cel, diverge = "—", False

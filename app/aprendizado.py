@@ -16,16 +16,19 @@ Tudo fica na pasta "aprendizado", ao lado de "relatorios":
   residuos.json      diferença entre a nota oficial e a do robô, por órgão (ajusta a faixa provável)
   regras.json        regras aprovadas (palavras a procurar / a ignorar) e propostas ignoradas
 """
+import contextlib
 import datetime
 import json
 import os
 import re
 import threading
+import time
 import unicodedata
 
 PASTA_APP = os.path.dirname(os.path.abspath(__file__))
 PASTA = os.path.join(os.path.dirname(PASTA_APP), "aprendizado")
 TRAVA = threading.Lock()
+ESPERA_TRAVA_SEG = 120  # quanto esperar outro processo terminar de gravar antes de desistir
 
 # quantos órgãos diferentes precisam confirmar um nome de página para ele virar proposta
 MIN_ORGAOS = 4
@@ -48,6 +51,49 @@ def chave_orgao(cidade, uf, poder):
 
 def _arq(nome):
     return os.path.join(PASTA, nome)
+
+
+@contextlib.contextmanager
+def _trava():
+    """Só um por vez lê-e-grava os arquivos do aprendizado, mesmo em programas diferentes (a tela e a calibração
+    rodando juntas). A trava do Python sozinha não basta: ela só vale dentro de um processo e é recriada quando o
+    módulo é recarregado a cada avaliação."""
+    with TRAVA:
+        os.makedirs(PASTA, exist_ok=True)
+        with open(_arq(".trava"), "a+b") as f:
+            limite = time.time() + ESPERA_TRAVA_SEG
+            while True:
+                try:
+                    _bloquear(f)
+                    break
+                except OSError:
+                    if time.time() > limite:
+                        raise TimeoutError("o aprendizado está ocupado por outro programa há mais de %d s" % ESPERA_TRAVA_SEG)
+                    time.sleep(0.2)
+            try:
+                yield
+            finally:
+                _liberar(f)
+
+
+if os.name == "nt":
+    import msvcrt
+
+    def _bloquear(f):
+        f.seek(0)
+        msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+
+    def _liberar(f):
+        f.seek(0)
+        msvcrt.locking(f.fileno(), msvcrt.LK_UNLCK, 1)
+else:
+    import fcntl
+
+    def _bloquear(f):
+        fcntl.flock(f.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+
+    def _liberar(f):
+        fcntl.flock(f.fileno(), fcntl.LOCK_UN)
 
 
 def _ler(nome, padrao):
@@ -150,7 +196,7 @@ def registrar_avaliacao(res, coleta):
         return None
 
     novas = 0
-    with TRAVA:
+    with _trava():
         obs = _ler("observacoes.json", {})
         mem = _ler("memoria.json", {})
         resid = _ler("residuos.json", {})
@@ -216,7 +262,7 @@ def registrar_feedback(dados):
     if link and not re.match(r"^https?://", link):
         return {"erro": "O link precisa começar com http:// ou https://"}
     hoje = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
-    with TRAVA:
+    with _trava():
         cor = _ler("correcoes.json", [])
         cor.append({"orgao": chave, "criterio": cid, "veredito": veredito, "url_robo": dados.get("url_robo"),
                     "frase": dados.get("frase"), "link": link or None, "relatorio": dados.get("relatorio"), "data": hoje})
@@ -301,11 +347,17 @@ def decidir(dados, criterios):
     if acao not in ("aprovar", "ignorar", "desfazer") or len(partes) != 3 or partes[1] not in ("palavras", "excluir"):
         return {"erro": "Decisão inválida."}
     cid, tipo, frase = partes
-    with TRAVA:
+    with _trava():
         reg = _ler("regras.json", {})
         aprov = reg.setdefault("aprovadas", {})
         ignor = reg.setdefault("ignoradas", [])
         hist = reg.setdefault("historico", [])
+        # só se aprova ou ignora o que o sistema propôs, e só se desfaz o que foi aprovado: uma regra inventada
+        # (ex.: ignorar "receitas" no 3.1) zeraria o critério em todos os órgãos
+        if acao in ("aprovar", "ignorar") and ident not in {p["id"] for p in propostas(criterios)}:
+            return {"erro": "Esta proposta não existe mais. Atualize a página."}
+        if acao == "desfazer" and frase not in aprov.get(cid, {}).get(tipo, []):
+            return {"erro": "Esta regra não está aprovada."}
         if acao == "aprovar":
             lista = aprov.setdefault(cid, {}).setdefault(tipo, [])
             if frase not in lista:

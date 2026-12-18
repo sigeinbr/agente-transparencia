@@ -843,7 +843,7 @@ class Robo:
         from playwright.sync_api import sync_playwright
 
         with sync_playwright() as p:
-            nav = None
+            nav, ultimo_erro = None, ""
             # 1º: o Microsoft Edge instalado no Windows (navegador comum, atualizado, aceito pelos sites)
             # 2º: o Chrome instalado; 3º: o navegador interno do Playwright
             for canal in CONFIG["navegadores"]:
@@ -852,8 +852,12 @@ class Robo:
                         else p.chromium.launch(headless=not self.mostrar, args=CONFIG["args_navegador"])
                     self.log("Navegador do robô: %s %s" % (canal or "Chromium (interno)", nav.version))
                     break
-                except Exception:
+                except Exception as erro:
+                    ultimo_erro = erro
                     continue
+            if nav is None:
+                raise RuntimeError("Não consegui abrir nenhum navegador (Edge, Chrome ou o Chromium do robô). "
+                                   "Rode o 1-instalar.bat de novo. Detalhe: %s" % (str(ultimo_erro).splitlines() or [""])[0][:200])
             versao = (nav.version or "150").split(".")[0]
             agente = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
                       "Chrome/%s.0.0.0 Safari/537.36 Edg/%s.0.0.0" % (versao, versao))
