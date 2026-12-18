@@ -879,7 +879,6 @@ def _secao_etapas(res, cliente=False):
     au = et.get("aceite_tribunal_uf")
     resumo = (
         "<table class='info'>"
-        "<tr><th>Nota técnica do robô (o que está publicado hoje)</th><td><b>%s%%</b></td></tr>"
         "<tr><th>Nota oficial do PNTP</th><td><b>%s%%</b></td></tr>"
         "<tr><th>Diferença explicada por:</th><td></td></tr>"
         "<tr><th>&nbsp;&nbsp;O órgão não declarou o que publica (%d critérios)</th><td>%s pts</td></tr>"
@@ -888,7 +887,7 @@ def _secao_etapas(res, cliente=False):
         "<tr><th>&nbsp;&nbsp;Itens de atualidade, série, gravação e filtro</th><td>%s pts</td></tr>"
         "<tr><th>Nota oficial se o órgão tivesse declarado tudo o que publica</th><td><b>%s%%</b></td></tr>"
         "%s</table>") % (
-        ("%.1f" % res["indice"]).replace(".", ","), ("%.2f" % (of.get("indice") or 0)).replace(".", ","),
+        ("%.2f" % (of.get("indice") or 0)).replace(".", ","),
         len(nd), _pts(p["nao_declarado"]), len(g["recusado_tribunal"]), _pts(p["recusado_tribunal"]),
         len(g["robo_nao_achou"]), _pts(p["robo_nao_achou"]), _pts(p["itens"]),
         ("%.1f" % et["oficial_se_declarasse"]).replace(".", ","),
@@ -960,9 +959,7 @@ def _card_faixa(res):
     rigor = ("O Tribunal de Contas de %s aceitou %d%% do que os órgãos declararam no último ciclo; "
              "por isso a nota provável desconta %s pontos da nota técnica. " % (
                  _e(res["coleta"].get("uf")), round(100 * au), ("%.1f" % res.get("ajuste_tribunal", 0)).replace(".", ","))) if au else ""
-    return ('<div class="card"><div>Nota provável no PNTP</div><div class="nota" style="color:#1d3557">{p}%</div>'
-            '<small>{rigor}Faixa: entre <b>{a}%</b> e <b>{b}%</b> (diferença medida em {n} órgãos com nota oficial). '
-            'Se o órgão deixar de declarar o que publica, a nota oficial fica abaixo da faixa.</small></div>').format(
+    return ('<div class="card"><div>Nota provável no PNTP</div><div class="nota" style="color:#1d3557">{p}%</div></div>').format(
         p=("%.1f" % fx["provavel"]).replace(".", ","), a=("%.1f" % fx["min"]).replace(".", ","), rigor=rigor,
         b=("%.1f" % fx["max"]).replace(".", ","), n=fx.get("amostras") or "vários")
 
@@ -1154,7 +1151,6 @@ pre{{white-space:pre-wrap;background:#fafafa;border:1px solid #ddd;padding:12px;
 </style></head><body><div class="pg">
 <header><h1>{orgao}</h1><p>{poder} · {cidade}/{uf} · avaliado em {data}</p></header>
 <div class="cards">
- <div class="card"><div>Nota técnica (o que está publicado)</div><div class="nota">{indice:.1f}%</div><small>Pela fórmula do PNTP, com o que o robô encontrou no portal. Mínimo garantido: {indice_min:.1f}% (se nenhum item "?" for aceito)</small></div>
  <div class="card"><div>Nível</div><div class="nivel">{nivel}</div><small>{essenciais}</small></div>
  {card_faixa}
  {card_oficial}
