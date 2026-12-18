@@ -30,9 +30,17 @@ exit /b 1
 :tem_python
 echo Python encontrado: %PY%
 echo.
-echo [1/3] Criando o ambiente do programa...
-if exist ".venv" rmdir /s /q ".venv"
+echo [1/3] Preparando o ambiente do programa...
+rem ambiente que ja funciona e reaproveitado: apagar a pasta com o programa aberto quebra a instalacao
+if exist ".venv\Scripts\python.exe" ".venv\Scripts\python.exe" -m pip --version >nul 2>nul && (
+  echo O ambiente ja existe: so vou atualizar as bibliotecas.
+  goto instalar
+)
+if exist ".venv" rmdir /s /q ".venv" >nul 2>nul
+if exist ".venv" goto em_uso
 "%PY%" -m venv .venv || goto erro
+
+:instalar
 
 echo [2/3] Instalando o Playwright (navegador do robo)...
 ".venv\Scripts\python.exe" -m pip install --upgrade pip >nul
@@ -46,8 +54,18 @@ echo Instalacao concluida! Agora de dois cliques em 2-iniciar.bat
 pause
 exit /b 0
 
+:em_uso
+echo.
+echo O programa parece estar aberto: a pasta .venv esta em uso.
+echo Feche a janela preta do 2-iniciar.bat (e qualquer avaliacao rodando)
+echo e rode este arquivo de novo.
+pause
+exit /b 1
+
 :erro
 echo.
+echo Se o erro fala em "Acesso negado" ou "Permission denied", feche a janela
+echo preta do 2-iniciar.bat e rode este arquivo de novo.
 echo Algo deu errado na instalacao. Tire um print desta janela e me mande.
 pause
 exit /b 1
