@@ -56,7 +56,7 @@ Uma avaliação leva de 5 a 25 minutos e passa por seis etapas, sempre nesta ord
 1. **Achar o site.** A partir de cidade, UF e poder (Prefeitura, Câmara ou RPPS), o robô testa os endereços padrão (`.gov.br`, `.leg.br`) e o site que o próprio órgão cadastrou no PNTP. Avisa quando o site bloqueia robôs (página inicial com menos de 10 links).
 2. **Varrer o portal (robô).** Abre até 220 páginas, no máximo 4 cliques de profundidade a partir da página inicial e 25 minutos ao todo. Segue o mapa do site primeiro, clica nos menus do Portal Betha (até 220 consultas), abre abas, lê até 25 PDFs, as colunas das tabelas e o conteúdo da maior tabela de cada página (até 50 linhas: anos citados e preenchimento de cada coluna). Não usa a caixa de busca do site. Só aceita páginas da mesma raiz do portal informado, mais serviços do próprio órgão (e-SIC, ouvidoria) com o nome da cidade no endereço. Depois abre os links que o PNTP registrou e os endereços guardados na memória do órgão.
 3. **Escolher a página de cada critério.** Para cada um dos critérios da Matriz (`criterios.json`), separa as páginas candidatas pelas palavras do critério, descarta as que têm palavras de exclusão e escolhe a melhor nesta ordem de prioridade: (1) tem a informação hoje; (2) é sobre o critério pelo nome do link ou título (ou foi indicada pela equipe ou pela memória); (3) mais itens confirmados; (4) maior nota; (5) não é página genérica; (6) mais específica; (7) mais perto da página inicial.
-4. **Conferir os itens.** D = disponibilidade; A = atualidade (30 dias por padrão; tabelas 365 dias; documentos anuais até 400 dias); S = série histórica (3 anos); G = gravação em formato editável (CSV, XLS, ODS, JSON...; sem formato editável o item fica “?”, porque o PNTP aceitou PDF em 23 de 38 casos da calibração); F = filtro de pesquisa. Consulta com 0 registros e sem declaração de inexistência = D falso. Item que o robô não consegue confirmar (“?”) vale a taxa oficial de aprovação daquele item no PNTP. Itens listados em \`itens\_presumidos\` no critério (hoje: filtro e série do 12.7) ficam “?” em vez de “não”. Páginas fora das consultas estruturadas da Betha recebem um fator de confiança (0,92 quando o título diz exatamente o que é).
+4. **Conferir os itens.** D = disponibilidade; A = atualidade (30 dias por padrão; tabelas 365 dias; documentos anuais até 400 dias); S = série histórica (3 anos); G = gravação em formato editável (CSV, XLS, ODS, JSON...; sem formato editável o item fica “?”, porque o PNTP aceitou PDF em 23 de 38 casos da calibração); F = filtro de pesquisa. Consulta com 0 registros e sem declaração de inexistência = D falso. Item que o robô não consegue confirmar (“?”) vale a taxa de aprovação daquele item no PNTP no mesmo estado e poder (e no mesmo critério, quando há 30 ou mais casos); sem amostra, a média nacional. Itens listados em \`itens\_presumidos\` no critério (hoje: filtro e série do 12.7) ficam “?” em vez de “não”. Páginas fora das consultas estruturadas da Betha recebem um fator de confiança (0,92 quando o título diz exatamente o que é).
 5. **Calcular o índice (fórmula oficial).** Pesos dos itens: D 30%, A 30%, S 20%, G 10%, F 10%; sem D o critério vale zero. Pesos das classes: Essencial 2, Obrigatória 1,5, Recomendada 1. Cada dimensão tem o seu peso (`pesos_dimensao`). Níveis: Diamante ≥ 95, Ouro ≥ 85, Prata ≥ 75 (os três exigem 100% dos essenciais); Elevado ≥ 75, Intermediário ≥ 50, Básico ≥ 30, Inicial acima de 0. Também mede a **regra dos 3 cliques**, contando desde a página inicial do site, inclusive o clique para entrar no portal.
 6. **Gerar os relatórios.** Relatório técnico (`.html`), relatório do cliente (`_cliente.html`), coleta completa (`.json`) e, em lote, planilha `.csv`. O técnico traz: notas, comparação com o PNTP, plano de melhoria ordenado pelo ganho em pontos, modelos de declaração de inexistência, tabela de critérios com evidência e cliques, comparação de evidências e os botões de correção da equipe. Por fim, chama o aprendizado.
 
@@ -99,7 +99,7 @@ O relatório mostra três notas e explica a diferença entre elas pelas etapas d
 | Nota | Como é calculada |
 | --- | --- |
 | **Nota técnica** | Fórmula oficial do PNTP aplicada ao que o robô encontrou no portal |
-| **Nota provável no PNTP** | Nota técnica menos metade da taxa de recusa do Tribunal da UF em cada critério encontrado (`RIGOR_TRIBUNAL = 0.5` em `avaliacao.py`). A faixa em volta vem das diferenças medidas nos órgãos já avaliados (percentis 10 e 90) |
+| **Nota provável no PNTP** | Nota técnica menos metade da taxa de recusa do Tribunal da UF em cada critério encontrado, ajustada pelo tipo de página da evidência (consulta da Betha, página da Betha, página do site, documento, página inicial) (`RIGOR_TRIBUNAL = 0.5` em `avaliacao.py`). A faixa em volta vem das diferenças medidas nos órgãos já avaliados (percentis 10 e 90) |
 | **Nota oficial** | Índice publicado pela ATRICON (`avaliacoes_2026.json.gz`), com a data em que o órgão respondeu |
 
 **Seção “Por que a nota oficial é diferente”.** Para cada critério em que robô e PNTP discordam sobre a disponibilidade, o sistema consulta `etapas_2026.json.gz` e classifica a diferença, em pontos do índice:
@@ -155,7 +155,7 @@ A maior parte da manutenção é de dados e regras, não de código. Toda mudan�
 | Ajustar prazos de atualidade | Mudança na Cartilha | `dias` no critério; padrões `DIAS_ATUALIDADE`, `PRAZO_CONTEUDO_TABELA`, `PRAZO_CONTEUDO_DOC` em `avaliacao.py` |
 | Atualizar a base oficial do PNTP | Quando a ATRICON republicar o pacote | Baixar o ZIP do ciclo e rodar `3-atualizar-dados-pntp.bat`; para o histórico do órgão, fazer o mesmo com os ZIPs de 2023, 2024 e 2025 |
 | Novo ciclo (ex.: 2027) | Uma vez por ano | Nova Matriz (critérios, classes, itens, pesos das dimensões) em `criterios.json` e `perguntas_<ano>.json`; novo pacote de dados; trocar `CICLO` em `oficial.py`; recalibrar |
-| Recalibrar | Depois de 20 ou mais avaliações novas, ou de mudar regras | Reavaliar os órgãos de calibração (coletas `.json` em `relatorios`), comparar com o oficial, atualizar `divergencia.json` e, se preciso, `RIGOR_TRIBUNAL` |
+| Recalibrar | Depois de mudar regras, e a cada ciclo do PNTP | Rodar `4-calibracao.bat` (verificação rápida e avaliações completas da lista `ferramentas/lista_calibracao.csv`, retomando de onde parou) e abrir `relatorios/calibracao/resultado_(data).html`: erro das notas, faixa e sugestões de `itens_presumidos`. Os itens são comparados na data da resposta oficial. Ajustar regras, `RIGOR_TRIBUNAL` e `divergencia.json` conforme o resultado |
 | Ajustar limites do robô | Portais grandes ou lentos | `CONFIG` em `robo.py`: `max_paginas` 220, `max_profundidade` 4, `tempo_max_seg` 1500, `espera_ms` 1500, `timeout_ms` 25000, `max_pdfs` |
 | Ajustar o aprendizado | Se as propostas forem muitas ou poucas | `MIN_ORGAOS` (4) e `MIN_CONCORDANCIA` (0,8) em `aprendizado.py` |
 
@@ -169,7 +169,7 @@ A maior parte da manutenção é de dados e regras, não de código. Toda mudan�
 
 ## Calibração e limitações
 
-Em 21 órgãos com nota oficial (Prefeituras e Câmaras de 8 estados), a nota provável ficou em média a 10,3 pontos da oficial, e a oficial caiu dentro da faixa provável em 18 deles. Calibração de 17/12/2026.
+Em 21 órgãos com nota oficial (Prefeituras e Câmaras de 8 estados), a nota provável ficou em média a 9,9 pontos da oficial, e a oficial caiu dentro da faixa provável em 17 deles. Calibração de 17/12/2026.
 
 | Medida | Valor |
 | --- | --- |
@@ -192,7 +192,7 @@ Em 21 órgãos com nota oficial (Prefeituras e Câmaras de 8 estados), a nota pr
 
 **Próximos passos sugeridos**
 
-1. Avaliar 60 a 100 órgãos com nota oficial, variando estado e poder, e recalibrar.
+1. Rodar 4-calibracao.bat com a lista pronta (150 clientes Betha com nota oficial, 11 estados: 90 verificações rápidas e 60 avaliações completas) e recalibrar com o resultado.
 2. Com as colunas lidas nessas avaliações, decidir quais campos exigidos passam a afetar a nota.
 3. Planilha padrão da equipe com 8 a 10 portais conferidos à mão, como referência fixa.
 4. Baixar a versão de 30/11/2026 da base do PNTP e as bases de 2023 a 2025 e convertê-las com 3-atualizar-dados-pntp.bat.

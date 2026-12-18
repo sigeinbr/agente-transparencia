@@ -535,7 +535,18 @@ def avaliar(coleta, hoje=None):
     criterios, dimensoes = carregar_criterios(coleta["poder"])
     taxas = taxas_itens(coleta["poder"])
     taxa_d = taxa_disponibilidade(coleta["poder"])
-    resultados = [avaliar_criterio(c, coleta, hoje, taxas, taxa_d) for c in criterios]
+    # taxas dos itens "?" do próprio estado (e do critério, quando há amostra), em vez da média nacional
+    taxas_crit = {}
+    try:
+        import oficial as _of0
+        if coleta.get("poder") in ("executivo", "camara"):
+            t_uf = _of0.taxas_itens_uf(coleta.get("uf"), coleta["poder"])
+            base_uf = dict(taxas, **t_uf.get("*", {}))
+            taxas_crit = {c["id"]: dict(base_uf, **t_uf.get(c["id"], {})) for c in criterios}
+            taxas = base_uf
+    except Exception:
+        taxas_crit = {}
+    resultados = [avaliar_criterio(c, coleta, hoje, taxas_crit.get(c["id"], taxas), taxa_d) for c in criterios]
     coleta.pop("_urls_erradas", None)
 
     contam = [r for r in resultados if r["status"] != "manual"]
@@ -583,7 +594,7 @@ def avaliar(coleta, hoje=None):
         if aceite_uf is not None:
             for r in contam:
                 if r["status"] in ("atende", "parcial") and "peso_indice" in r:
-                    a_ = _of.aceite_tribunal(coleta["uf"], coleta["poder"], r["id"]) or aceite_uf
+                    a_ = _of.aceite_tribunal(coleta["uf"], coleta["poder"], r["id"], _of.tipo_evidencia(r.get("evidencia"))) or aceite_uf
                     ajuste_tribunal += RIGOR_TRIBUNAL * r["nota"] * r["peso_indice"] * (1 - a_)
     except Exception:
         ajuste_tribunal = 0.0

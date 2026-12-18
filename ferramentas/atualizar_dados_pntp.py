@@ -10,7 +10,9 @@ Arquivos gerados (em app/dados):
   avaliacoes_<ano>.json.gz  {entidade_id: {nome, uf, poder, esfera, indice, nivel, essenciais, site,
                              etapas: {avaliacao|validacao|revisao: {indice, nivel}}}}
   respostas_<ano>.json.gz   {entidade_id: {criterio: letras dos itens (maiúscula = atende), "_l": {criterio: link}}}
-  etapas_<ano>.json.gz      {"entidades": {entidade_id: {criterio: "AVRF"}}, "aceite_tribunal": {"UF|poder|criterio": [aceitos, total]}}
+  etapas_<ano>.json.gz      {"entidades": {entidade_id: {criterio: "AVRF"}},
+                             "aceite_tribunal": {"UF|poder|criterio" ou "UF|poder|criterio|tipo de página": [aceitos, total]},
+                             "taxas_itens_uf": {"UF|poder|criterio|item": [aprovados, total]}}
                             A=órgão (autoavaliação), V=Tribunal (validação), R=ATRICON (revisão/garantia da qualidade),
                             F=final; cada letra T (sim), F (não) ou N (sem resposta) — só o item Disponibilidade
   datas_<ano>.json.gz       {entidade_id: [primeira, última data de resposta do órgão]}
@@ -56,6 +58,25 @@ def _num(v):
         return round(float(str(v).replace(",", ".")), 2)
     except (TypeError, ValueError):
         return None
+
+
+def tipo_evidencia(link):
+    """Classifica o link de evidência: o rigor do Tribunal muda conforme o tipo de página."""
+    u = str(link or "").strip().split()[0].lower() if link else ""
+    if not u.startswith("http"):
+        return "sem_link"
+    if re.search(r"\.(pdf|docx?|odt|xlsx?|ods|csv)(\?|$)", u):
+        return "documento"
+    if "betha.cloud" in u:
+        if re.search(r"/(consultas?|agrupador|incorporacao)/", u):
+            return "betha_consulta"
+        if re.search(r"#/[^/]+=*/?$", u) or u.rstrip("/").endswith("betha.cloud"):
+            return "pagina_inicial"
+        return "betha_pagina"
+    caminho = re.sub(r"^https?://[^/]+", "", u).split("#")[0].split("?")[0].strip("/")
+    if caminho in ("", "index.php", "index.html", "portal", "site", "home"):
+        return "pagina_inicial"
+    return "site_pagina"
 
 
 def _gravar(nome, dados):
@@ -129,17 +150,39 @@ def converter(caminho_zip, ano=None, completo=None):
             if letra != "D":
                 continue
             a = _sn(row[cab["resposta_avaliacao"]])
+            lk_av = row[cab["links_avaliacao"]] if "links_avaliacao" in cab else None
             v = _sn(row[cab["resposta_validacao"]]) if "resposta_validacao" in cab else "N"
             r = _sn(row[cab["resposta_revisao"]]) if "resposta_revisao" in cab else "N"
             etapas.setdefault(ent, {})[cid] = a + v + r + fim
             if a == "T" and v != "N":
                 pod = "camara" if row[cab["poder"]] == "Legislativo" else "executivo"
-                for k in ("%s|%s|%s" % (row[cab["uf"]], pod, cid), "%s|%s|*" % (row[cab["uf"]], pod)):
+                tp = tipo_evidencia(lk_av)
+                for k in ("%s|%s|%s" % (row[cab["uf"]], pod, cid), "%s|%s|*" % (row[cab["uf"]], pod),
+                          "%s|%s|*|%s" % (row[cab["uf"]], pod, tp), "%s|%s|%s|%s" % (row[cab["uf"]], pod, cid, tp),
+                          "*|%s|%s|%s" % (pod, cid, tp)):
                     par = aceite.setdefault(k, [0, 0])
                     par[0] += fim == "T"
                     par[1] += 1
         print("  %s (%ds)" % (nome.rsplit("/", 1)[-1], time.time() - t0), flush=True)
-    _gravar("etapas_%d.json.gz" % ano, {"entidades": etapas, "aceite_tribunal": aceite})
+    # taxa de aprovação dos itens A, S, G, F quando a informação está disponível, por UF/poder (e por critério)
+    taxas = {}
+    if completo:
+        for ent, crits in resp.items():
+            info = av.get(ent) or {}
+            if not info.get("uf"):
+                continue
+            pod = "camara" if info.get("poder") == "Legislativo" else "executivo"
+            for cid, letras in crits.items():
+                if cid.startswith("_") or "D" not in letras:
+                    continue
+                for l in letras:
+                    if l.upper() == "D":
+                        continue
+                    for k in ("%s|%s|*|%s" % (info["uf"], pod, l.upper()), "%s|%s|%s|%s" % (info["uf"], pod, cid, l.upper())):
+                        par = taxas.setdefault(k, [0, 0])
+                        par[0] += l.isupper()
+                        par[1] += 1
+    _gravar("etapas_%d.json.gz" % ano, {"entidades": etapas, "aceite_tribunal": aceite, "taxas_itens_uf": taxas})
     if completo:
         _gravar("respostas_%d.json.gz" % ano, resp)
         _gravar("datas_%d.json.gz" % ano, datas)

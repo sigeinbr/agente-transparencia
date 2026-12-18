@@ -739,6 +739,44 @@ class Robo:
         coleta["andamento"] = self.historico[-400:]
         return coleta
 
+    def verificar_rapido(self):
+        """Verificação rápida para calibração: abre só as páginas que o PNTP registrou como evidência deste órgão
+        (2 a 3 minutos). Serve para medir se o robô lê do mesmo jeito que o avaliador as páginas que ele aceitou."""
+        import oficial
+        of = oficial.buscar(self.cidade, self.uf, self.poder) or {}
+        coleta = {"cidade": self.cidade, "uf": self.uf, "poder": self.poder, "site": {"ok": False}, "portal": {},
+                  "nos": [], "avisos": [], "modo": "rapido"}
+        links = {}
+        for cid, lk in (of.get("links") or {}).items():
+            if isinstance(lk, str) and lk.startswith("http"):
+                links.setdefault(lk.strip(), []).append(cid)
+
+        def trabalho(page):
+            self.log("Verificação rápida: %d páginas indicadas como evidência no PNTP" % len(links))
+            for url, cids in links.items():
+                if time.time() - self.inicio > CONFIG["tempo_max_seg"]:
+                    coleta["avisos"].append("tempo máximo atingido na verificação rápida")
+                    break
+                rot = "link oficial " + ", ".join(cids)
+                if eh_documento(url):
+                    no = self.resumo_no(None, url, 1, ["link do PNTP"], rot, "documento")
+                else:
+                    info = self.abrir(page, url)
+                    if not info:
+                        coleta.setdefault("fora_do_ar", []).append({"url": url, "criterios": cids})
+                        continue
+                    no = self.resumo_no(info, info.get("url_final") or url, 1, ["link do PNTP"], rot)
+                no["criterios_oficiais"] = cids
+                no["raiz_ok"] = True
+                coleta["nos"].append(no)
+            self.ler_pdfs(page, coleta)
+
+        self._com_navegador(trabalho)
+        coleta["paginas_visitadas"] = len(coleta["nos"])
+        coleta["duracao_seg"] = round(time.time() - self.inicio)
+        coleta["andamento"] = self.historico[-400:]
+        return coleta
+
     def reconferir(self, coleta_antiga, alvos):
         """Confere de novo só as pendências de uma avaliação salva.
         alvos: {criterio: {"urls": [...], "palavras": [...]}} — abre as evidências antigas, os links oficiais

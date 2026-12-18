@@ -10,6 +10,7 @@ Arquivos em app/dados/ (gerados a partir de https://pntp.atricon.org.br/dados-ab
 import gzip
 import json
 import os
+import re
 
 from avaliacao import norm
 
@@ -85,15 +86,60 @@ def resumo_criterio(itens):
     return True, (ganho / total if total else 0.0)
 
 
-def aceite_tribunal(uf, poder, criterio=None):
-    """Fração do que os órgãos declararam como disponível que o Tribunal de Contas da UF aceitou (ciclo 2026)."""
+def _taxa(tab, chave, minimo=30):
+    v = tab.get(chave)
+    return (v[0] / v[1]) if v and v[1] >= minimo else None
+
+
+def aceite_tribunal(uf, poder, criterio=None, tipo=None):
+    """Fração do que os órgãos declararam como disponível que o Tribunal de Contas da UF aceitou (ciclo atual).
+    Com `tipo` (tipo de página da evidência, ver tipo_evidencia), ajusta pela diferença de rigor daquele tipo de página."""
     tab = _carregar("etapas_%d.json.gz" % CICLO).get("aceite_tribunal", {})
     pod = "camara" if poder == "camara" else "executivo"
-    for chave in (["%s|%s|%s" % (uf.upper(), pod, criterio)] if criterio else []) + ["%s|%s|*" % (uf.upper(), pod)]:
-        v = tab.get(chave)
-        if v and v[1] >= 30:
-            return v[0] / v[1]
-    return None
+    u = (uf or "").upper()
+    geral = _taxa(tab, "%s|%s|*" % (u, pod))
+    base = (_taxa(tab, "%s|%s|%s" % (u, pod, criterio)) if criterio else None) or geral
+    if base is None or not tipo:
+        return base
+    exato = _taxa(tab, "%s|%s|%s|%s" % (u, pod, criterio, tipo)) if criterio else None
+    if exato is not None:
+        return exato
+    por_tipo = _taxa(tab, "%s|%s|*|%s" % (u, pod, tipo))
+    if por_tipo is None or not geral:
+        return base
+    return max(0.0, min(1.0, base * por_tipo / geral))
+
+
+def taxas_itens_uf(uf, poder):
+    """Taxa de aprovação dos itens A, S, G, F (quando a informação está disponível) no estado: {"*": {item: taxa}, criterio: {...}}"""
+    tab = _carregar("etapas_%d.json.gz" % CICLO).get("taxas_itens_uf", {})
+    pod = "camara" if poder == "camara" else "executivo"
+    pref = "%s|%s|" % ((uf or "").upper(), pod)
+    saida = {}
+    for k, v in tab.items():
+        if k.startswith(pref) and v[1] >= 30:
+            _, _, cid, item = k.split("|")
+            saida.setdefault(cid, {})[item] = round(v[0] / v[1], 3)
+    return saida
+
+
+def tipo_evidencia(link):
+    """Classifica o link de uma evidência (mesma regra do conversor da base): o rigor do Tribunal muda conforme o tipo."""
+    u = str(link or "").strip().split()[0].lower() if link else ""
+    if not u.startswith("http"):
+        return "sem_link"
+    if re.search(r"\.(pdf|docx?|odt|xlsx?|ods|csv)(\?|$)", u):
+        return "documento"
+    if "betha.cloud" in u:
+        if re.search(r"/(consultas?|agrupador|incorporacao)/", u):
+            return "betha_consulta"
+        if re.search(r"#/[^/]+=*/?$", u) or u.rstrip("/").endswith("betha.cloud"):
+            return "pagina_inicial"
+        return "betha_pagina"
+    caminho = re.sub(r"^https?://[^/]+", "", u).split("#")[0].split("?")[0].strip("/")
+    if caminho in ("", "index.php", "index.html", "portal", "site", "home"):
+        return "pagina_inicial"
+    return "site_pagina"
 
 
 def historico(ent_id, nome, uf, poder_pntp, anos=3):

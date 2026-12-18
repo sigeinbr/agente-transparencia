@@ -52,3 +52,12 @@ Atualizar a base oficial do PNTP (e o histórico dos ciclos anteriores)
  2. Dê dois cliques em 3-atualizar-dados-pntp.bat, arraste o ZIP para a janela e aperte Enter.
     O ciclo atual gera a base completa; os anteriores geram só o histórico.
  3. Feche o programa e abra de novo pelo 2-iniciar.bat.
+
+Calibração com o PNTP (deixar rodando à noite)
+----------------------------------------------
+ - 4-calibracao.bat avalia os órgãos de ferramentas/lista_calibracao.csv (150 clientes Betha com nota oficial,
+   de 11 estados) e compara com o PNTP:
+     verificação rápida (90 órgãos, 2 a 3 min cada) e avaliações completas (60 órgãos, 15 a 25 min cada).
+ - Pode fechar a janela a qualquer momento: na próxima vez ele continua de onde parou.
+ - No fim gera relatorios\calibracao\resultado_(data).html com o erro das notas e as sugestões de ajuste.
+ - Para gerar outra lista: .venv\Scripts\python.exe ferramentas\gerar_lista_calibracao.py 150 60
