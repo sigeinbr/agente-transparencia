@@ -9,26 +9,28 @@ O sistema aprende de três formas, e nada muda nas regras sem aprovação:
 3. Memória por órgão: onde cada informação estava na última avaliação (ou onde a equipe indicou).
    Na próxima avaliação o robô confere esses endereços primeiro.
 
-Tudo fica na pasta "aprendizado", ao lado de "relatorios":
-  observacoes.json   nomes de página vistos por critério (aceitos / recusados, por órgão)
-  memoria.json       endereço de cada informação, por órgão
-  correcoes.json     histórico das correções da equipe
-  residuos.json      diferença entre a nota oficial e a do robô, por órgão (ajusta a faixa provável)
-  regras.json        regras aprovadas (palavras a procurar / a ignorar) e propostas ignoradas
+Como fica guardado (pasta "aprendizado", que vai para o Git):
+
+  eventos/AAAA-MM/*.json   um arquivo NOVO para cada avaliação, correção ou decisão sobre regra. Nenhum arquivo é
+                           alterado depois de criado: duas pessoas podem aprender ao mesmo tempo, em computadores
+                           diferentes, e o Git junta tudo sem conflito.
+  memoria.json, observacoes.json, correcoes.json, residuos.json, regras.json
+                           base inicial (aprendizado até 18/12/2026). Só são lidos, nunca mais gravados.
+
+A memória, as observações, as correções, os resíduos e as regras de hoje são recalculados juntando a base com
+todos os eventos, em ordem de data. Arquivo ilegível (ex.: marcas de conflito do Git) faz o aprendizado PARAR
+com um aviso: nunca é tratado como vazio, o que apagaria o histórico na gravação seguinte.
 """
-import contextlib
+import copy
 import datetime
 import json
 import os
 import re
-import threading
-import time
 import unicodedata
+import uuid
 
 PASTA_APP = os.path.dirname(os.path.abspath(__file__))
 PASTA = os.path.join(os.path.dirname(PASTA_APP), "aprendizado")
-TRAVA = threading.Lock()
-ESPERA_TRAVA_SEG = 120  # quanto esperar outro processo terminar de gravar antes de desistir
 
 # quantos órgãos diferentes precisam confirmar um nome de página para ele virar proposta
 MIN_ORGAOS = 4
@@ -38,6 +40,13 @@ MIN_CONCORDANCIA = 0.8
 GENERICOS = {"pagina inicial", "inicio", "home", "transparencia", "portal da transparencia", "acessar", "clique aqui",
              "saiba mais", "ver mais", "abrir", "download", "baixar", "consultar", "consulta", "link", "aqui", "voltar",
              "menu", "mais informacoes", "publicacoes", "documentos", "arquivos", "anexos", "detalhes", "visualizar"}
+
+# arquivos da base inicial e o formato de cada um
+BASE = {"observacoes": dict, "memoria": dict, "correcoes": list, "residuos": dict, "regras": dict}
+
+
+class AprendizadoCorrompido(Exception):
+    """Um arquivo do aprendizado não pôde ser lido. O aprendizado para até alguém corrigir o arquivo."""
 
 
 def norm(t):
@@ -53,63 +62,28 @@ def _arq(nome):
     return os.path.join(PASTA, nome)
 
 
-@contextlib.contextmanager
-def _trava():
-    """Só um por vez lê-e-grava os arquivos do aprendizado, mesmo em programas diferentes (a tela e a calibração
-    rodando juntas). A trava do Python sozinha não basta: ela só vale dentro de um processo e é recriada quando o
-    módulo é recarregado a cada avaliação."""
-    with TRAVA:
-        os.makedirs(PASTA, exist_ok=True)
-        with open(_arq(".trava"), "a+b") as f:
-            limite = time.time() + ESPERA_TRAVA_SEG
-            while True:
-                try:
-                    _bloquear(f)
-                    break
-                except OSError:
-                    if time.time() > limite:
-                        raise TimeoutError("o aprendizado está ocupado por outro programa há mais de %d s" % ESPERA_TRAVA_SEG)
-                    time.sleep(0.2)
-            try:
-                yield
-            finally:
-                _liberar(f)
+def _pasta_eventos():
+    return os.path.join(PASTA, "eventos")
 
 
-if os.name == "nt":
-    import msvcrt
-
-    def _bloquear(f):
-        f.seek(0)
-        msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
-
-    def _liberar(f):
-        f.seek(0)
-        msvcrt.locking(f.fileno(), msvcrt.LK_UNLCK, 1)
-else:
-    import fcntl
-
-    def _bloquear(f):
-        fcntl.flock(f.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
-
-    def _liberar(f):
-        fcntl.flock(f.fileno(), fcntl.LOCK_UN)
-
-
-def _ler(nome, padrao):
+def _ler_json(caminho, tipo):
+    """Lê um arquivo do aprendizado. Arquivo que não existe = vazio; arquivo que existe e está quebrado = erro."""
+    if not os.path.exists(caminho):
+        return tipo()
+    texto = ""
     try:
-        with open(_arq(nome), encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
-        return padrao
-
-
-def _gravar(nome, dados):
-    os.makedirs(PASTA, exist_ok=True)
-    tmp = _arq(nome + ".tmp")
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(dados, f, ensure_ascii=False, indent=1)
-    os.replace(tmp, _arq(nome))
+        with open(caminho, encoding="utf-8") as f:
+            texto = f.read()
+        dados = json.loads(texto)
+    except (OSError, ValueError, UnicodeDecodeError) as erro:
+        conflito = " Ele tem marcas de conflito do Git (<<<<<<<)." if "<<<<<<<" in texto else ""
+        raise AprendizadoCorrompido(
+            "O arquivo %s está ilegível.%s O aprendizado foi pausado para não perder dados: restaure o arquivo pelo "
+            "histórico do Git (GitHub Desktop > History) ou peça ajuda. Detalhe: %s"
+            % (os.path.relpath(caminho, os.path.dirname(PASTA)), conflito, str(erro)[:200]))
+    if not isinstance(dados, tipo):
+        raise AprendizadoCorrompido("O arquivo %s não está no formato esperado." % os.path.relpath(caminho, os.path.dirname(PASTA)))
+    return dados
 
 
 def _canon(u):
@@ -129,11 +103,112 @@ def frase_do_no(no):
     return None
 
 
+# ------------------------------------------------------------------ eventos
+
+def _gravar_evento(tipo, **dados):
+    """Cria um arquivo novo para o evento. Nome único (data e hora + código aleatório): nunca coincide com o de
+    outra pessoa, então o Git nunca tem conflito na pasta de eventos."""
+    agora = datetime.datetime.now()
+    pasta = os.path.join(_pasta_eventos(), agora.strftime("%Y-%m"))
+    os.makedirs(pasta, exist_ok=True)
+    nome = "%s_%s_%s.json" % (agora.strftime("%Y%m%d-%H%M%S-%f"), tipo, uuid.uuid4().hex[:8])
+    evento = dict(dados, tipo=tipo, quando=agora.strftime("%Y-%m-%d %H:%M:%S"))
+    tmp = os.path.join(pasta, "." + nome + ".tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(evento, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, os.path.join(pasta, nome))  # o arquivo aparece completo ou não aparece
+    return nome
+
+
+def _arquivos_eventos():
+    """Caminhos dos eventos em ordem de data (o nome começa pela data e hora)."""
+    saida = []
+    for raiz, _, arquivos in os.walk(_pasta_eventos()):
+        saida += [os.path.join(raiz, a) for a in arquivos if a.endswith(".json") and not a.startswith(".")]
+    return sorted(saida, key=os.path.basename)
+
+
+def _estado_inicial():
+    est = {nome: _ler_json(_arq(nome + ".json"), tipo) for nome, tipo in BASE.items()}
+    for chave in ("aprovadas",):
+        est["regras"].setdefault(chave, {})
+    for chave in ("ignoradas", "historico"):
+        est["regras"].setdefault(chave, [])
+    return est
+
+
+def _aplicar(est, ev):
+    """Aplica um evento ao estado, na mesma lógica que antes gravava direto nos arquivos."""
+    tipo = ev.get("tipo")
+    if tipo == "avaliacao":
+        chave, dia = ev["orgao"], ev["quando"][:10]
+        mem_org = est["memoria"].setdefault(chave, {})
+        for cid, m in (ev.get("memoria") or {}).items():
+            if mem_org.get(cid, {}).get("fonte") != "equipe":  # não sobrescreve o que a equipe indicou
+                mem_org[cid] = {"url": m["url"], "frase": m.get("frase"), "fonte": "robo", "data": dia}
+        for cid, frase, lado in ev.get("observacoes") or []:
+            _marcar(est["observacoes"], cid, frase, lado, chave)
+        if ev.get("residuo") is not None:
+            est["residuos"][chave] = {"diferenca": ev["residuo"], "data": dia, "base": "provavel"}
+    elif tipo == "correcao":
+        chave, cid, veredito, link = ev["orgao"], ev["criterio"], ev["veredito"], ev.get("link")
+        hora = ev["quando"][:16]
+        est["correcoes"].append({"orgao": chave, "criterio": cid, "veredito": veredito, "url_robo": ev.get("url_robo"),
+                                 "frase": ev.get("frase"), "link": link, "relatorio": ev.get("relatorio"), "data": hora})
+        mem_org = est["memoria"].setdefault(chave, {})
+        if link:
+            mem_org[cid] = {"url": link, "frase": None, "fonte": "equipe", "data": hora[:10]}
+        elif veredito == "acertou" and ev.get("url_robo"):
+            mem_org[cid] = {"url": ev["url_robo"], "frase": norm(ev.get("frase")) or None, "fonte": "equipe", "data": hora[:10]}
+        elif veredito == "errou" and mem_org.get(cid) and _canon(mem_org[cid].get("url")) == _canon(ev.get("url_robo")):
+            del mem_org[cid]
+        frase = norm(ev.get("frase"))
+        if frase and frase not in GENERICOS:
+            _marcar(est["observacoes"], cid, frase, "aceitos" if veredito == "acertou" else "recusados", chave, fonte="equipe")
+    elif tipo == "regra":
+        acao, ident = ev["acao"], ev["id"]
+        cid, tipo_r, frase = ident.split("|", 2)
+        reg = est["regras"]
+        if acao == "aprovar":
+            lista = reg["aprovadas"].setdefault(cid, {}).setdefault(tipo_r, [])
+            if frase not in lista:
+                lista.append(frase)
+        elif acao == "ignorar":
+            if ident not in reg["ignoradas"]:
+                reg["ignoradas"].append(ident)
+        elif acao == "desfazer":
+            lista = reg["aprovadas"].get(cid, {}).get(tipo_r, [])
+            if frase in lista:
+                lista.remove(frase)
+        reg["historico"].append({"acao": acao, "id": ident, "data": ev["quando"][:16]})
+
+
+_CACHE = {}
+
+
+def estado():
+    """Aprendizado de hoje: base inicial + todos os eventos. Recalcula só quando algum arquivo muda."""
+    eventos = _arquivos_eventos()
+    assinatura = (tuple(eventos),) + tuple(
+        (os.path.getmtime(_arq(n + ".json")), os.path.getsize(_arq(n + ".json"))) if os.path.exists(_arq(n + ".json"))
+        else None for n in BASE)
+    if _CACHE.get("assinatura") != assinatura or _CACHE.get("pasta") != PASTA:
+        est = _estado_inicial()
+        for caminho in eventos:
+            ev = _ler_json(caminho, dict)
+            try:
+                _aplicar(est, ev)
+            except (KeyError, ValueError, TypeError, AttributeError) as erro:
+                raise AprendizadoCorrompido("O evento %s está incompleto (%s)." % (os.path.basename(caminho), erro))
+        _CACHE.update(assinatura=assinatura, pasta=PASTA, estado=est)
+    return _CACHE["estado"]
+
+
 # ------------------------------------------------------------------ regras aprovadas (usadas pela avaliação)
 
 def regras_aprovadas():
     """{criterio: {"palavras": [...], "excluir": [...]}} aprovadas na tela Aprendizado."""
-    return _ler("regras.json", {}).get("aprovadas", {})
+    return copy.deepcopy(estado()["regras"].get("aprovadas", {}))
 
 
 def aplicar_regras(criterios):
@@ -156,13 +231,13 @@ def aplicar_regras(criterios):
 
 def memoria_orgao(chave):
     """{criterio: {"url", "frase", "fonte": "robo"|"equipe", "data"}}"""
-    return _ler("memoria.json", {}).get(chave, {})
+    return copy.deepcopy(estado()["memoria"].get(chave, {}))
 
 
 def urls_erradas(chave):
     """Endereços que a equipe marcou como errados para cada critério deste órgão: o robô não os usa mais."""
     errados = {}
-    for c in _ler("correcoes.json", []):
+    for c in estado()["correcoes"]:
         if c.get("orgao") == chave and c.get("veredito") == "errou" and c.get("url_robo"):
             errados.setdefault(c["criterio"], set()).add(_canon(c["url_robo"]))
         if c.get("orgao") == chave and c.get("veredito") == "acertou" and c.get("url_robo"):
@@ -174,17 +249,18 @@ def urls_erradas(chave):
 
 def residuos():
     """Diferença nota oficial − nota provável de cada órgão já avaliado (só as calculadas pela regra atual)."""
-    return {k: v for k, v in _ler("residuos.json", {}).items() if v.get("base") == "provavel"}
+    return {k: dict(v) for k, v in estado()["residuos"].items() if v.get("base") == "provavel"}
 
 
 # ------------------------------------------------------------------ aprender com uma avaliação
 
 def registrar_avaliacao(res, coleta):
-    """Chamado depois de cada avaliação. Guarda observações, memória e a diferença para a nota oficial."""
+    """Chamado depois de cada avaliação. Grava um evento com a memória, as observações e a diferença para a nota
+    oficial."""
     chave = chave_orgao(coleta.get("cidade"), coleta.get("uf"), coleta.get("poder"))
     if coleta.get("site_bloqueado") or not coleta.get("nos"):
         return {"orgao": chave, "aprendeu": 0}
-    hoje = datetime.date.today().isoformat()
+    estado()  # confere antes se o aprendizado está legível: arquivo quebrado para tudo com aviso
     por_url = {}
     for n in coleta.get("nos", []):
         por_url.setdefault(_canon(n.get("url")), []).append(n)
@@ -195,53 +271,47 @@ def registrar_avaliacao(res, coleta):
                 return n
         return None
 
-    novas = 0
-    with _trava():
-        obs = _ler("observacoes.json", {})
-        mem = _ler("memoria.json", {})
-        resid = _ler("residuos.json", {})
-        mem_org = mem.setdefault(chave, {})
-        for r in res.get("resultados", []):
-            cid, of = r["id"], r.get("oficial")
-            achou = r["status"] in ("atende", "parcial")
-            # memória: onde o robô achou (não sobrescreve o que a equipe indicou)
-            if achou and r.get("evidencia") and mem_org.get(cid, {}).get("fonte") != "equipe":
-                n = no_valido(r["evidencia"])
-                mem_org[cid] = {"url": r["evidencia"], "frase": frase_do_no(n) if n else None, "fonte": "robo", "data": hoje}
-            if not of:
-                continue
-            # o PNTP aceitou esta página: o nome dela é um bom sinal para o critério
-            if of.get("atende") and of.get("link"):
-                n = no_valido(of["link"])
-                f = frase_do_no(n) if n else None
-                if f:
-                    _marcar(obs, cid, f, "aceitos", chave)
-                    novas += 1
-            # o robô aceitou uma página e o PNTP recusou (com outra evidência ou nenhuma)
-            if achou and not of.get("atende") and r.get("evidencia") and _canon(r["evidencia"]) != _canon(of.get("link")):
-                n = no_valido(r["evidencia"])
-                f = frase_do_no(n) if n else None
-                if f:
-                    _marcar(obs, cid, f, "recusados", chave)
-                    novas += 1
-            # os dois concordam que a página do robô serve
-            if achou and of.get("atende") and r.get("evidencia"):
-                n = no_valido(r["evidencia"])
-                f = frase_do_no(n) if n else None
-                if f:
-                    _marcar(obs, cid, f, "aceitos", chave)
-        oficial = res.get("oficial") or {}
-        if oficial.get("indice") is not None and res.get("indice") is not None:
-            base = res.get("indice_provavel", res["indice"])
-            resid[chave] = {"diferenca": round(oficial["indice"] - base, 2), "data": hoje, "base": "provavel"}
-        _gravar("observacoes.json", obs)
-        _gravar("memoria.json", mem)
-        _gravar("residuos.json", resid)
+    def frase(url):
+        n = no_valido(url)
+        return frase_do_no(n) if n else None
+
+    memoria, observacoes, novas = {}, [], 0
+    for r in res.get("resultados", []):
+        cid, of = r["id"], r.get("oficial")
+        achou = r["status"] in ("atende", "parcial")
+        if achou and r.get("evidencia"):  # memória: onde o robô achou
+            memoria[cid] = {"url": r["evidencia"], "frase": frase(r["evidencia"])}
+        if not of:
+            continue
+        # o PNTP aceitou esta página: o nome dela é um bom sinal para o critério
+        if of.get("atende") and of.get("link"):
+            f = frase(of["link"])
+            if f:
+                observacoes.append([cid, f, "aceitos"])
+                novas += 1
+        # o robô aceitou uma página e o PNTP recusou (com outra evidência ou nenhuma)
+        if achou and not of.get("atende") and r.get("evidencia") and _canon(r["evidencia"]) != _canon(of.get("link")):
+            f = frase(r["evidencia"])
+            if f:
+                observacoes.append([cid, f, "recusados"])
+                novas += 1
+        # os dois concordam que a página do robô serve
+        if achou and of.get("atende") and r.get("evidencia"):
+            f = frase(r["evidencia"])
+            if f:
+                observacoes.append([cid, f, "aceitos"])
+    oficial = res.get("oficial") or {}
+    residuo = None
+    if oficial.get("indice") is not None and res.get("indice") is not None:
+        residuo = round(oficial["indice"] - res.get("indice_provavel", res["indice"]), 2)
+    _gravar_evento("avaliacao", orgao=chave, memoria=memoria, observacoes=observacoes, residuo=residuo)
     return {"orgao": chave, "aprendeu": novas}
 
 
 def _marcar(obs, cid, frase, lado, orgao, fonte="pntp"):
     item = obs.setdefault(cid, {}).setdefault(frase, {"aceitos": [], "recusados": [], "equipe_aceitos": [], "equipe_recusados": []})
+    for k in ("equipe_aceitos", "equipe_recusados"):
+        item.setdefault(k, [])
     lista = item[("equipe_" if fonte == "equipe" else "") + lado]
     if orgao not in lista:
         lista.append(orgao)
@@ -258,29 +328,13 @@ def registrar_feedback(dados):
     chave, cid, veredito = dados.get("orgao"), dados.get("criterio"), dados.get("veredito")
     if not chave or not cid or veredito not in ("acertou", "errou"):
         return {"erro": "Correção incompleta."}
-    link = (dados.get("link") or "").strip()
+    link = str(dados.get("link") or "").strip()
     if link and not re.match(r"^https?://", link):
         return {"erro": "O link precisa começar com http:// ou https://"}
-    hoje = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
-    with _trava():
-        cor = _ler("correcoes.json", [])
-        cor.append({"orgao": chave, "criterio": cid, "veredito": veredito, "url_robo": dados.get("url_robo"),
-                    "frase": dados.get("frase"), "link": link or None, "relatorio": dados.get("relatorio"), "data": hoje})
-        _gravar("correcoes.json", cor)
-        mem = _ler("memoria.json", {})
-        mem_org = mem.setdefault(chave, {})
-        if link:
-            mem_org[cid] = {"url": link, "frase": None, "fonte": "equipe", "data": hoje[:10]}
-        elif veredito == "acertou" and dados.get("url_robo"):
-            mem_org[cid] = {"url": dados["url_robo"], "frase": norm(dados.get("frase")) or None, "fonte": "equipe", "data": hoje[:10]}
-        elif veredito == "errou" and mem_org.get(cid) and _canon(mem_org[cid].get("url")) == _canon(dados.get("url_robo")):
-            del mem_org[cid]
-        _gravar("memoria.json", mem)
-        frase = norm(dados.get("frase"))
-        if frase and frase not in GENERICOS:
-            obs = _ler("observacoes.json", {})
-            _marcar(obs, cid, frase, "aceitos" if veredito == "acertou" else "recusados", chave, fonte="equipe")
-            _gravar("observacoes.json", obs)
+    estado()  # aprendizado ilegível: para com aviso em vez de gravar
+    _gravar_evento("correcao", orgao=str(chave), criterio=str(cid), veredito=veredito,
+                   url_robo=dados.get("url_robo"), frase=dados.get("frase"), link=link or None,
+                   relatorio=dados.get("relatorio"))
     return {"ok": True}
 
 
@@ -288,8 +342,8 @@ def registrar_feedback(dados):
 
 def propostas(criterios):
     """Regras sugeridas pelo que foi observado, que ainda não foram aprovadas nem ignoradas."""
-    obs = _ler("observacoes.json", {})
-    reg = _ler("regras.json", {})
+    est = estado()
+    obs, reg = est["observacoes"], est["regras"]
     aprov, ignor = reg.get("aprovadas", {}), set(reg.get("ignoradas", []))
     por_id = {c["id"]: c for c in criterios}
     saida = []
@@ -324,17 +378,14 @@ def propostas(criterios):
 
 
 def painel(criterios):
-    obs = _ler("observacoes.json", {})
-    mem = _ler("memoria.json", {})
-    cor = _ler("correcoes.json", [])
-    reg = _ler("regras.json", {})
+    est = estado()
     return {
-        "orgaos": len(mem),
+        "orgaos": len(est["memoria"]),
         "avaliacoes_oficiais": len(residuos()),
-        "frases": sum(len(v) for v in obs.values()),
-        "correcoes": len(cor),
-        "correcoes_recentes": cor[-8:][::-1],
-        "aprovadas": reg.get("aprovadas", {}),
+        "frases": sum(len(v) for v in est["observacoes"].values()),
+        "correcoes": len(est["correcoes"]),
+        "correcoes_recentes": est["correcoes"][-8:][::-1],
+        "aprovadas": est["regras"].get("aprovadas", {}),
         "propostas": propostas(criterios),
         "minimo_orgaos": MIN_ORGAOS,
     }
@@ -342,33 +393,16 @@ def painel(criterios):
 
 def decidir(dados, criterios):
     """dados: {acao: 'aprovar'|'ignorar'|'desfazer', id: 'criterio|tipo|frase'}"""
-    acao, ident = dados.get("acao"), dados.get("id", "")
+    acao, ident = dados.get("acao"), str(dados.get("id") or "")
     partes = ident.split("|", 2)
     if acao not in ("aprovar", "ignorar", "desfazer") or len(partes) != 3 or partes[1] not in ("palavras", "excluir"):
         return {"erro": "Decisão inválida."}
     cid, tipo, frase = partes
-    with _trava():
-        reg = _ler("regras.json", {})
-        aprov = reg.setdefault("aprovadas", {})
-        ignor = reg.setdefault("ignoradas", [])
-        hist = reg.setdefault("historico", [])
-        # só se aprova ou ignora o que o sistema propôs, e só se desfaz o que foi aprovado: uma regra inventada
-        # (ex.: ignorar "receitas" no 3.1) zeraria o critério em todos os órgãos
-        if acao in ("aprovar", "ignorar") and ident not in {p["id"] for p in propostas(criterios)}:
-            return {"erro": "Esta proposta não existe mais. Atualize a página."}
-        if acao == "desfazer" and frase not in aprov.get(cid, {}).get(tipo, []):
-            return {"erro": "Esta regra não está aprovada."}
-        if acao == "aprovar":
-            lista = aprov.setdefault(cid, {}).setdefault(tipo, [])
-            if frase not in lista:
-                lista.append(frase)
-        elif acao == "ignorar":
-            if ident not in ignor:
-                ignor.append(ident)
-        else:  # desfazer uma regra aprovada
-            lista = aprov.get(cid, {}).get(tipo, [])
-            if frase in lista:
-                lista.remove(frase)
-        hist.append({"acao": acao, "id": ident, "data": datetime.datetime.now().strftime("%Y-%m-%d %H:%M")})
-        _gravar("regras.json", reg)
+    # só se aprova ou ignora o que o sistema propôs, e só se desfaz o que foi aprovado: uma regra inventada
+    # (ex.: ignorar "receitas" no 3.1) zeraria o critério em todos os órgãos
+    if acao in ("aprovar", "ignorar") and ident not in {p["id"] for p in propostas(criterios)}:
+        return {"erro": "Esta proposta não existe mais. Atualize a página."}
+    if acao == "desfazer" and frase not in estado()["regras"]["aprovadas"].get(cid, {}).get(tipo, []):
+        return {"erro": "Esta regra não está aprovada."}
+    _gravar_evento("regra", acao=acao, id=ident)
     return {"ok": True}

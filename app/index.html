@@ -103,7 +103,10 @@ function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, c => ({'
 
 async function aprendizado() {
   let d;
-  try { const r = await fetch('/api/aprendizado'); if (!r.ok) throw 0; d = await r.json(); }
+  try {
+    const r = await fetch('/api/aprendizado'); d = await r.json();
+    if (!r.ok) { $('apr_resumo').innerHTML = '<span style="color:#c62828">⚠ ' + esc(d.erro || 'Aprendizado indisponível.') + '</span>'; return; }
+  }
   catch (e) { $('apr_resumo').innerHTML = '<small>Disponível depois de reiniciar o programa (feche a janela preta e abra o 2-iniciar.bat).</small>'; return; }
   $('apr_resumo').innerHTML = 'O sistema já guardou onde estão as informações de <b>' + d.orgaos + '</b> órgão(s), comparou <b>' + d.avaliacoes_oficiais
     + '</b> avaliação(ões) com a nota oficial e recebeu <b>' + d.correcoes + '</b> correção(ões) da equipe. Uma regra só é proposta quando o mesmo nome de página se repete em pelo menos '

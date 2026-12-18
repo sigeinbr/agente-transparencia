@@ -107,6 +107,8 @@ def _executar(tid, etapa):
                 json.dump({"resultado": res, "coleta": coleta}, f, ensure_ascii=False, indent=1, default=str)
             for aviso in coleta.get("avisos", []):
                 log("Aviso: " + aviso)
+            if (res.get("aprendizado") or {}).get("erro"):
+                log("Aviso: esta avaliação não foi gravada no aprendizado — %s" % res["aprendizado"]["erro"])
             log(mensagem(res))
             job.update(status="pronto", relatorio=nome + ".html", indice=res["indice"], nivel=res["nivel"],
                        cliente=res.get("arquivo_cliente"), res={k: v for k, v in res.items() if k not in ("resultados", "coleta")})
@@ -291,7 +293,10 @@ class Tela(BaseHTTPRequestHandler):
                 return self.responder({"erro": str(erro)}, codigo=500)
         if u.path == "/api/aprendizado":
             apr = _modulo_aprendizado()
-            return self.responder(apr.painel(_todos_criterios()))
+            try:
+                return self.responder(apr.painel(_todos_criterios()))
+            except apr.AprendizadoCorrompido as erro:
+                return self.responder({"erro": str(erro)}, codigo=500)
         if u.path == "/api/atual":  # o que está rodando agora (para retomar o acompanhamento depois de atualizar a página)
             lote = next((lid for lid, l in LOTES.items() if l.get("status") == "rodando"), None)
             job = next((tid for tid, j in TRABALHOS.items() if j.get("status") in ("rodando", "na fila")), None)
@@ -341,7 +346,10 @@ class Tela(BaseHTTPRequestHandler):
         rota = urlparse(self.path).path
         if rota in ("/api/feedback", "/api/aprendizado"):
             apr = _modulo_aprendizado()
-            r = apr.registrar_feedback(dados) if rota == "/api/feedback" else apr.decidir(dados, _todos_criterios())
+            try:
+                r = apr.registrar_feedback(dados) if rota == "/api/feedback" else apr.decidir(dados, _todos_criterios())
+            except apr.AprendizadoCorrompido as erro:
+                return self.responder({"erro": str(erro)}, codigo=500)
             return self.responder(r, codigo=400 if r.get("erro") else 200)
         if rota == "/api/reconferir":
             arquivo = os.path.basename(str(dados.get("relatorio") or "")).replace(".html", ".json")

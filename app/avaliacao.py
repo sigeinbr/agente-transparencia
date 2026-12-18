@@ -529,8 +529,11 @@ def avaliar(coleta, hoje=None):
         import aprendizado
         coleta["_urls_erradas"] = aprendizado.urls_erradas(
             aprendizado.chave_orgao(coleta.get("cidade"), coleta.get("uf"), coleta.get("poder")))
-    except Exception:
+    except Exception as erro:  # sem o aprendizado a nota sai sem as regras aprovadas e as correções da equipe
         coleta["_urls_erradas"] = {}
+        aviso = "Aprendizado não carregado (regras aprovadas e correções da equipe ficaram de fora): %s" % erro
+        if aviso not in coleta.setdefault("avisos", []):
+            coleta["avisos"].append(aviso)
     hoje = hoje or datetime.date.today()
     criterios, dimensoes = carregar_criterios(coleta["poder"])
     taxas = taxas_itens(coleta["poder"])

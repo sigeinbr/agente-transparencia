@@ -45,6 +45,10 @@ Aprendizado
  - Quando o mesmo nome de página se repete em 4 ou mais órgãos, aparece uma regra proposta na tela
    inicial, seção "Aprendizado". Ela só passa a valer depois de aprovada; dá para desfazer.
  - Para compartilhar o aprendizado com a equipe, envie a pasta "aprendizado" junto no Git.
+   Várias pessoas podem avaliar e corrigir ao mesmo tempo: cada registro vira um arquivo novo
+   (pasta aprendizado\eventos) e o Git junta tudo sem conflito. Faça Pull antes de avaliar.
+ - Se a tela avisar que um arquivo do aprendizado está ilegível, nada foi apagado: restaure o
+   arquivo pelo histórico do GitHub Desktop (History) ou peça ajuda.
 
 Atualizar a base oficial do PNTP (e o histórico dos ciclos anteriores)
 -----------------------------------------------------------------------

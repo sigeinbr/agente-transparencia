@@ -1142,7 +1142,8 @@ class Robo:
         try:
             import aprendizado
             memoria = aprendizado.memoria_orgao(aprendizado.chave_orgao(self.cidade, self.uf, self.poder))
-        except Exception:
+        except Exception as erro:
+            self.log("Aviso: memória do órgão não carregada — %s" % erro)
             memoria = {}
         if memoria:
             por_url_m = {}

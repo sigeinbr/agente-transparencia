@@ -6,12 +6,9 @@ import json
 import os
 import shutil
 import socket
-import subprocess
 import sys
 import tempfile
-import textwrap
 import threading
-import time
 import unittest
 from http.server import ThreadingHTTPServer
 from unittest import mock
@@ -131,34 +128,6 @@ class RegrasTest(PastaTemporaria):
 
     def test_desfazer_regra_nao_aprovada(self):
         self.assertIn("erro", aprendizado.decidir({"acao": "desfazer", "id": "3.1|excluir|x"}, self.criterios()))
-
-
-class TravaEntreProgramasTest(PastaTemporaria):
-    def test_outro_programa_gravando_faz_esperar(self):
-        # outro processo (como a calibração) segura a trava do aprendizado por 3 segundos
-        script = textwrap.dedent("""
-            import sys, time
-            sys.path.insert(0, sys.argv[1])
-            import aprendizado
-            aprendizado.PASTA = sys.argv[2]
-            with aprendizado._trava():
-                print("travado", flush=True)
-                time.sleep(3)
-        """)
-        outro = subprocess.Popen([sys.executable, "-c", script, APP, self.pasta], stdout=subprocess.PIPE, text=True)
-        try:
-            self.assertEqual(outro.stdout.readline().strip(), "travado")
-            with mock.patch.object(aprendizado, "ESPERA_TRAVA_SEG", 0.5):
-                with self.assertRaises(TimeoutError):
-                    with aprendizado._trava():
-                        pass
-            inicio = time.time()
-            with aprendizado._trava():  # espera o outro terminar e consegue
-                pass
-            self.assertGreater(time.time() - inicio, 0.5)
-        finally:
-            outro.wait(10)
-            outro.stdout.close()
 
 
 class LinksTest(unittest.TestCase):

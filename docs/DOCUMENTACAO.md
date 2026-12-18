@@ -45,7 +45,7 @@ O robô coleta o portal, o motor avalia com as regras e a base oficial e gera os
 | `app/criterios.json` | A base de conhecimento dos critérios: para cada um, texto, classe, itens avaliados, palavras que identificam a página, palavras a excluir, conteúdo exigido e prazos. Também guarda os pesos das dimensões e as taxas oficiais de aprovação | Ensinar o robô a reconhecer (ou a recusar) uma página |
 | `app/divergencia.json` | Resultado da calibração: erros por critério e a faixa padrão da nota provável | Depois de uma nova calibração |
 | `app/dados/` | Dados oficiais do PNTP convertidos (ver seção Fontes de dados oficiais) e lista de municípios | Novo ciclo ou nova versão da base da ATRICON |
-| `aprendizado/` | Arquivos que o sistema escreve sozinho: `memoria.json`, `observacoes.json`, `correcoes.json`, `regras.json`, `residuos.json` | Não editar à mão; aprovar regras pela tela |
+| `aprendizado/` | `eventos/AAAA-MM/`: um arquivo novo por avaliação, correção ou decisão sobre regra, nunca alterado depois. `memoria.json`, `observacoes.json` e `residuos.json`: base inicial, só lida. O estado de hoje é a base mais todos os eventos, em ordem de data | Não editar à mão; aprovar regras pela tela |
 | `relatorios/` | Relatórios gerados (`.html` técnico, `_cliente.html`, `.json` com a coleta, `.csv` do lote). Fica fora do Git (`.gitignore`) porque tem dados de clientes | Nunca enviar ao Git |
 | `testes/` | Testes automáticos (`unittest`, sem navegador nem internet): funções de texto, itens D/A/S/G/F, escolha de página, nível, fluxo completo com portal fictício, fila e nomes de relatório. Rodar com `5-testes.bat` | Ao mudar regra ou fórmula: ajustar ou acrescentar o teste do caso |
 | `requirements.txt` | Versões fixas de Playwright, pypdf e openpyxl, usadas pelo `1-instalar.bat` | Para atualizar um componente: mudar a versão, rodar `1-instalar.bat` e `5-testes.bat` |
@@ -141,7 +141,11 @@ O sistema aprende de quatro formas a cada avaliação, e nenhuma regra nova vale
 
 **O que o aprendizado não faz:** ele ensina onde está a informação e que nome de página conta. Não aprende sozinho o rigor de cada Tribunal sobre o conteúdo da página. Isso entra pela nota provável (taxa de aceite por UF) e por regras de conteúdo escritas em `criterios.json` e `CAMPOS_EXIGIDOS`.
 
-**Compartilhar com a equipe:** a pasta `aprendizado/` vai para o Git. Fazer commit e push dela depois de aprovar regras ou registrar correções, e pull antes de avaliar, para que todos usem a mesma base.
+**Como fica guardado:** cada avaliação, correção ou decisão sobre regra vira um arquivo novo em `aprendizado/eventos/AAAA-MM/`, com data, hora e um código aleatório no nome. Nenhum arquivo é alterado depois de criado. Os arquivos `memoria.json`, `observacoes.json` e `residuos.json` são a base inicial (aprendizado até 18/12/2026) e só são lidos. Memória, observações, correções, resíduos e regras são recalculados juntando a base com os eventos em ordem de data: quando duas pessoas corrigem o mesmo ponto, vale a correção mais recente, igual em todos os computadores. Os nomes na coluna Arquivo da tabela acima são as partes desse estado.
+
+**Compartilhar com a equipe:** a pasta `aprendizado/` vai para o Git. Como só surgem arquivos novos, duas ou mais pessoas podem aprender ao mesmo tempo e o Git junta tudo sem conflito. Fazer commit e push depois de avaliar ou corrigir, e pull antes de avaliar, para que todos usem o aprendizado mais recente.
+
+**Arquivo ilegível:** se um arquivo do aprendizado não puder ser lido (por exemplo, com marcas de conflito do Git `<<<<<<<`), o aprendizado para com um aviso na tela e no andamento da avaliação, e nada é gravado. Ele nunca é tratado como vazio. A avaliação continua, mas sem as regras aprovadas e as correções da equipe. Para resolver, restaurar o arquivo pelo histórico do Git (GitHub Desktop > History).
 
 **Base inicial:** a memória, as observações e os resíduos já vêm preenchidos com os 21 órgãos da calibração de dezembro de 2026.
 
@@ -169,7 +173,7 @@ A maior parte da manutenção é de dados e regras, não de código. Toda mudan�
 - Não editar à mão os arquivos de `aprendizado/`; usar a tela.
 - Depois de mudar `app.py`, reiniciar o programa.
 - O programa só aceita pedidos da própria tela: endereço `127.0.0.1` ou `localhost`, pedidos de escrita só em JSON e sem origem de outro site. Assim, um site aberto no navegador não consegue aprovar regras, registrar correções nem iniciar avaliações. A tela Aprendizado só aprova regras que o sistema propôs.
-- A pasta `aprendizado/` tem uma trava entre programas (`aprendizado/.trava`, fora do Git): a calibração e a tela podem rodar juntas sem apagar o que a outra gravou.
+- O aprendizado só cria arquivos novos (`aprendizado/eventos/`): a calibração, a tela e outras pessoas podem gravar ao mesmo tempo sem apagar o que o outro gravou.
 - Nos relatórios, só endereços `http(s)` viram link clicável. Os links da base do PNTP são digitados pelos órgãos e trazem também `javascript:` e `file:///`.
 - Antes de commit, rodar `5-testes.bat`. Se um erro aparecer durante uma avaliação, o detalhe completo fica na janela preta e em `/api/status`.
 

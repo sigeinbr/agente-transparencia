@@ -4,6 +4,5 @@ __pycache__/
 *.pyc
 # relatórios gerados pelas avaliações (dados de clientes)
 relatorios/
-# arquivos de trabalho do aprendizado (trava e gravação em andamento)
-aprendizado/.trava
-aprendizado/*.tmp
+# evento do aprendizado ainda sendo gravado
+aprendizado/**/*.tmp
