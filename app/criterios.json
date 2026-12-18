@@ -1347,6 +1347,10 @@
     "executivo",
     "camara",
     "rpps"
+   ],
+   "itens_presumidos": [
+    "F",
+    "S"
    ]
   },
   {

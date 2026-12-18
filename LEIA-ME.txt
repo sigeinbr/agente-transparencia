@@ -44,3 +44,11 @@ Aprendizado
  - Quando o mesmo nome de página se repete em 4 ou mais órgãos, aparece uma regra proposta na tela
    inicial, seção "Aprendizado". Ela só passa a valer depois de aprovada; dá para desfazer.
  - Para compartilhar o aprendizado com a equipe, envie a pasta "aprendizado" junto no Git.
+
+Atualizar a base oficial do PNTP (e o histórico dos ciclos anteriores)
+-----------------------------------------------------------------------
+ 1. Baixe o ZIP do ciclo em https://pntp.atricon.org.br/dados-abertos/
+    (ex.: dados_pntp_2026.zip; para o histórico do órgão, também 2025, 2024 e 2023).
+ 2. Dê dois cliques em 3-atualizar-dados-pntp.bat, arraste o ZIP para a janela e aperte Enter.
+    O ciclo atual gera a base completa; os anteriores geram só o histórico.
+ 3. Feche o programa e abra de novo pelo 2-iniciar.bat.

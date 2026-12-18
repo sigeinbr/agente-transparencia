@@ -36,7 +36,7 @@ if exist ".venv" rmdir /s /q ".venv"
 
 echo [2/3] Instalando o Playwright (navegador do robo)...
 ".venv\Scripts\python.exe" -m pip install --upgrade pip >nul
-".venv\Scripts\python.exe" -m pip install playwright pypdf || goto erro
+".venv\Scripts\python.exe" -m pip install playwright pypdf openpyxl || goto erro
 
 echo [3/3] Baixando o navegador Chromium (pode levar alguns minutos)...
 ".venv\Scripts\python.exe" -m playwright install chromium || goto erro

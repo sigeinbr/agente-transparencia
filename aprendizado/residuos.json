@@ -1,21 +1,21 @@
 {
  "sao-jose-do-cerrito-sc_executivo": {
-  "diferenca": 13.55,
+  "diferenca": 11.45,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "cerro-grande-do-sul-rs_executivo": {
-  "diferenca": -12.46,
+  "diferenca": -12.96,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "denise-mt_executivo": {
-  "diferenca": 5.23,
+  "diferenca": 5.13,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "dionisio-cerqueira-sc_executivo": {
-  "diferenca": 1.78,
+  "diferenca": 1.68,
   "data": "2026-12-17",
   "base": "provavel"
  },
@@ -25,82 +25,82 @@
   "base": "provavel"
  },
  "florai-pr_executivo": {
-  "diferenca": 8.7,
+  "diferenca": 8.0,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "jambeiro-sp_camara": {
-  "diferenca": -0.02,
+  "diferenca": -0.22,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "jardinopolis-sp_executivo": {
-  "diferenca": 6.55,
+  "diferenca": 6.05,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "lagoa-da-prata-mg_executivo": {
-  "diferenca": 5.28,
+  "diferenca": 5.18,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "major-vieira-sc_executivo": {
-  "diferenca": 10.25,
+  "diferenca": 9.85,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "maracaju-ms_camara": {
-  "diferenca": -8.15,
+  "diferenca": -8.75,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "nova-america-da-colina-pr_camara": {
-  "diferenca": -26.08,
+  "diferenca": -27.28,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "nova-era-mg_camara": {
-  "diferenca": 11.1,
+  "diferenca": 11.0,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "pinheiral-rj_camara": {
-  "diferenca": -0.42,
+  "diferenca": -0.62,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "tenente-portela-rs_camara": {
-  "diferenca": -17.67,
+  "diferenca": -18.27,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "resende-rj_executivo": {
-  "diferenca": 8.35,
+  "diferenca": 8.15,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "resende-rj_camara": {
-  "diferenca": -20.07,
+  "diferenca": -20.27,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "rio-brilhante-ms_executivo": {
-  "diferenca": 19.38,
+  "diferenca": 17.38,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "sacramento-mg_executivo": {
-  "diferenca": -5.41,
+  "diferenca": -5.61,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "sao-domingos-sc_camara": {
-  "diferenca": -19.8,
+  "diferenca": -20.3,
   "data": "2026-12-17",
   "base": "provavel"
  },
  "sao-lourenco-do-oeste-sc_camara": {
-  "diferenca": -0.83,
+  "diferenca": -1.53,
   "data": "2026-12-17",
   "base": "provavel"
  }

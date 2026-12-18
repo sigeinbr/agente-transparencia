@@ -38,7 +38,7 @@ RE_DECLARACAO = re.compile(r"declara(cao|mos|-se)|nao houve|nao ha |nao existe|i
 SEM_DECLARACAO = {"8.6", "11.2", "11.7", "12.5", "15.5", "15.6", "18.4", "18.5", "19.1", "19.2", "14.3", "15.1", "15.2", "15.4",
                   "2.1", "2.2", "2.3", "2.4", "2.5", "2.7", "12.1", "12.2", "12.3", "14.1", "14.2"}
 DIAS_ATUALIDADE = 30
-PRAZO_CONTEUDO_TABELA = 180
+PRAZO_CONTEUDO_TABELA = 365
 CONF_TITULO = 0.92
 PRAZO_CONTEUDO_DOC = 400
 EXT_EDITAVEIS = (".csv", ".xls", ".xlsx", ".ods", ".json", ".xml", ".txt", ".doc", ".docx", ".odt")
@@ -174,7 +174,8 @@ def _item_gravacao(no):
         return ok, "arquivo " + (no.get("ext") or "?").upper()
     if no.get("exporta"):
         return True, "opção de exportação editável encontrada"
-    return False, "sem exportação em CSV/XLS/ODS (PDF sozinho não atende)"
+    # calibração (21 órgãos): sem exportação editável, o PNTP aceitou a gravação em 23 de 38 casos -> fica "?" (taxa oficial)
+    return None, "sem exportação em CSV/XLS/ODS (o PNTP às vezes aceita PDF; o recomendado é formato editável)"
 
 
 def _item_filtro(no):
@@ -247,6 +248,8 @@ def _melhoria(c, r):
         dicas.append("Publicar o conteúdo de \"%s\": %s." % (c["texto"], r["itens"]["D"][1]))
         return dicas
     for item, (ok, det) in r["itens"].items():
+        if ok is None and item == "G" and det.startswith("sem exportação"):
+            dicas.append("Oferecer exportação em formato editável (CSV, XLS ou ODS): garante o item gravação, que com PDF depende do avaliador.")
         if ok is not False:
             continue
         if item == "D":
@@ -394,6 +397,10 @@ def avaliar_criterio(c, coleta, hoje, taxas=None, taxa_d=None):
                 itens["G"] = _item_gravacao(no)
             elif item == "F":
                 itens["F"] = _item_filtro(no)
+        # itens que o PNTP costuma aceitar mesmo quando o robô não confirma (calibração): ficam "?" em vez de "não"
+        for item in c.get("itens_presumidos", []):
+            if item in itens and itens[item][0] is False:
+                itens[item] = (None, itens[item][1] + " — o PNTP costuma aceitar neste critério; conferir")
         total = sum(PESO_ITEM[i] for i in c["itens"])
         # itens "?" (que o robô não confirma) valem a chance oficial de aprovação daquele item (dados PNTP 2026)
         ganho = sum(PESO_ITEM[i] * (1.0 if ok is True else (taxas.get(i, 0.85) if ok is None else 0.0)) for i, (ok, det) in itens.items())
@@ -455,7 +462,24 @@ def avaliar_criterio(c, coleta, hoje, taxas=None, taxa_d=None):
         faltam = [rotulo for rotulo, alternativas in exig if not any(a_ in no["colunas"] for a_ in alternativas)]
         if faltam:
             r["campos_faltando"] = faltam
+    # conteúdo da tabela (quando o robô leu as linhas): campos exigidos vazios e falta do exercício atual. Só avisa: ainda
+    # sem calibração suficiente para mudar a nota
+    tab = no.get("tabela")
+    if tab and tab.get("linhas_lidas"):
+        avisos = []
+        if exig:
+            for rotulo, alternativas in exig:
+                cols = [cnome for cnome in tab.get("preenchimento", {}) if any(a_ in cnome for a_ in alternativas)]
+                if cols and max(tab["preenchimento"][cn] for cn in cols) < 0.5:
+                    avisos.append("o campo %s está vazio em %d%% das linhas lidas" % (
+                        rotulo, round(100 * (1 - max(tab["preenchimento"][cn] for cn in cols)))))
+        if "A" in c["itens"] and tab.get("anos") and max(tab["anos"]) < hoje.year - 1:
+            avisos.append("as linhas lidas vão só até %d" % max(tab["anos"]))
+        if avisos:
+            r["avisos_tabela"] = avisos
     r["melhorias"] = _melhoria(c, r)
+    if r.get("avisos_tabela"):
+        r["melhorias"] = (r.get("melhorias") or []) + ["Na tabela, " + "; ".join(r["avisos_tabela"]) + "."]
     if r.get("campos_faltando"):
         r["melhorias"] = (r.get("melhorias") or []) + [
             "A tabela não mostra: %s. O Tribunal costuma recusar quando falta algum dado exigido na pergunta." % ", ".join(r["campos_faltando"])]
@@ -676,8 +700,12 @@ def _analisar_etapas(coleta, resultados, of):
         grupos[grupo].append(item)
     for g in grupos.values():
         g.sort(key=lambda x: -abs(x["pontos"]))
+    # garantia da qualidade (revisão da ATRICON): critérios em que a revisão mudou o que o Tribunal tinha validado
+    gq = sorted((cid for cid, cod in etapas.items() if len(cod) == 4 and cod[2] in "TF" and cod[1] in "TF" and cod[2] != cod[1]),
+                key=lambda c: [int(x) for x in c.split(".")])
     oficial_ajustado = (of.get("indice") or 0) + pontos["nao_declarado"]
-    return {"grupos": grupos, "pontos": {k: round(v, 1) for k, v in pontos.items()},
+    return {"grupos": grupos, "garantia_mudou": gq, "indices_etapas": of.get("indices_etapas") or {},
+            "historico": of.get("historico") or [], "pontos": {k: round(v, 1) for k, v in pontos.items()},
             "oficial_se_declarasse": round(oficial_ajustado, 1), "aceite_tribunal_uf": aceite_uf}
 
 
@@ -855,6 +883,7 @@ def _secao_etapas(res, cliente=False):
         ("%.1f" % et["oficial_se_declarasse"]).replace(".", ","),
         ("<tr><th>Rigor do Tribunal de Contas (%s)</th><td>aceitou %d%% do que os órgãos declararam no ciclo</td></tr>" % (
             _e(res["coleta"]["uf"]), round(100 * au))) if au is not None else "")
+    resumo = resumo.replace("</table>", _linhas_etapas_pntp(et) + "</table>", 1)
     return ("<section id='etapas_pntp'><h2>Por que a nota oficial é diferente</h2>"
             "<p>No PNTP, o próprio órgão responde o questionário e o Tribunal de Contas valida as respostas. "
             "O robô olha o portal como está publicado. A diferença entre as duas notas vem destas etapas:</p>%s"
@@ -863,8 +892,43 @@ def _secao_etapas(res, cliente=False):
             "<p class='aviso'>Use o ícone ? para ver a pergunta completa: o Tribunal costuma recusar quando falta algum dado exigido "
             "(ex.: número do empenho, credor, situação da obra) ou quando a consulta está vazia ou desatualizada.</p></details>"
             "<details><summary>O robô não achou (%d) — ensine pelo botão 🔗 na tabela de critérios</summary>%s</details>"
-            "</section>") % (resumo, len(nd), tabela(nd), len(g["recusado_tribunal"]), tabela(g["recusado_tribunal"], True),
-                             len(g["robo_nao_achou"]), tabela(g["robo_nao_achou"]))
+            "%s</section>") % (resumo, len(nd), tabela(nd), len(g["recusado_tribunal"]), tabela(g["recusado_tribunal"], True),
+                               len(g["robo_nao_achou"]), tabela(g["robo_nao_achou"]), _secao_historico(et, nd))
+
+
+def _fmt(v, casas=2):
+    return ("%%.%df%%%%" % casas % v).replace(".", ",") if isinstance(v, (int, float)) else "—"
+
+
+def _linhas_etapas_pntp(et):
+    """Caminho da nota dentro do PNTP: autoavaliação do órgão, validação do Tribunal, revisão da ATRICON."""
+    ie = et.get("indices_etapas") or {}
+    linhas = ""
+    if ie:
+        passos = [("Autoavaliação do órgão", ie.get("avaliacao")), ("Validação do Tribunal", ie.get("validacao")),
+                  ("Garantia da qualidade (ATRICON)", ie.get("revisao"))]
+        linhas += "<tr><th>Nota em cada etapa do PNTP</th><td>%s</td></tr>" % " → ".join(
+            "%s: <b>%s</b>%s" % (n, _fmt(x["indice"]), (" (%s)" % _e(x["nivel"])) if x.get("nivel") else "")
+            for n, x in passos if x)
+    if et.get("garantia_mudou"):
+        linhas += ("<tr><th>A garantia da qualidade (ATRICON) mudou a validação do Tribunal em</th><td>%s</td></tr>"
+                   % ", ".join(_e(c) for c in et["garantia_mudou"]))
+    return linhas
+
+
+def _secao_historico(et, nao_declarados_agora):
+    hist = et.get("historico") or []
+    if not hist:
+        return ("<p class='aviso'>Histórico do órgão nos ciclos anteriores: converta as bases de 2023 a 2025 da ATRICON com "
+                "<b>3-atualizar-dados-pntp.bat</b> para ver a evolução e o que o órgão deixa de declarar de um ano para o outro.</p>")
+    agora = {x["id"] for x in nao_declarados_agora}
+    lin = "".join("<tr><td>%d</td><td>%s</td><td>%s</td><td>%d</td><td>%d</td></tr>" % (
+        h["ano"], _fmt(h.get("indice")), _e(h.get("nivel") or "—"), len(h["nao_declarados"]), len(h["recusados"])) for h in hist)
+    repetidos = sorted(agora & set(hist[0]["nao_declarados"]), key=lambda c: [int(x) for x in c.split(".")])
+    rep_txt = ("<p>Já publicados e não declarados também em %d: <b>%s</b>. É um padrão do órgão: vale orientar quem "
+               "preenche o questionário.</p>" % (hist[0]["ano"], ", ".join(repetidos))) if repetidos else ""
+    return ("<h3>Histórico do órgão no PNTP</h3><table><tr><th>Ciclo</th><th>Índice</th><th>Nível</th>"
+            "<th>Critérios não declarados</th><th>Declarados e recusados</th></tr>%s</table>%s") % (lin, rep_txt)
 
 
 def _quando_oficial(datas):

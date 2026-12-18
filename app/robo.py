@@ -68,6 +68,25 @@ JS_COLUNAS = r"""
 }
 """
 
+JS_TABELA = r"""
+() => {
+  // a maior tabela visível: cabeçalhos e as primeiras linhas (texto de cada célula)
+  const vis = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
+  const limpa = e => (e.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 120);
+  let melhor = null, n = 0;
+  for (const t of document.querySelectorAll('table')) {
+    if (!vis(t)) continue;
+    const q = t.querySelectorAll('tbody tr').length || t.querySelectorAll('tr').length;
+    if (q > n) { n = q; melhor = t; }
+  }
+  if (!melhor) return null;
+  const cab = Array.from(melhor.querySelectorAll('thead th, thead td')).map(limpa);
+  const trs = Array.from(melhor.querySelectorAll('tbody tr')).filter(vis).slice(0, 50);
+  const linhas = trs.map(tr => Array.from(tr.querySelectorAll('td')).map(limpa)).filter(l => l.length > 1);
+  return {cabecalho: cab, linhas: linhas};
+}
+"""
+
 JS_COLETA = r"""
 () => {
   const txt = el => ((el.innerText || '').trim() || (el.textContent || '').trim() || el.getAttribute('title') || el.getAttribute('aria-label')
@@ -251,6 +270,22 @@ def _pypdf():
         return None
 
 
+def resumo_tabela(tab):
+    """Resumo da maior tabela da página: quantas linhas foram lidas, anos citados nelas e o preenchimento de cada coluna."""
+    cab = [norm(c) for c in tab.get("cabecalho") or []]
+    linhas = tab.get("linhas") or []
+    largura = max(len(l) for l in linhas)
+    if len(cab) != largura:
+        cab = (cab + ["coluna %d" % (i + 1) for i in range(len(cab), largura)])[:largura]
+    preench = {}
+    for i, nome in enumerate(cab):
+        valores = [l[i] for l in linhas if i < len(l)]
+        cheios = [v for v in valores if v and v.strip() not in ("-", "--", "0", "0,00", "R$ 0,00", "n/a", "N/A")]
+        preench[nome] = round(len(cheios) / len(linhas), 2) if linhas else 0.0
+    anos = sorted({int(a) for l in linhas for a in RE_ANO.findall(" ".join(l))})
+    return {"linhas_lidas": len(linhas), "anos": anos, "preenchimento": preench}
+
+
 def texto_pdf(dados, max_paginas=4):
     pypdf = _pypdf()
     if not pypdf:
@@ -366,6 +401,10 @@ class Robo:
                 info["colunas"] = page.evaluate(JS_COLUNAS) or []
             except Exception:
                 info["colunas"] = []
+            try:  # conteúdo da maior tabela: linhas do ano atual e campos preenchidos
+                info["tabela"] = page.evaluate(JS_TABELA)
+            except Exception:
+                info["tabela"] = None
             if len(info.get("links", [])) < 5 and "betha" not in page.url:
                 # página ainda montando (sites lentos ou que reconectam): espera e lê de novo
                 page.wait_for_timeout(5000)
@@ -639,6 +678,9 @@ class Robo:
         })
         if no_colunas:
             no["colunas"] = no_colunas
+        tab = (info or {}).get("tabela") if info else None
+        if tab and tab.get("linhas"):
+            no["tabela"] = resumo_tabela(tab)
         # consultas com tabela: quantidade de registros (0 = consulta vazia)
         mreg = re.search(r"registros encontrados:? ?(\d+)|(\d+) (?:obras?|registros?) localizad", norm(info["corpo"][:20000]))
         if mreg:

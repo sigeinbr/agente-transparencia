@@ -64,6 +64,8 @@ def buscar(cidade, uf, poder):
     return {
         "datas": datas,
         "etapas": etapas,
+        "indices_etapas": a.get("etapas") or {},
+        "historico": historico(ent_id, a.get("nome"), uf, alvo_poder),
         "ciclo": CICLO, "entidade_id": ent_id, "nome": a.get("nome"), "indice": a.get("indice"),
         "nivel": a.get("nivel"), "essenciais": a.get("essenciais"), "site": a.get("site"),
         "criterios": {k: v for k, v in respostas.items() if not k.startswith("_")},
@@ -92,3 +94,30 @@ def aceite_tribunal(uf, poder, criterio=None):
         if v and v[1] >= 30:
             return v[0] / v[1]
     return None
+
+
+def historico(ent_id, nome, uf, poder_pntp, anos=3):
+    """Resultado do mesmo órgão nos ciclos anteriores (se a base daquele ciclo foi convertida para app/dados)."""
+    saida = []
+    for ano in range(CICLO - 1, CICLO - 1 - anos, -1):
+        av = _carregar("avaliacoes_%d.json.gz" % ano)
+        if not av:
+            continue
+        a = av.get(str(ent_id))
+        if not a or a.get("uf") != (uf or "").upper():  # o id pode mudar entre ciclos: confere pelo nome
+            alvo = norm(nome or "")
+            a_id = next((k for k, v in av.items() if v.get("uf") == (uf or "").upper() and v.get("poder") == poder_pntp
+                         and norm(v.get("nome", "")) == alvo), None)
+            a = av.get(a_id) if a_id else None
+            chave = a_id
+        else:
+            chave = str(ent_id)
+        if not a:
+            continue
+        et = _carregar("etapas_%d.json.gz" % ano).get("entidades", {}).get(chave, {})
+        saida.append({"ano": ano, "indice": a.get("indice"), "nivel": a.get("nivel"),
+                      "nao_declarados": sorted((c for c, cod in et.items() if cod[:1] in ("F", "N")),
+                                               key=lambda c: [int(x) for x in c.split(".")]),
+                      "recusados": sorted((c for c, cod in et.items() if cod[:1] == "T" and cod[-1:] == "F"),
+                                          key=lambda c: [int(x) for x in c.split(".")])})
+    return saida

@@ -47,16 +47,16 @@ O robô coleta o portal, o motor avalia com as regras e a base oficial e gera os
 | `app/dados/` | Dados oficiais do PNTP convertidos (ver seção Fontes de dados oficiais) e lista de municípios | Novo ciclo ou nova versão da base da ATRICON |
 | `aprendizado/` | Arquivos que o sistema escreve sozinho: `memoria.json`, `observacoes.json`, `correcoes.json`, `regras.json`, `residuos.json` | Não editar à mão; aprovar regras pela tela |
 | `relatorios/` | Relatórios gerados (`.html` técnico, `_cliente.html`, `.json` com a coleta, `.csv` do lote). Fica fora do Git (`.gitignore`) porque tem dados de clientes | Nunca enviar ao Git |
-| `1-instalar.bat`, `2-iniciar.bat` | Instalação e início no Windows | — |
+| `1-instalar.bat`, `2-iniciar.bat` | Instalação e início no Windows. O 3-atualizar-dados-pntp.bat atualiza a base oficial do PNTP (script em ferramentas/atualizar\_dados\_pntp.py) | — |
 
 ## Como uma avaliação funciona
 
 Uma avaliação leva de 5 a 25 minutos e passa por seis etapas, sempre nesta ordem.
 
 1. **Achar o site.** A partir de cidade, UF e poder (Prefeitura, Câmara ou RPPS), o robô testa os endereços padrão (`.gov.br`, `.leg.br`) e o site que o próprio órgão cadastrou no PNTP. Avisa quando o site bloqueia robôs (página inicial com menos de 10 links).
-2. **Varrer o portal (robô).** Abre até 220 páginas, no máximo 4 cliques de profundidade a partir da página inicial e 25 minutos ao todo. Segue o mapa do site primeiro, clica nos menus do Portal Betha (até 220 consultas), abre abas, lê até 25 PDFs e as colunas das tabelas. Não usa a caixa de busca do site. Só aceita páginas da mesma raiz do portal informado, mais serviços do próprio órgão (e-SIC, ouvidoria) com o nome da cidade no endereço. Depois abre os links que o PNTP registrou e os endereços guardados na memória do órgão.
+2. **Varrer o portal (robô).** Abre até 220 páginas, no máximo 4 cliques de profundidade a partir da página inicial e 25 minutos ao todo. Segue o mapa do site primeiro, clica nos menus do Portal Betha (até 220 consultas), abre abas, lê até 25 PDFs, as colunas das tabelas e o conteúdo da maior tabela de cada página (até 50 linhas: anos citados e preenchimento de cada coluna). Não usa a caixa de busca do site. Só aceita páginas da mesma raiz do portal informado, mais serviços do próprio órgão (e-SIC, ouvidoria) com o nome da cidade no endereço. Depois abre os links que o PNTP registrou e os endereços guardados na memória do órgão.
 3. **Escolher a página de cada critério.** Para cada um dos critérios da Matriz (`criterios.json`), separa as páginas candidatas pelas palavras do critério, descarta as que têm palavras de exclusão e escolhe a melhor nesta ordem de prioridade: (1) tem a informação hoje; (2) é sobre o critério pelo nome do link ou título (ou foi indicada pela equipe ou pela memória); (3) mais itens confirmados; (4) maior nota; (5) não é página genérica; (6) mais específica; (7) mais perto da página inicial.
-4. **Conferir os itens.** D = disponibilidade; A = atualidade (30 dias por padrão; tabelas 180 dias; documentos anuais até 400 dias); S = série histórica (3 anos); G = gravação em formato editável (CSV, XLS, ODS, JSON...); F = filtro de pesquisa. Consulta com 0 registros e sem declaração de inexistência = D falso. Item que o robô não consegue confirmar (“?”) vale a taxa oficial de aprovação daquele item no PNTP. Páginas fora das consultas estruturadas da Betha recebem um fator de confiança (0,92 quando o título diz exatamente o que é).
+4. **Conferir os itens.** D = disponibilidade; A = atualidade (30 dias por padrão; tabelas 365 dias; documentos anuais até 400 dias); S = série histórica (3 anos); G = gravação em formato editável (CSV, XLS, ODS, JSON...; sem formato editável o item fica “?”, porque o PNTP aceitou PDF em 23 de 38 casos da calibração); F = filtro de pesquisa. Consulta com 0 registros e sem declaração de inexistência = D falso. Item que o robô não consegue confirmar (“?”) vale a taxa oficial de aprovação daquele item no PNTP. Itens listados em \`itens\_presumidos\` no critério (hoje: filtro e série do 12.7) ficam “?” em vez de “não”. Páginas fora das consultas estruturadas da Betha recebem um fator de confiança (0,92 quando o título diz exatamente o que é).
 5. **Calcular o índice (fórmula oficial).** Pesos dos itens: D 30%, A 30%, S 20%, G 10%, F 10%; sem D o critério vale zero. Pesos das classes: Essencial 2, Obrigatória 1,5, Recomendada 1. Cada dimensão tem o seu peso (`pesos_dimensao`). Níveis: Diamante ≥ 95, Ouro ≥ 85, Prata ≥ 75 (os três exigem 100% dos essenciais); Elevado ≥ 75, Intermediário ≥ 50, Básico ≥ 30, Inicial acima de 0. Também mede a **regra dos 3 cliques**, contando desde a página inicial do site, inclusive o clique para entrar no portal.
 6. **Gerar os relatórios.** Relatório técnico (`.html`), relatório do cliente (`_cliente.html`), coleta completa (`.json`) e, em lote, planilha `.csv`. O técnico traz: notas, comparação com o PNTP, plano de melhoria ordenado pelo ganho em pontos, modelos de declaração de inexistência, tabela de critérios com evidência e cliques, comparação de evidências e os botões de correção da equipe. Por fim, chama o aprendizado.
 
@@ -77,12 +77,14 @@ Tudo o que o sistema compara vem da base de dados aberta do PNTP, publicada pela
 
 | Arquivo em `app/dados` | Origem | Colunas usadas |
 | --- | --- | --- |
-| `avaliacoes_2026.json.gz` | `avaliacoes_pntp_2026.xlsx` | índice, nível, essenciais, site, nome, UF, poder, esfera |
+| `avaliacoes_2026.json.gz` | `avaliacoes_pntp_2026.xlsx` | índice, nível, essenciais, site, nome, UF, poder, esfera e o índice de cada etapa (autoavaliação, validação do Tribunal, revisão da ATRICON) |
 | `respostas_2026.json.gz` | `respostas/respostas_UF_2026.xlsx` | `entidade_id`, `criterio_texto`, `item_avaliacao`, `resposta_final` (item atendido) e `links_final` (link da evidência) |
-| `etapas_2026.json.gz` | as mesmas planilhas de respostas | `resposta_avaliacao` (o que o órgão declarou), `resposta_validacao` (o que o Tribunal validou), `resposta_final`; e a taxa de aceite de cada Tribunal por UF, poder e critério |
+| `etapas_2026.json.gz` | as mesmas planilhas de respostas | `resposta_avaliacao` (o que o órgão declarou), `resposta_validacao` (o que o Tribunal validou), `resposta_revisao` (garantia da qualidade da ATRICON) e `resposta_final`, num código de 4 letras por critério (ex.: TFNF = órgão sim, Tribunal não, sem revisão, final não); e a taxa de aceite de cada Tribunal por UF, poder e critério |
 | `datas_2026.json.gz` | as mesmas planilhas de respostas | `created_at` (primeira e última resposta do órgão) |
 | `perguntas_2026.json` | Matriz de Critérios 2026 | pergunta oficial de cada critério (usada no ícone ?) |
 | `municipios.json` | lista de municípios brasileiros | nomes e UF para o campo da tela |
+
+**Como atualizar:** baixar o ZIP do ciclo e rodar `3-atualizar-dados-pntp.bat` (arrastar o ZIP para a janela). O script `ferramentas/atualizar_dados_pntp.py` gera todos os arquivos acima para o ciclo atual. Para ciclos anteriores (2023 a 2025), gera `avaliacoes_<ano>.json.gz` e `etapas_<ano>.json.gz`, usados no histórico do órgão. Ele também corrige os acentos trocados da planilha de avaliações.
 
 O órgão é achado pelo nome: “Prefeitura Municipal de \<cidade>” ou “Câmara Municipal de \<cidade>”, na UF e esfera municipal. RPPS não tem avaliação própria no PNTP.
 
@@ -109,9 +111,11 @@ O relatório mostra três notas e explica a diferença entre elas pelas etapas d
 
 Também mostra a “nota oficial se o órgão tivesse declarado tudo o que publica”, que mede o erro real do robô.
 
+A mesma seção mostra a **nota em cada etapa do PNTP** (autoavaliação → validação do Tribunal → garantia da qualidade da ATRICON), os critérios em que a garantia da qualidade mudou a validação e, quando as bases de 2023 a 2025 foram convertidas, o **histórico do órgão**: índice e nível por ciclo, quantos critérios ele não declarou e quantos teve recusados, e quais critérios publicados ele deixou de declarar de novo.
+
 **Seção “Evidências: PNTP × robô”.** Compara, critério a critério, o link do PNTP com a página do robô: mesma página, mesma seção, o robô abriu a do PNTP mas escolheu outra, ou não chegou a ela. Quando escolheu outra, avalia a página do PNTP sozinha e diz o motivo: as duas servem; a do robô confirma mais itens; a do PNTP hoje não tem a informação; ou o robô não reconhece a página. Marca ainda link do PNTP fora do ar, link de outro site e evidência genérica.
 
-**Na tabela de critérios:** cada linha mostra os itens que o robô confirmou ao lado dos itens oficiais; as linhas em amarelo divergem. O ícone ? mostra a pergunta oficial, a classe, os itens e se a declaração de inexistência vale. Quando o robô consegue ler as colunas da tabela, avisa os campos exigidos que faltam (lista em `CAMPOS_EXIGIDOS`, ainda sem efeito na nota).
+**Na tabela de critérios:** cada linha mostra os itens que o robô confirmou ao lado dos itens oficiais; as linhas em amarelo divergem. O ícone ? mostra a pergunta oficial, a classe, os itens e se a declaração de inexistência vale. Quando o robô consegue ler as colunas da tabela, avisa os campos exigidos que faltam (lista em `CAMPOS_EXIGIDOS`). Quando lê as linhas, avisa também campo exigido vazio em mais da metade das linhas e tabela sem registros do exercício atual nem do anterior. Esses avisos ainda não mudam a nota.
 
 ## Aprendizado e base de conhecimento
 
@@ -149,7 +153,7 @@ A maior parte da manutenção é de dados e regras, não de código. Toda mudan�
 | Ensinar uma página a um critério | Quando o robô erra sempre o mesmo nome | `criterios.json` → critério → `palavras` (procurar) ou `excluir` (recusar). Texto sem acento e minúsculo. Siglas de até 4 letras só valem como palavra inteira |
 | Exigir conteúdo mínimo | Quando o Tribunal recusa páginas sem certo dado | `criterios.json` → `conteudo` / `exige_conteudo`; ou `CAMPOS_EXIGIDOS` em `avaliacao.py` (colunas da tabela) |
 | Ajustar prazos de atualidade | Mudança na Cartilha | `dias` no critério; padrões `DIAS_ATUALIDADE`, `PRAZO_CONTEUDO_TABELA`, `PRAZO_CONTEUDO_DOC` em `avaliacao.py` |
-| Atualizar a base oficial do PNTP | Quando a ATRICON republicar o pacote | Baixar `dados_pntp_2026.zip`, reconverter `avaliacoes`, `respostas`, `etapas` e `datas` para `app/dados` |
+| Atualizar a base oficial do PNTP | Quando a ATRICON republicar o pacote | Baixar o ZIP do ciclo e rodar `3-atualizar-dados-pntp.bat`; para o histórico do órgão, fazer o mesmo com os ZIPs de 2023, 2024 e 2025 |
 | Novo ciclo (ex.: 2027) | Uma vez por ano | Nova Matriz (critérios, classes, itens, pesos das dimensões) em `criterios.json` e `perguntas_<ano>.json`; novo pacote de dados; trocar `CICLO` em `oficial.py`; recalibrar |
 | Recalibrar | Depois de 20 ou mais avaliações novas, ou de mudar regras | Reavaliar os órgãos de calibração (coletas `.json` em `relatorios`), comparar com o oficial, atualizar `divergencia.json` e, se preciso, `RIGOR_TRIBUNAL` |
 | Ajustar limites do robô | Portais grandes ou lentos | `CONFIG` em `robo.py`: `max_paginas` 220, `max_profundidade` 4, `tempo_max_seg` 1500, `espera_ms` 1500, `timeout_ms` 25000, `max_pdfs` |
@@ -165,7 +169,7 @@ A maior parte da manutenção é de dados e regras, não de código. Toda mudan�
 
 ## Calibração e limitações
 
-Em 21 órgãos com nota oficial (Prefeituras e Câmaras de 8 estados), a nota provável ficou em média a 10,4 pontos da oficial, e a oficial caiu dentro da faixa provável em 17 deles. Calibração de 17/12/2026.
+Em 21 órgãos com nota oficial (Prefeituras e Câmaras de 8 estados), a nota provável ficou em média a 10,3 pontos da oficial, e a oficial caiu dentro da faixa provável em 18 deles. Calibração de 17/12/2026.
 
 | Medida | Valor |
 | --- | --- |
@@ -175,7 +179,7 @@ Em 21 órgãos com nota oficial (Prefeituras e Câmaras de 8 estados), a nota pr
 | Oficial dentro da faixa provável | 17 de 21 |
 | Mesma página ou mesma seção que a evidência do PNTP | 64% dos critérios |
 
-**De onde vem a diferença (média por órgão, em pontos do índice):** +8,6 o Tribunal recusou o que o órgão declarou; +4,6 o órgão não declarou o que publica; −1,6 o robô não achou o que o PNTP aceitou; −1,2 itens de atualidade, série, gravação e filtro.
+**De onde vem a diferença (média por órgão, em pontos do índice):** +8,6 o Tribunal recusou o que o órgão declarou; +4,6 o órgão não declarou o que publica; −1,6 o robô não achou o que o PNTP aceitou; −0,7 itens de atualidade, série, gravação e filtro (era −1,2 antes do ajuste por critério).
 
 **Limitações conhecidas**
 
@@ -183,7 +187,7 @@ Em 21 órgãos com nota oficial (Prefeituras e Câmaras de 8 estados), a nota pr
 - A avaliação oficial é de abril a junho de 2026; o portal pode ter mudado desde então.
 - Sites com bloqueio de robôs (ex.: Campo Bom/RS) devolvem páginas quase vazias; o relatório avisa.
 - PDFs escaneados (imagem) não são lidos.
-- A leitura das colunas das tabelas ainda não muda a nota; falta calibrar com avaliações novas.
+- A leitura das colunas e das linhas das tabelas ainda não muda a nota; falta calibrar com avaliações novas.
 - A amostra de calibração é pequena (21 órgãos) e quase toda de clientes do Portal Betha.
 
 **Próximos passos sugeridos**
@@ -191,4 +195,4 @@ Em 21 órgãos com nota oficial (Prefeituras e Câmaras de 8 estados), a nota pr
 1. Avaliar 60 a 100 órgãos com nota oficial, variando estado e poder, e recalibrar.
 2. Com as colunas lidas nessas avaliações, decidir quais campos exigidos passam a afetar a nota.
 3. Planilha padrão da equipe com 8 a 10 portais conferidos à mão, como referência fixa.
-4. Baixar a versão de 30/11/2026 da base do PNTP e reconverter os dados.
+4. Baixar a versão de 30/11/2026 da base do PNTP e as bases de 2023 a 2025 e convertê-las com 3-atualizar-dados-pntp.bat.
