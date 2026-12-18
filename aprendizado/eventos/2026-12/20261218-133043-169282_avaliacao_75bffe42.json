@@ -1,0 +1,681 @@
+{
+ "orgao": "pinhalao-pr_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.pinhalao.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de pinhalao"
+  },
+  "1.2": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia",
+   "frase": "camara municipal de pinhalao"
+  },
+  "1.3": {
+   "url": "https://www.pinhalao.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de pinhalao"
+  },
+  "1.4": {
+   "url": "https://www.pinhalao.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de pinhalao"
+  },
+  "2.1": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/geral/organograma/view",
+   "frase": "organograma"
+  },
+  "2.2": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/pessoal#content-core",
+   "frase": "total folha de pagamento"
+  },
+  "2.3": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/pessoal#content-core",
+   "frase": "total folha de pagamento"
+  },
+  "2.4": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/geral/contato",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://www.pinhalao.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de pinhalao"
+  },
+  "2.6": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/consulta/50625",
+   "frase": "portarias e resolucoes"
+  },
+  "2.7": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/geral/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.pinhalao.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de pinhalao"
+  },
+  "2.9": {
+   "url": "https://www.pinhalao.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de pinhalao"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/consulta/335632",
+   "frase": "receita prevista x realizada poder legislativo"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/consulta/144612",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/consulta/144612",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/consulta/144596",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/administracao/convenios",
+   "frase": "convenios"
+  },
+  "5.2": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/administracao/convenios",
+   "frase": "convenios"
+  },
+  "5.3": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/administracao/convenios",
+   "frase": "convenios"
+  },
+  "6.1": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/geral/estatuto-dos-servidores-municipais",
+   "frase": "estatuto dos servidores municipais"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/agrupador/144607",
+   "frase": "total folha de pagamento"
+  },
+  "6.4": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/pessoal/estagiarios",
+   "frase": "estagiarios"
+  },
+  "6.5": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/pessoal/servidores-terceirizados",
+   "frase": "servidores terceirizados"
+  },
+  "6.6": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/pessoal/concursos-e-processos-seletivos",
+   "frase": "concursos e processos seletivos"
+  },
+  "6.7": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/pessoal/concursos-e-processos-seletivos",
+   "frase": "concursos e processos seletivos"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/consulta/144635",
+   "frase": "diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/consulta/144672",
+   "frase": null
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==",
+   "frase": "avisos e editais de licitacao"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==",
+   "frase": "avisos e editais de licitacao"
+  },
+  "8.4": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/administracao#content-core",
+   "frase": "relacao dos veiculos"
+  },
+  "8.6": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/administracao/plano-de-compras-e-contratacoes#content-core",
+   "frase": "plano de compras para 2025"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/consulta/144777",
+   "frase": "contratos e aditivos"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/consulta/144777",
+   "frase": "contratos e aditivos"
+  },
+  "10.1": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/administracao/obras-da-camara",
+   "frase": "obras da camara"
+  },
+  "10.2": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/administracao/obras-da-camara",
+   "frase": "obras da camara"
+  },
+  "10.3": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/administracao/obras-da-camara",
+   "frase": "obras da camara"
+  },
+  "11.1": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/orcamento/contas-da-camara",
+   "frase": "prestacao de contas da camara"
+  },
+  "11.2": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/orcamento/rgf-relatorio-de-gestao-fiscal",
+   "frase": "rgf relatorio de gestao fiscal"
+  },
+  "11.3": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/orcamento/contas-da-camara",
+   "frase": "prestacao de contas da camara"
+  },
+  "11.5": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/orcamento/rgf-relatorio-de-gestao-fiscal",
+   "frase": "rgf relatorio de gestao fiscal"
+  },
+  "12.1": {
+   "url": "https://www.pinhalao.pr.leg.br/@@ombudsman-json",
+   "frase": "dados da ouvidoria e sic"
+  },
+  "12.2": {
+   "url": "https://www.pinhalao.pr.leg.br/@@ombudsman-json",
+   "frase": "dados da ouvidoria e sic"
+  },
+  "12.3": {
+   "url": "https://www.pinhalao.pr.leg.br/@@ombudsman-json",
+   "frase": "dados da ouvidoria e sic"
+  },
+  "12.5": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/geral/lei-de-acesso-a-informacao",
+   "frase": "lei de acesso a informacao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": null
+  },
+  "13.1": {
+   "url": "https://www.pinhalao.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de pinhalao"
+  },
+  "13.2": {
+   "url": "https://www.pinhalao.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de pinhalao"
+  },
+  "13.3": {
+   "url": "https://www.pinhalao.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de pinhalao"
+  },
+  "13.5": {
+   "url": "https://www.pinhalao.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de pinhalao"
+  },
+  "14.1": {
+   "url": "https://www.pinhalao.pr.leg.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.pinhalao.pr.leg.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/geral/carta-de-servicos-ao-usuario",
+   "frase": "carta de servicos ao usuario"
+  },
+  "15.3": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/geral/carta-de-servicos-ao-usuario",
+   "frase": "carta de servicos ao usuario"
+  },
+  "15.4": {
+   "url": "https://www.pinhalao.pr.leg.br/transparencia/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "20.1": {
+   "url": "https://www.pinhalao.pr.leg.br/processo-legislativo/parlamentares-1",
+   "frase": "parlamentares"
+  },
+  "20.2": {
+   "url": "https://transparencia.betha.cloud/#/lcIDza15KChCr7pe98hFbw==/consulta/50625",
+   "frase": "portarias e resolucoes"
+  },
+  "20.3": {
+   "url": "https://sapl.pinhalao.pr.leg.br/materia/pesquisar-materia?tipo=1&ementa=&numero=&numeracao__numero_materia=&numero_protocolo=&ano=&autoria__autor=&autoria__primeiro_autor=unknown&autoria__autor__tipo=",
+   "frase": "sapl camara municipal de pinhalao"
+  },
+  "20.4": {
+   "url": "https://sapl.pinhalao.pr.leg.br/sessao/pauta-sessao/151/",
+   "frase": "sapl camara municipal de pinhalao"
+  },
+  "20.6": {
+   "url": "https://sapl.pinhalao.pr.leg.br/sessao/150/resumo_ata",
+   "frase": "sapl camara municipal de pinhalao"
+  },
+  "20.7": {
+   "url": "https://sapl.pinhalao.pr.leg.br/sistema/relatorios/votacoes_nominais",
+   "frase": "sapl camara municipal de pinhalao"
+  },
+  "20.8": {
+   "url": "https://sapl.pinhalao.pr.leg.br/materia/pesquisar-materia?tipo=4&ementa=&numero=&numeracao__numero_materia=&numero_protocolo=&ano=&autoria__autor=&autoria__primeiro_autor=unknown&autoria__autor__tipo=",
+   "frase": "sapl camara municipal de pinhalao"
+  },
+  "20.9": {
+   "url": "https://www.youtube.com/@camaramunicipaldepinhalao728",
+   "frase": null
+  },
+  "20.11": {
+   "url": "https://sapl.pinhalao.pr.leg.br/sistema/relatorios/materia-por-ano-autor-tipo",
+   "frase": "sapl camara municipal de pinhalao"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "organograma",
+   "recusados"
+  ],
+  [
+   "2.2",
+   "total folha de pagamento",
+   "recusados"
+  ],
+  [
+   "2.3",
+   "total folha de pagamento",
+   "recusados"
+  ],
+  [
+   "2.4",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "recusados"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "pagina inicial camara municipal de pinhalao",
+   "recusados"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada poder legislativo",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios",
+   "recusados"
+  ],
+  [
+   "5.2",
+   "convenios",
+   "recusados"
+  ],
+  [
+   "5.3",
+   "convenios",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "convenios",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "estatuto dos servidores municipais",
+   "recusados"
+  ],
+  [
+   "6.2",
+   "total folha de pagamento",
+   "recusados"
+  ],
+  [
+   "6.5",
+   "servidores terceirizados",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "diarias",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "diarias",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "avisos e editais de licitacao",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "avisos e editais de licitacao",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "relacao dos veiculos",
+   "recusados"
+  ],
+  [
+   "8.6",
+   "plano de compras e contratacoes",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de compras para 2025",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos e aditivos",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos e aditivos",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "obras da camara",
+   "recusados"
+  ],
+  [
+   "10.2",
+   "obras da camara",
+   "recusados"
+  ],
+  [
+   "10.3",
+   "obras da camara",
+   "recusados"
+  ],
+  [
+   "11.1",
+   "prestacao de contas da camara",
+   "recusados"
+  ],
+  [
+   "11.2",
+   "rgf relatorio de gestao fiscal",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "prestacao de contas da camara",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "rgf relatorio de gestao fiscal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "rgf relatorio de gestao fiscal",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "dados da ouvidoria e sic",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "dados da ouvidoria e sic",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "dados da ouvidoria e sic",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "lei de acesso a informacao",
+   "recusados"
+  ],
+  [
+   "12.6",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial camara municipal de pinhalao",
+   "recusados"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "recusados"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "recusados"
+  ],
+  [
+   "15.3",
+   "carta de servicos ao usuario",
+   "recusados"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "parlamentares",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "portarias e resolucoes",
+   "recusados"
+  ],
+  [
+   "20.3",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "sapl camara municipal de pinhalao",
+   "aceitos"
+  ]
+ ],
+ "residuo": -23.63,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 13:30:43"
+}

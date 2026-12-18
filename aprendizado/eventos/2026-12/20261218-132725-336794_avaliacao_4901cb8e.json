@@ -1,0 +1,453 @@
+{
+ "orgao": "passo-de-torres-sc_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.passodetorres.sc.leg.br/",
+   "frase": "camara municipal de passo de torres/sc"
+  },
+  "1.2": {
+   "url": "https://www.passodetorres.sc.leg.br/",
+   "frase": "camara municipal de passo de torres/sc"
+  },
+  "1.3": {
+   "url": "https://www.passodetorres.sc.leg.br/",
+   "frase": "camara municipal de passo de torres/sc"
+  },
+  "1.4": {
+   "url": "https://www.passodetorres.sc.leg.br/",
+   "frase": "camara municipal de passo de torres/sc"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consultas/87910",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consultas/87910",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://www.passodetorres.sc.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "2.4": {
+   "url": "https://www.passodetorres.sc.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "2.5": {
+   "url": "https://www.passodetorres.sc.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "2.6": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==",
+   "frase": null
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.passodetorres.sc.leg.br/",
+   "frase": "camara municipal de passo de torres/sc"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/51454",
+   "frase": "receitas e despesas extraorcamentarias"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/51472",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/51472",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/51473",
+   "frase": "despesas por credor"
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/51462",
+   "frase": "parcerias e convenios repassados"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/345837",
+   "frase": "servidores publicos ativos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/51446",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/51485",
+   "frase": "cargos e vencimentos"
+  },
+  "6.5": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/345914",
+   "frase": "servidores terceirizados"
+  },
+  "6.6": {
+   "url": "https://www.passodetorres.sc.leg.br/imprensa/publicacoes/Concursos/1/2020/0",
+   "frase": "concursos"
+  },
+  "6.7": {
+   "url": "https://www.passodetorres.sc.leg.br/imprensa/publicacoes/Concursos/1/2020/0",
+   "frase": "concursos"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/51470",
+   "frase": "despesas de diarias e viagens"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/61141",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.2": {
+   "url": "https://www.passodetorres.sc.leg.br/imprensa/publicacoes/Editais/1/2020/0",
+   "frase": "editais"
+  },
+  "8.3": {
+   "url": "https://www.passodetorres.sc.leg.br/imprensa/licitacoes",
+   "frase": "licitacoes"
+  },
+  "8.4": {
+   "url": "https://www.passodetorres.sc.leg.br/imprensa/licitacoes/Dispensa-de-Licitacao./1/2026/808",
+   "frase": "dispensa de licitacao"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/agrupador/170721",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/agrupador/53718",
+   "frase": "ordem cronologica de empenhos pagos"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/51464",
+   "frase": "obras publicas"
+  },
+  "10.2": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/51464",
+   "frase": "obras publicas"
+  },
+  "10.3": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/51464",
+   "frase": "obras publicas"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==/consulta/345905",
+   "frase": "balanco geral"
+  },
+  "11.2": {
+   "url": "https://www.passodetorres.sc.leg.br/imprensa/transparencia/Relatorio-de-Gestao-Fiscal-RGF/1/2026",
+   "frase": "relatorio de gestao fiscal rgf"
+  },
+  "11.5": {
+   "url": "https://www.passodetorres.sc.leg.br/imprensa/transparencia/Relatorio-de-Gestao-Fiscal-RGF/1/2026",
+   "frase": "relatorio de gestao fiscal rgf"
+  },
+  "13.1": {
+   "url": "https://www.passodetorres.sc.leg.br/",
+   "frase": "camara municipal de passo de torres/sc"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==",
+   "frase": null
+  },
+  "13.3": {
+   "url": "https://www.passodetorres.sc.leg.br/",
+   "frase": "camara municipal de passo de torres/sc"
+  },
+  "13.4": {
+   "url": "https://www.passodetorres.sc.leg.br/",
+   "frase": "camara municipal de passo de torres/sc"
+  },
+  "13.5": {
+   "url": "https://www.passodetorres.sc.leg.br/",
+   "frase": "camara municipal de passo de torres/sc"
+  },
+  "14.1": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==",
+   "frase": null
+  },
+  "14.2": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==",
+   "frase": null
+  },
+  "15.2": {
+   "url": "https://www.softcam.com.br/politicadeprivacidade/camaras/SC-PASSODETORRES.pdf",
+   "frase": null
+  },
+  "15.4": {
+   "url": "https://www.passodetorres.sc.leg.br/dadosabertos",
+   "frase": "dados abertos"
+  },
+  "15.6": {
+   "url": "https://transparencia.betha.cloud/#/NN4XLtyXDAToJBYewRWlnw==",
+   "frase": null
+  },
+  "20.1": {
+   "url": "https://www.passodetorres.sc.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "20.2": {
+   "url": "https://www.passodetorres.sc.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "20.3": {
+   "url": "https://www.passodetorres.sc.leg.br/tramitacoes",
+   "frase": "materias em tramitacao"
+  },
+  "20.4": {
+   "url": "https://www.passodetorres.sc.leg.br/pautas",
+   "frase": "pautas das sessoes"
+  },
+  "20.8": {
+   "url": "https://www.passodetorres.sc.leg.br/softcam/proposicao_print_pdf.php?item=28",
+   "frase": "decreto de aprovacao das contas do prefeito 2014"
+  },
+  "20.9": {
+   "url": "https://www.passodetorres.sc.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara municipal de passo de torres/sc",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara municipal de passo de torres/sc",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "camara municipal de passo de torres/sc",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de passo de torres/sc",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de passo de torres/sc",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "recusados"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "institucional",
+   "recusados"
+  ],
+  [
+   "2.4",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "camara municipal de passo de torres/sc",
+   "recusados"
+  ],
+  [
+   "3.1",
+   "receitas e despesas extraorcamentarias",
+   "recusados"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "recusados"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "recusados"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "recusados"
+  ],
+  [
+   "5.2",
+   "parcerias e convenios repassados",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "servidores publicos ativos",
+   "recusados"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "recusados"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos",
+   "recusados"
+  ],
+  [
+   "6.5",
+   "servidores terceirizados",
+   "recusados"
+  ],
+  [
+   "6.6",
+   "concursos",
+   "recusados"
+  ],
+  [
+   "6.7",
+   "concursos",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "recusados"
+  ],
+  [
+   "8.1",
+   "processos licitatorios finalizados",
+   "recusados"
+  ],
+  [
+   "8.2",
+   "editais",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "licitacoes",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "recusados"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "recusados"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos pagos",
+   "recusados"
+  ],
+  [
+   "10.1",
+   "obras publicas",
+   "recusados"
+  ],
+  [
+   "10.2",
+   "obras publicas",
+   "recusados"
+  ],
+  [
+   "10.3",
+   "obras publicas",
+   "recusados"
+  ],
+  [
+   "11.1",
+   "balanco geral",
+   "recusados"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao fiscal rgf",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "relatorio de gestao fiscal rgf",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "camara municipal de passo de torres/sc",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de passo de torres/sc",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de passo de torres/sc",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara municipal de passo de torres/sc",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "recusados"
+  ],
+  [
+   "20.1",
+   "institucional",
+   "recusados"
+  ],
+  [
+   "20.2",
+   "institucional",
+   "recusados"
+  ],
+  [
+   "20.3",
+   "materias em tramitacao",
+   "recusados"
+  ],
+  [
+   "20.4",
+   "pautas das sessoes",
+   "recusados"
+  ],
+  [
+   "20.8",
+   "decreto de aprovacao das contas do prefeito 2014",
+   "recusados"
+  ],
+  [
+   "20.9",
+   "institucional",
+   "recusados"
+  ]
+ ],
+ "residuo": -47.61,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 13:27:25"
+}

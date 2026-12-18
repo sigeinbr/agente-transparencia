@@ -1,6 +1,7 @@
 """Robô que encontra o site do órgão, entra no portal da transparência e navega
 pelos menus como uma pessoa, anotando quantos cliques leva até cada informação.
 """
+import collections
 import heapq
 import json
 import re
@@ -98,10 +99,22 @@ JS_COLETA = r"""
     const primeiro = pai && pai.querySelector('a');
     return primeiro && primeiro !== a ? txt(primeiro).slice(0, 60) : '';
   };
+  // menus que navegam por script guardam o endereço fora do href (href="javascript:void(0)"): em data-x (base64,
+  // comum em sites de prefeituras), data-href, data-url ou data-link
+  const oculto = a => {
+    for (const nome of ['data-x', 'data-href', 'data-url', 'data-link']) {
+      let v = (a.getAttribute(nome) || '').trim();
+      if (!v) continue;
+      if (!/^https?:\/\//i.test(v)) { try { v = atob(v).trim(); } catch (e) { continue; } }
+      if (/^https?:\/\/[^\s"'<>]+$/i.test(v)) return v;
+    }
+    return '';
+  };
   const links = [...document.querySelectorAll('a[href]')].slice(0, 800).map(a => {
     const r = a.getBoundingClientRect();
     let href = a.href;
     if (typeof href !== 'string') { try { href = new URL(a.getAttribute('href') || '', location.href).href; } catch (e) { href = ''; } }
+    if (!/^https?:/i.test(href || '')) href = oculto(a) || href;
     return {href: href, texto: txt(a).slice(0, 160), menu: menuDe(a), visivel: !!(a.offsetWidth || a.offsetHeight || a.getClientRects().length),
             y: Math.round(r.top + window.scrollY)};
   });
@@ -133,6 +146,9 @@ JS_COLETA = r"""
     busca: !!document.querySelector('input[name=s],input[name=q],input[name*=search i],[aria-label*=buscar i],[aria-label*=pesquisar i],[title*=pesquisar i],[title*=buscar i],a[href*="?s="],a[href*="/busca"],a[href*="/pesquisa"],input[type=search],input[name*=busca i],input[name*=pesq i],input[placeholder*=pesquis i],input[placeholder*=busc i],input[aria-label*=pesquis i],input[aria-label*=busca i],[class*=search i] input,[id*=search i] input,[class*=busca i] input'),
     vlibras: h.includes('vlibras'),
     contraste: /contrast/.test(h),
+    // widgets de acessibilidade que montam os botões (contraste, tamanho do texto) só quando abertos: o código da
+    // página traz apenas o script deles (UserWay, EqualWeb, accessiBe, One Click Accessibility, WP Accessibility...)
+    widget_acess: /userway|equalweb|acsbapp|accessibe|pojo-a11y|a11y-toolbar|wpa-toolbar|accessibility-widget|acessibilidade-widget|widget-acessibilidade/.test(h),
     fonte_html: /(aumentar|diminuir)[-_ ]?(a[-_ ]?|o[-_ ]?)?(fonte|texto|letra)|font[-_]?(size|increase|decrease|plus|minus|maior|menor|up|down)|(increase|decrease)[-_]?font|tamanho[-_]?(da[-_]?|do[-_]?)?(fonte|texto)/.test(h),
     mapa_html: /mapa[-_ ]do[-_ ]site|sitemap|mapa-site/.test(h),
     breadcrumb: h.includes('breadcrumb') || /voc[eê] est[aá] aqui/i.test(document.body ? document.body.innerText : ''),
@@ -317,7 +333,9 @@ def raiz(url):
     h = u.netloc.lower().replace("www.", "")
     frag, path, query = u.fragment, u.path.lower(), parse_qs(u.query)
     if "betha" in h:
-        m = re.match(r"/?([^/?]+)", frag or "")
+        # código do órgão no portal Betha (ex.: #/pEAECnf5YJUCZD5uZeS-Qw==); o retorno do login (#access_token=...)
+        # e a página genérica (#/) não identificam órgão nenhum
+        m = re.match(r"/?([A-Za-z0-9_+-]{8,}={0,2})(?:[/?]|$)", frag or "")
         return h + "#" + m.group(1) if m else h
     if "entidade" in query:
         return h + "?entidade=" + norm(query["entidade"][0])
@@ -327,6 +345,22 @@ def raiz(url):
     if "tetratecnologia" in h:
         partes = [p for p in path.split("/") if p]
         return h + "/" + "/".join(partes[:2]) if len(partes) >= 2 else h
+    return h
+
+
+def portal_de_outra_esfera(url):
+    """Portal da transparência do estado ou da União (ex.: transparencia.mg.gov.br, portaldatransparencia.gov.br):
+    não é o portal do órgão avaliado, mesmo quando o site do órgão tem link para ele."""
+    return bool(re.match(r"^(transparencia|portaldatransparencia|portaltransparencia)\.([a-z]{2}\.)?gov\.br$", host(url)))
+
+
+def dominio_principal(h):
+    """Domínio do órgão sem subdomínios de serviço (legislacao.pmna.ms.gov.br -> pmna.ms.gov.br)."""
+    partes = h.split(".")
+    for i in range(len(partes)):
+        resto = ".".join(partes[i:])
+        if re.match(r"^[^.]+\.[a-z]{2}\.(gov|leg)\.br$", resto) or re.match(r"^[^.]+\.(gov|leg|com|org|net)\.br$", resto):
+            return resto
     return h
 
 
@@ -343,6 +377,45 @@ def canon(url):
 def eh_documento(url):
     caminho = urlparse(url).path.lower()
     return caminho.endswith(EXT_DOCS)
+
+
+class Aba:
+    """Aba do navegador que pode ser trocada por uma nova se travar ("Page crashed": falta de memória em sites
+    pesados). Repassa tudo para a página do Playwright; quem usa a aba não precisa saber da troca."""
+
+    def __init__(self, ctx):
+        self._ctx = ctx
+        self._pagina = ctx.new_page()
+        self._travou = False
+        self._pagina.on("crash", lambda *_: setattr(self, "_travou", True))
+
+    def travou(self):
+        return self._travou or self._pagina.is_closed()
+
+    def marcar_travada(self):
+        self._travou = True
+
+    def viva(self):
+        """Confere se a aba ainda responde (o aviso de travamento pode chegar depois do erro)."""
+        if self.travou():
+            return False
+        try:
+            self._pagina.wait_for_timeout(300)  # dá tempo de chegar o aviso de travamento
+        except Exception:
+            self._travou = True
+        return not self.travou()
+
+    def renovar(self):
+        try:
+            self._pagina.close()
+        except Exception:
+            pass
+        self._pagina = self._ctx.new_page()
+        self._travou = False
+        self._pagina.on("crash", lambda *_: setattr(self, "_travou", True))
+
+    def __getattr__(self, nome):
+        return getattr(self._pagina, nome)
 
 
 class Robo:
@@ -366,7 +439,14 @@ class Robo:
         self.termos = sorted(termos)
 
     # ------------------------------------------------------------ navegador
-    def abrir(self, page, url):
+    def abrir(self, page, url, _de_novo=False):
+        if isinstance(page, Aba) and page.travou():
+            try:
+                page.renovar()
+                self.log("  a aba do navegador tinha travado; abri uma nova")
+            except Exception as erro:  # o navegador inteiro caiu: não há como abrir mais nada
+                self.log("  não abriu %s (navegador fechado: %s)" % (url, (str(erro).splitlines() or [""])[0][:80]))
+                return None
         t0 = time.time()
         try:
             try:
@@ -461,7 +541,11 @@ class Robo:
             info["tempo"] = round(time.time() - t0, 1)
             return info
         except Exception as erro:
-            self.log("  não abriu %s (%s)" % (url, str(erro).splitlines()[0][:120]))
+            if not _de_novo and isinstance(page, Aba) and (re.search(r"crash|detached|has been closed", str(erro), re.I) or not page.viva()):
+                page.marcar_travada()
+                self.log("  a aba do navegador travou em %s; tentando de novo numa aba nova" % url)
+                return self.abrir(page, url, _de_novo=True)  # a troca da aba acontece no começo de abrir()
+            self.log("  não abriu %s (%s)" % (url, (str(erro).splitlines() or [""])[0][:120]))
             return None
 
     def anos_por_varredura(self, page, url, precisa):
@@ -576,7 +660,18 @@ class Robo:
         except Exception:
             of = None
         if of and of.get("site"):
-            url = of["site"]
+            url = of["site"] if of["site"].startswith("http") else "https://" + of["site"]
+            # o cadastro às vezes aponta uma página interna ou um subdomínio de serviço (ex.: busca de legislação):
+            # tenta antes a página inicial do domínio principal
+            principal = dominio_principal(host(url))
+            raizes_site = []
+            if urlparse(url).path.strip("/") or urlparse(url).query or principal != host(url):
+                raizes_site = ["https://www." + principal + "/", "https://" + principal + "/"]
+            for u in raizes_site:
+                self.log("Testando a página inicial do site registrado no PNTP: " + u)
+                info = self.abrir(page, u)
+                if info and self.confere_site(info, info["url_final"]):
+                    return info["url_final"], info, "site registrado no PNTP"
             self.log("Testando o site registrado no PNTP: " + url)
             info = self.abrir(page, url)
             if info:
@@ -598,10 +693,10 @@ class Robo:
                                           for l in info["links"] if isinstance(l.get("href"), str)),
             "redes": bool(re.search(r"(facebook|instagram|youtube|twitter|x)\.com|tiktok\.com", hrefs)),
             "radar": "radardatransparencia" in hrefs or "radar da transparencia" in b,
-            "acessibilidade": info["vlibras"] or "acessibilidade" in b,
-            "contraste": "contraste" in b or bool(info.get("contraste")),
+            "acessibilidade": info["vlibras"] or "acessibilidade" in b or bool(info.get("widget_acess")),
+            "contraste": "contraste" in b or bool(info.get("contraste")) or bool(info.get("widget_acess")),
             "fonte": bool(re.search(r"(?<![a-z])a\s?\+|aumentar (a )?(fonte|letra|texto)|diminuir (a )?(fonte|letra|texto)|tamanho (da|do) (fonte|texto)", b))
-                     or bool(info.get("fonte_html")),
+                     or bool(info.get("fonte_html")) or bool(info.get("widget_acess")),
             "mapa": "mapa do site" in b or bool(info.get("mapa_html")) or bool(re.search(r"mapa-do-site|sitemap|mapa-site", hrefs)),
             "breadcrumb": info["breadcrumb"],
         }
@@ -863,7 +958,7 @@ class Robo:
                       "Chrome/%s.0.0.0 Safari/537.36 Edg/%s.0.0.0" % (versao, versao))
             ctx = nav.new_context(locale="pt-BR", viewport={"width": 1366, "height": 900}, ignore_https_errors=True,
                                   user_agent=agente, extra_http_headers={"Accept-Language": "pt-BR,pt;q=0.9"})
-            page = ctx.new_page()
+            page = Aba(ctx)
             try:
                 trabalho(page)
             finally:
@@ -878,6 +973,18 @@ class Robo:
             self.log("Site não encontrado.")
             return
         self.log(f"Site encontrado ({como}): {url_site}")
+        if not any("transparencia" in norm((l.get("texto") or "") + " " + (l.get("href") or "") + " " + (l.get("menu") or ""))
+                   for l in home.get("links", [])):
+            # a página inicial é a porta de entrada: se o link da transparência ainda não apareceu (menu montado por
+            # script, site lento ou computador ocupado), espera e lê de novo antes de concluir que ele não existe
+            try:
+                page.wait_for_timeout(6000)
+                links = page.evaluate(JS_COLETA)["links"]
+                if len(links) >= len(home.get("links", [])):
+                    home["links"] = links
+                    self.log("Página inicial lida de novo (%d links)." % len(links))
+            except Exception:
+                pass
         coleta["site"] = {"ok": True, "url": url_site, "como": como, "tempo": home["tempo"]}
         coleta["orgao"] = home["titulo"][:120]
         coleta["home"] = {"sinais": self.sinais(home)}
@@ -890,7 +997,7 @@ class Robo:
         def links_transparencia(h):
             return [l for l in h["links"] if isinstance(l.get("href"), str) and l["href"].startswith("http")
                     and "transparencia" in norm(l["texto"] + " " + l["href"]) and not volta_para_inicio(l["href"])
-                    and "radar" not in norm(l["texto"] + " " + l["href"])]
+                    and "radar" not in norm(l["texto"] + " " + l["href"]) and not portal_de_outra_esfera(l["href"])]
 
         if not any("transparencia" in norm(l.get("menu", "")) for l in home["links"]):
             try:  # menu "Transparência" que só carrega as opções depois do clique
@@ -908,7 +1015,7 @@ class Robo:
 
         links_transp = [l for l in home["links"] if isinstance(l.get("href"), str) and l["href"].startswith("http")
                         and "transparencia" in norm(l["texto"] + " " + l["href"]) and not volta_para_inicio(l["href"])
-                        and "radar" not in norm(l["texto"] + " " + l["href"])]
+                        and "radar" not in norm(l["texto"] + " " + l["href"]) and not portal_de_outra_esfera(l["href"])]
         def raiz_betha(href):  # página inicial do portal Betha (e não uma consulta específica)
             return bool(re.search(r"betha\.cloud/?#/[^/?]+/?$", href))
 
@@ -1002,7 +1109,7 @@ class Robo:
                 hst = host(href)
                 # portal Betha do próprio órgão: aceito quando é linkado pelo site ou pelo portal, e só um código de órgão
                 if "betha" in hst and "transparencia" in hst and raiz(href) not in raizes \
-                        and not any(r_.startswith(hst) for r_ in raizes) and (prof <= 1 or origem_portal):
+                        and not any(r_.startswith(hst + "#") for r_ in raizes) and (prof <= 1 or origem_portal):
                     raizes.add(raiz(href))
                     self.log("Raiz do portal Betha do órgão: " + raiz(href))
                 e_portal = portal.get("alvo") and canon(href) == canon(portal["alvo"])
@@ -1036,6 +1143,15 @@ class Robo:
                 prioridade = 0 if (e_portal or no_portal) else 1
                 seq += 1
                 heapq.heappush(fila, (prof + 1, prioridade, seq, href, caminho + [texto or href], texto))
+
+        try:  # portal Betha que o próprio órgão cadastrou no PNTP (para quando o site leva à página genérica da Betha)
+            import oficial
+            of_links = (oficial.buscar(self.cidade, self.uf, self.poder) or {}).get("links", {})
+            codigos_betha = collections.Counter(raiz(lk) for lk in of_links.values()
+                                                if isinstance(lk, str) and "betha" in host(lk) and "#" in raiz(lk))
+        except Exception:
+            codigos_betha = collections.Counter()
+        betha_oficial_usado = False
 
         enfileirar(home, 0, [])
         paginas = 1
@@ -1075,6 +1191,17 @@ class Robo:
                 self.log(f"Portal da transparência: {info['url_final']} (raiz: {raiz(info['url_final'])})")
                 if info["senha"]:
                     coleta["avisos"].append("O portal pediu login: portais com login não são avaliados pela ATRICON.")
+            if not betha_oficial_usado and codigos_betha and "betha" in host(info["url_final"]) \
+                    and "#" not in raiz(info["url_final"]) and not any("betha" in r_ and "#" in r_ for r_ in raizes):
+                # o site levou à página genérica da Betha, sem o código do órgão: usa o portal cadastrado no PNTP
+                betha_oficial_usado = True
+                r_of = codigos_betha.most_common(1)[0][0]
+                raizes.add(r_of)
+                h_, cod = r_of.split("#", 1)
+                seq += 1
+                heapq.heappush(fila, (prof, 0, seq, "https://%s/#/%s" % (h_, cod), caminho + ["Portal Betha do órgão (cadastro no PNTP)"],
+                                      "Portal da Transparência"))
+                self.log("O site levou à página genérica da Betha; uso o portal do órgão cadastrado no PNTP: " + r_of)
             if prof < CONFIG["max_profundidade"]:
                 enfileirar(info, prof, caminho, origem_portal=bool(e_portal) or (bool(portal.get("url")) and dentro_portal(url)))
 

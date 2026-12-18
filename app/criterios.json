@@ -1168,7 +1168,10 @@
    "itens": "D",
    "palavras": [
     "plano plurianual",
-    "ppa"
+    "ppa",
+    "leis orcamentarias",
+    "pecas de planejamento",
+    "instrumentos de planejamento"
    ],
    "poderes": [
     "executivo"
@@ -1185,7 +1188,10 @@
    "itens": "D",
    "palavras": [
     "diretrizes orcamentarias",
-    "ldo"
+    "ldo",
+    "leis orcamentarias",
+    "pecas de planejamento",
+    "instrumentos de planejamento"
    ],
    "poderes": [
     "executivo"
@@ -1203,7 +1209,11 @@
    "palavras": [
     "orcamentaria anual",
     "loa",
-    "orcamento anual"
+    "orcamento anual",
+    "lei orcamentaria",
+    "leis orcamentarias",
+    "pecas de planejamento",
+    "instrumentos de planejamento"
    ],
    "poderes": [
     "executivo"
@@ -1989,7 +1999,11 @@
    "itens": "DAGF",
    "palavras": [
     "pauta",
-    "ordem do dia"
+    "ordem do dia",
+    "expediente das sessoes",
+    "expediente da sessao",
+    "sessoes plenarias",
+    "sessao plenaria"
    ],
    "poderes": [
     "camara"

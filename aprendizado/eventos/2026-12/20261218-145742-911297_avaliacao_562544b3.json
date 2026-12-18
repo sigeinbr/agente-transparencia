@@ -1,0 +1,968 @@
+{
+ "orgao": "itatiaia-rj_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://itatiaia.rj.gov.br/",
+   "frase": "itatiaia"
+  },
+  "1.2": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia",
+   "frase": "itatiaia"
+  },
+  "1.3": {
+   "url": "https://itatiaia.rj.gov.br/",
+   "frase": "itatiaia"
+  },
+  "1.4": {
+   "url": "https://itatiaia.rj.gov.br/",
+   "frase": "itatiaia"
+  },
+  "2.1": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-2",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-1",
+   "frase": "competencias municipais"
+  },
+  "2.3": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-2",
+   "frase": "estrutura organizacional"
+  },
+  "2.4": {
+   "url": "https://itatiaia.rj.gov.br/ouvidoria-manifestacao#secao-4",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://itatiaia.rj.gov.br/",
+   "frase": "itatiaia"
+  },
+  "2.6": {
+   "url": "https://itatiaia.rj.gov.br/diariooficial-2",
+   "frase": "diario oficial"
+  },
+  "2.7": {
+   "url": "https://itatiaia.rj.gov.br/perguntasfrequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://itatiaia.rj.gov.br/",
+   "frase": "itatiaia"
+  },
+  "2.9": {
+   "url": "https://itatiaia.rj.gov.br/",
+   "frase": "itatiaia"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52167?esconderCabecalho=S&esconderMenu=S&esconderRodape=Shttps%3A%2F%2Ftransparencia.betha.cloud%2F#/nwMZtxe2erdWagI89jUDqg==/cons",
+   "frase": null
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/agrupador/52147?esconderCabecalho=S&esconderMenu=N&esconderRodape=S",
+   "frase": null
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/103580?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52154?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52184?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52154?esconderCabecalho=S&esconderMenu=S&esconderRodape=Shttps%3A%2F%2Ftransparencia.betha.cloud%2F",
+   "frase": null
+  },
+  "5.1": {
+   "url": "https://itatiaia.rj.gov.br/diversos/convenios-e-contratos-de-repasses",
+   "frase": "convenio e contratos de repasse recebidos"
+  },
+  "5.2": {
+   "url": "https://itatiaia.rj.gov.br/diversos/acordos-e-parcerias",
+   "frase": "acordos e parcerias"
+  },
+  "5.3": {
+   "url": "https://itatiaia.rj.gov.br/diversos/acordos-e-parcerias",
+   "frase": "acordos e parcerias"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52148?esconderCabecalho=S&esconderMenu=S&esconderRodape=Shttps%3A%2F%2Ftransparencia.betha.cloud%2F",
+   "frase": null
+  },
+  "6.2": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia-pessoal#secao-2",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-28",
+   "frase": "padrao remuneratorio"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52189?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "6.5": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-30",
+   "frase": "terceirizados"
+  },
+  "6.6": {
+   "url": "https://itatiaia.rj.gov.br/concursos",
+   "frase": "concursos publicos"
+  },
+  "6.7": {
+   "url": "https://itatiaia.rj.gov.br/concursos",
+   "frase": "concursos publicos"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/211366?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "7.2": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-34",
+   "frase": "reajuste dos valores das diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52171?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "licitacoes a partir de 28/05/2026 sistema cloud"
+  },
+  "8.2": {
+   "url": "https://itatiaia.rj.gov.br/editais",
+   "frase": "editais"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52171?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "licitacoes a partir de 28/05/2026 sistema cloud"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52171?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "licitacoes a partir de 28/05/2026 sistema cloud"
+  },
+  "8.5": {
+   "url": "https://itatiaia.rj.gov.br/ata-de-registro-de-preco",
+   "frase": "atas de registro de preco anteriores site"
+  },
+  "8.6": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-47",
+   "frase": "plano de contratacoes anual pca"
+  },
+  "8.7": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-37",
+   "frase": "consulta de sancoes"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52194?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://itatiaia.rj.gov.br/contratos-e-aditivos-2",
+   "frase": "contratos e aditivos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/agrupador/170910?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/54743?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52176?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "10.2": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52176?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "10.3": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52176?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "10.4": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52176?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52146?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "11.2": {
+   "url": "https://itatiaia.rj.gov.br/plano-estrategico",
+   "frase": "plano estrategico"
+  },
+  "11.3": {
+   "url": "https://itatiaia.rj.gov.br/diversos/pareceres-tce-rj",
+   "frase": "pareceres tce rj contas do governo municipal itatiaia"
+  },
+  "11.4": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-48",
+   "frase": null
+  },
+  "11.5": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-52",
+   "frase": null
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52423",
+   "frase": null
+  },
+  "11.7": {
+   "url": "https://itatiaia.rj.gov.br/wp-content/uploads/2025/05/plano-estrategico-2025-2028-1.pdf",
+   "frase": "planejamento estrategico 2025 2028"
+  },
+  "11.8": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-46",
+   "frase": "ppa ldo loa"
+  },
+  "11.9": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-46",
+   "frase": "ppa ldo loa"
+  },
+  "11.10": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-46",
+   "frase": "ppa ldo loa"
+  },
+  "12.1": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-57",
+   "frase": null
+  },
+  "12.2": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-57",
+   "frase": null
+  },
+  "12.3": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-58",
+   "frase": "e sic"
+  },
+  "12.5": {
+   "url": "https://itatiaia.rj.gov.br/wp-content/uploads/2025/05/DECRETO-No-2598_10-de-Julho-de-2015-1.pdf",
+   "frase": null
+  },
+  "12.7": {
+   "url": "https://itatiaia.rj.gov.br/ouvidoria-manifestacao",
+   "frase": "ouvidoria/sic"
+  },
+  "12.8": {
+   "url": "https://itatiaia.rj.gov.br/ouvidoria-manifestacao",
+   "frase": "ouvidoria/sic"
+  },
+  "12.9": {
+   "url": "https://itatiaia.rj.gov.br/ouvidoria-manifestacao",
+   "frase": "ouvidoria/sic"
+  },
+  "13.1": {
+   "url": "https://itatiaia.rj.gov.br/",
+   "frase": "itatiaia"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52180?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "desoneracoes tributarias concedidas"
+  },
+  "13.3": {
+   "url": "https://itatiaia.rj.gov.br/",
+   "frase": "itatiaia"
+  },
+  "13.4": {
+   "url": "https://itatiaia.rj.gov.br/",
+   "frase": "itatiaia"
+  },
+  "13.5": {
+   "url": "https://itatiaia.rj.gov.br/",
+   "frase": "itatiaia"
+  },
+  "14.1": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-5",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-5",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://itatiaia.rj.gov.br/wp-content/uploads/2025/05/carta-de-servicos-ao-cidadao-pdf-1.pdf",
+   "frase": "carta de servicos ao cidadao"
+  },
+  "15.1": {
+   "url": "https://itatiaia.rj.gov.br/politica-de-privacidade",
+   "frase": "encarregado/responsavel pelo tratamento de dados pessoais"
+  },
+  "15.2": {
+   "url": "https://itatiaia.rj.gov.br/politica-de-privacidade",
+   "frase": "encarregado/responsavel pelo tratamento de dados pessoais"
+  },
+  "15.3": {
+   "url": "https://itatiaia.rj.gov.br/wp-content/uploads/2025/05/carta-de-servicos-ao-cidadao-pdf-1.pdf",
+   "frase": "carta de servicos ao cidadao"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/dados-abertos?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "15.5": {
+   "url": "https://itatiaia.rj.gov.br/governo-digital",
+   "frase": "governo digital"
+  },
+  "15.6": {
+   "url": "https://itatiaia.rj.gov.br/portal-da-transparencia#secao-10",
+   "frase": "pesquisa de satisfacao"
+  },
+  "16.1": {
+   "url": "https://itatiaia.rj.gov.br/renuncia-fiscal",
+   "frase": "renuncia fiscal"
+  },
+  "16.2": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52180?esconderCabecalho=N&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "16.3": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/52180?esconderCabecalho=N&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "17.1": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/332061?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "17.2": {
+   "url": "https://itatiaia.rj.gov.br/emenda-parlamentar#secao-6",
+   "frase": "emendas parlamentares municipais 2025 tabela excel"
+  },
+  "17.3": {
+   "url": "https://transparencia.betha.cloud/#/nwMZtxe2erdWagI89jUDqg==/consulta/333572?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "18.1": {
+   "url": "https://itatiaia.rj.gov.br/secretarias-/secretaria-de-saude",
+   "frase": "secretaria de saude itatiaia"
+  },
+  "18.2": {
+   "url": "https://itatiaia.rj.gov.br/secretarias-/secretaria-de-saude",
+   "frase": "secretaria de saude itatiaia"
+  },
+  "18.4": {
+   "url": "https://itatiaia.rj.gov.br/secretarias-/secretaria-de-saude",
+   "frase": "secretaria de saude itatiaia"
+  },
+  "18.5": {
+   "url": "https://itatiaia.rj.gov.br/secretarias-/secretaria-de-saude",
+   "frase": "secretaria de saude itatiaia"
+  },
+  "18.6": {
+   "url": "https://itatiaia.rj.gov.br/secretarias-/secretaria-de-saude",
+   "frase": "secretaria de saude itatiaia"
+  },
+  "19.1": {
+   "url": "https://itatiaia.rj.gov.br/secretarias-/secretaria-municipal-de-educacao",
+   "frase": "secretaria municipal de educacao itatiaia"
+  },
+  "19.2": {
+   "url": "https://itatiaia.rj.gov.br/secretarias-/secretaria-municipal-de-educacao",
+   "frase": "secretaria municipal de educacao itatiaia"
+  },
+  "19.3": {
+   "url": "https://itatiaia.rj.gov.br/secretarias-/secretaria-municipal-de-educacao",
+   "frase": "secretaria municipal de educacao itatiaia"
+  },
+  "19.4": {
+   "url": "https://itatiaia.rj.gov.br/secretarias-/assist-social-e-dir-humanos",
+   "frase": "assist social e dir humanos itatiaia"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "secretaria municipal de planejamento",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "competencias municipais",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "administracao",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "assist social e dir humanos itatiaia",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenio e contratos de repasse recebidos",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenio e contratos de repasse recebidos",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "acordos e parcerias",
+   "recusados"
+  ],
+  [
+   "5.3",
+   "acordos e parcerias",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "acordos e parcerias",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concursos publicos",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concursos publicos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concursos publicos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concursos publicos",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "reajuste dos valores das diarias",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "licitacoes a partir de 28/05/2026 sistema cloud",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "licitacoes a partir de 28/05/2026 sistema cloud",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacoes anteriores site proprio",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "editais",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "licitacoes a partir de 28/05/2026 sistema cloud",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "licitacoes a partir de 28/05/2026 sistema cloud",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "licitacoes a partir de 28/05/2026 sistema cloud",
+   "aceitos"
+  ],
+  [
+   "8.5",
+   "atas de registro de preco anteriores site",
+   "recusados"
+  ],
+  [
+   "8.6",
+   "plano de contratacoes anual",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacoes anual pca",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "consulta de sancoes",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contrato administrativo n 042/2026 pa 1965/2026 itatiaia",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos e aditivos",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "plano estrategico",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "plano estrategico",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "pareceres tce rj contas do governo municipal itatiaia",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "pareceres tce rj contas do governo municipal itatiaia",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "aprovacao de contas do executivo pelo legislativo itatiaia",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "plano estrategico",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "planejamento estrategico 2025 2028",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "ppa ldo loa",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "ppa ldo loa",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "ppa ldo loa",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "ppa ldo loa",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "ppa ldo loa",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "ppa ldo loa",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "desoneracoes tributarias concedidas",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "itatiaia",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "ouvidoria/sic",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos ao cidadao",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "encarregado/responsavel pelo tratamento de dados pessoais",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "encarregado/responsavel pelo tratamento de dados pessoais",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "encarregado/responsavel pelo tratamento de dados pessoais",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "encarregado/responsavel pelo tratamento de dados pessoais",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "carta de servicos ao cidadao",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "governo digital",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "governo digital",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "16.1",
+   "renuncia fiscal",
+   "aceitos"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares municipais 2025 tabela excel",
+   "recusados"
+  ],
+  [
+   "18.1",
+   "secretaria de saude itatiaia",
+   "aceitos"
+  ],
+  [
+   "18.1",
+   "secretaria de saude itatiaia",
+   "aceitos"
+  ],
+  [
+   "18.2",
+   "secretaria de saude itatiaia",
+   "aceitos"
+  ],
+  [
+   "18.2",
+   "secretaria de saude itatiaia",
+   "aceitos"
+  ],
+  [
+   "18.4",
+   "secretaria de saude itatiaia",
+   "aceitos"
+  ],
+  [
+   "18.4",
+   "secretaria de saude itatiaia",
+   "aceitos"
+  ],
+  [
+   "18.5",
+   "secretaria de saude itatiaia",
+   "aceitos"
+  ],
+  [
+   "18.5",
+   "secretaria de saude itatiaia",
+   "aceitos"
+  ],
+  [
+   "18.6",
+   "secretaria de saude itatiaia",
+   "aceitos"
+  ],
+  [
+   "18.6",
+   "secretaria de saude itatiaia",
+   "aceitos"
+  ],
+  [
+   "19.1",
+   "secretaria municipal de educacao itatiaia",
+   "aceitos"
+  ],
+  [
+   "19.1",
+   "secretaria municipal de educacao itatiaia",
+   "aceitos"
+  ],
+  [
+   "19.2",
+   "secretaria municipal de educacao itatiaia",
+   "aceitos"
+  ],
+  [
+   "19.2",
+   "secretaria municipal de educacao itatiaia",
+   "aceitos"
+  ],
+  [
+   "19.3",
+   "secretaria municipal de educacao itatiaia",
+   "aceitos"
+  ],
+  [
+   "19.3",
+   "secretaria municipal de educacao itatiaia",
+   "aceitos"
+  ],
+  [
+   "19.4",
+   "assist social e dir humanos itatiaia",
+   "aceitos"
+  ],
+  [
+   "19.4",
+   "assist social e dir humanos itatiaia",
+   "aceitos"
+  ]
+ ],
+ "residuo": 14.24,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 14:57:42"
+}

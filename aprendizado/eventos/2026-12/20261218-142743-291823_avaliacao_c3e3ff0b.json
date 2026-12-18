@@ -1,0 +1,434 @@
+{
+ "orgao": "erval-seco-rs_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.camaraervalseco.rs.gov.br/",
+   "frase": "inicio camara municipal de erval seco rs"
+  },
+  "1.2": {
+   "url": "https://www.camaraervalseco.rs.gov.br/",
+   "frase": "inicio camara municipal de erval seco rs"
+  },
+  "1.3": {
+   "url": "https://www.camaraervalseco.rs.gov.br/",
+   "frase": "inicio camara municipal de erval seco rs"
+  },
+  "1.4": {
+   "url": "https://www.camaraervalseco.rs.gov.br/",
+   "frase": "inicio camara municipal de erval seco rs"
+  },
+  "2.1": {
+   "url": "https://camaraervalseco.rs.gov.br/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://camaraervalseco.rs.gov.br/competencias-eou-atribuicoes",
+   "frase": "competencias e/ou atribuicoes"
+  },
+  "2.3": {
+   "url": "https://camaraervalseco.rs.gov.br/ouvidoria#content",
+   "frase": "procedimento para realizacao do pedido"
+  },
+  "2.4": {
+   "url": "https://camaraervalseco.rs.gov.br/contato",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://camaraervalseco.rs.gov.br/",
+   "frase": "inicio camara municipal de erval seco rs"
+  },
+  "2.6": {
+   "url": "https://camaraervalseco.rs.gov.br/transparencia/portarias",
+   "frase": "portarias"
+  },
+  "2.7": {
+   "url": "https://camaraervalseco.rs.gov.br/faq",
+   "frase": "faq camara municipal de erval seco rs"
+  },
+  "2.8": {
+   "url": "https://www.camaraervalseco.rs.gov.br/",
+   "frase": "inicio camara municipal de erval seco rs"
+  },
+  "3.1": {
+   "url": "https://camaraervalseco.rs.gov.br/prefeito-e-vereadores-tomam-posse-em-cerimonia-solene-na-camara-de-vereadores#random-slider",
+   "frase": "balanco financeiro camara de vereadores 2019"
+  },
+  "5.1": {
+   "url": "https://camaraervalseco.rs.gov.br/vereadores-aprovam-convenio-para-ampliacao-de-exames-para-covid-19",
+   "frase": null
+  },
+  "5.2": {
+   "url": "https://camaraervalseco.rs.gov.br/vereadores-aprovam-convenio-para-ampliacao-de-exames-para-covid-19",
+   "frase": null
+  },
+  "6.6": {
+   "url": "https://camaraervalseco.rs.gov.br/transparencia/processos-seletivos",
+   "frase": "processos seletivos"
+  },
+  "6.7": {
+   "url": "https://camaraervalseco.rs.gov.br/transparencia/concursos",
+   "frase": "concursos"
+  },
+  "7.1": {
+   "url": "https://camaraervalseco.rs.gov.br/pauta-da-sessao-ordinaria-de-07122026#random-slider",
+   "frase": "presidente do legislativo municipal recebe comissao organizadora da ma"
+  },
+  "8.1": {
+   "url": "https://camaraervalseco.rs.gov.br/transparencia/licitacoes-7",
+   "frase": "licitacoes"
+  },
+  "8.2": {
+   "url": "https://camaraervalseco.rs.gov.br/edital-n-003-2026",
+   "frase": "edital n003/2026"
+  },
+  "8.3": {
+   "url": "https://camaraervalseco.rs.gov.br/transparencia/licitacoes-7",
+   "frase": "licitacoes"
+  },
+  "8.4": {
+   "url": "https://camaraervalseco.rs.gov.br/pauta-da-sessao-ordinaria-de-19102026#random-slider",
+   "frase": "ata no 0022011 sessao ordinaria de 21/03/11"
+  },
+  "9.1": {
+   "url": "https://camaraervalseco.rs.gov.br/faq#main",
+   "frase": "o que e a camara municipal"
+  },
+  "9.2": {
+   "url": "https://camaraervalseco.rs.gov.br/faq#main",
+   "frase": "o que e a camara municipal"
+  },
+  "11.1": {
+   "url": "https://camaraervalseco.rs.gov.br/balanco-orcamentario-exercicio-2020",
+   "frase": "balanco orcamentario exercicio 2020"
+  },
+  "11.2": {
+   "url": "https://camaraervalseco.rs.gov.br/demonstrativo-simplificado-do-relatorio-de-gestao-fiscal",
+   "frase": "demonstrativo simplificado do relatorio de gestao fiscal"
+  },
+  "11.5": {
+   "url": "https://camaraervalseco.rs.gov.br/no-06-relatorio-gestao-fiscal-2010-executivo",
+   "frase": "no 06 relatorio gestao fiscal 2010 executivo"
+  },
+  "11.7": {
+   "url": "https://camaraervalseco.rs.gov.br/plano-estrategico-institucional",
+   "frase": "plano estrategico institucional"
+  },
+  "12.1": {
+   "url": "https://camaraervalseco.rs.gov.br/",
+   "frase": "inicio camara municipal de erval seco rs"
+  },
+  "12.7": {
+   "url": "https://camaraervalseco.rs.gov.br/ouvidoria#content",
+   "frase": "procedimento para realizacao do pedido"
+  },
+  "12.8": {
+   "url": "https://camaraervalseco.rs.gov.br/ouvidoria#content",
+   "frase": "procedimento para realizacao do pedido"
+  },
+  "12.9": {
+   "url": "https://camaraervalseco.rs.gov.br/ouvidoria#content",
+   "frase": "procedimento para realizacao do pedido"
+  },
+  "13.1": {
+   "url": "https://www.camaraervalseco.rs.gov.br/",
+   "frase": "inicio camara municipal de erval seco rs"
+  },
+  "13.2": {
+   "url": "https://camaraervalseco.rs.gov.br/mapa-do-site",
+   "frase": "mapa do site"
+  },
+  "13.4": {
+   "url": "https://www.camaraervalseco.rs.gov.br/",
+   "frase": "inicio camara municipal de erval seco rs"
+  },
+  "13.5": {
+   "url": "https://www.camaraervalseco.rs.gov.br/",
+   "frase": "inicio camara municipal de erval seco rs"
+  },
+  "14.1": {
+   "url": "https://camaraervalseco.rs.gov.br/transparencia/outras#main",
+   "frase": "1 sessao solene de 2025 homenageia aluno que desenhou"
+  },
+  "14.2": {
+   "url": "https://camaraervalseco.rs.gov.br/transparencia/outras#main",
+   "frase": "1 sessao solene de 2025 homenageia aluno que desenhou"
+  },
+  "14.3": {
+   "url": "https://site.camaraimbe.rs.gov.br/images/arquivo/carta_de_servicos.pdf",
+   "frase": "carta de servicos da camara de vereadores de imbe/rs"
+  },
+  "20.1": {
+   "url": "https://camaraervalseco.rs.gov.br/mapa-do-site#random-slider",
+   "frase": "ata de sessao ordinaria n030/2014 de 03/11/2014"
+  },
+  "20.2": {
+   "url": "https://camaraervalseco.rs.gov.br/no-21-93-regimento-interno-resolucao-no-21-93",
+   "frase": "no 21/93 regimento interno resolucao no 21/93"
+  },
+  "20.3": {
+   "url": "https://camaraervalseco.rs.gov.br/faq#main",
+   "frase": "o que e a camara municipal"
+  },
+  "20.4": {
+   "url": "https://camaraervalseco.rs.gov.br/transparencia/licitacoes-7#random-slider",
+   "frase": "pauta da reuniao ordinaria de 09/11/2026"
+  },
+  "20.5": {
+   "url": "https://camaraervalseco.rs.gov.br/pauta-da-sessao-ordinaria-de-07122026",
+   "frase": "pauta da sessao ordinaria de 07/12/2026"
+  },
+  "20.8": {
+   "url": "https://camaraervalseco.rs.gov.br/decreto-legislativo-n-06-2026-de-12-de-agosto-de-2026",
+   "frase": "decreto legislativo n06/2026 de 12 de agosto de 2026"
+  },
+  "20.9": {
+   "url": "https://camaraervalseco.rs.gov.br/transparencia/relatorio-circunstanciado#random-slider",
+   "frase": "10 conferencia municipal da assistencia social"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "competencias e/ou atribuicoes",
+   "recusados"
+  ],
+  [
+   "2.3",
+   "procedimento para realizacao do pedido",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "portarias",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "faq camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "inicio camara municipal de erval seco rs",
+   "recusados"
+  ],
+  [
+   "3.1",
+   "balanco financeiro camara de vereadores 2019",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "processos seletivos",
+   "recusados"
+  ],
+  [
+   "6.7",
+   "concursos",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "presidente do legislativo municipal recebe comissao organizadora da ma",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "licitacoes",
+   "recusados"
+  ],
+  [
+   "8.2",
+   "edital n003/2026",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "licitacoes",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "ata no 0022011 sessao ordinaria de 21/03/11",
+   "recusados"
+  ],
+  [
+   "9.1",
+   "o que e a camara municipal",
+   "recusados"
+  ],
+  [
+   "9.2",
+   "o que e a camara municipal",
+   "recusados"
+  ],
+  [
+   "11.1",
+   "balanco orcamentario exercicio 2020",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "demonstrativo simplificado do relatorio de gestao fiscal",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "no 06 relatorio gestao fiscal 2010 executivo",
+   "recusados"
+  ],
+  [
+   "11.7",
+   "plano estrategico institucional",
+   "recusados"
+  ],
+  [
+   "12.1",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "procedimento para realizacao do pedido",
+   "recusados"
+  ],
+  [
+   "12.8",
+   "procedimento para realizacao do pedido",
+   "recusados"
+  ],
+  [
+   "12.9",
+   "procedimento para realizacao do pedido",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "inicio camara municipal de erval seco rs",
+   "recusados"
+  ],
+  [
+   "13.5",
+   "inicio camara municipal de erval seco rs",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "1 sessao solene de 2025 homenageia aluno que desenhou",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "1 sessao solene de 2025 homenageia aluno que desenhou",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos da camara de vereadores de imbe/rs",
+   "recusados"
+  ],
+  [
+   "20.1",
+   "ata de sessao ordinaria n030/2014 de 03/11/2014",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "no 21/93 regimento interno resolucao no 21/93",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "o que e a camara municipal",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "pauta da reuniao ordinaria de 09/11/2026",
+   "aceitos"
+  ],
+  [
+   "20.5",
+   "pauta da sessao ordinaria de 07/12/2026",
+   "recusados"
+  ],
+  [
+   "20.8",
+   "decreto legislativo n06/2026 de 12 de agosto de 2026",
+   "aceitos"
+  ],
+  [
+   "20.9",
+   "10 conferencia municipal da assistencia social",
+   "aceitos"
+  ]
+ ],
+ "residuo": -7.36,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 14:27:43"
+}

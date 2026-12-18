@@ -1,0 +1,483 @@
+{
+ "orgao": "itaquirai-ms_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/",
+   "frase": "camara municipal de itaquirai"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/",
+   "frase": "camara municipal de itaquirai"
+  },
+  "1.4": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/",
+   "frase": "camara municipal de itaquirai"
+  },
+  "2.3": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/vereadores",
+   "frase": "vereadores"
+  },
+  "2.4": {
+   "url": "https://camaraitaquirai.ms.gov.br/#",
+   "frase": "camara municipal de itaquirai"
+  },
+  "2.6": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/diarios-oficiais",
+   "frase": "diario oficial"
+  },
+  "2.7": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/",
+   "frase": "camara municipal de itaquirai"
+  },
+  "2.9": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/",
+   "frase": "camara municipal de itaquirai"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/335542",
+   "frase": "receita prevista x realizada poder legislativo"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/174897",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/174897",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/174893",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/convenios",
+   "frase": "convenios"
+  },
+  "5.2": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/convenios",
+   "frase": "convenios"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/174933",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/174933",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/174944",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.6": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/editais",
+   "frase": "editais e processos seletivos"
+  },
+  "6.7": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/concursos-publicos",
+   "frase": "concursos"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/174903",
+   "frase": "despesas de diarias e viagens"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/174912",
+   "frase": null
+  },
+  "8.2": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/licitacoes/1",
+   "frase": "licitacoes"
+  },
+  "8.3": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/licitacoes/1",
+   "frase": "licitacoes"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/174899",
+   "frase": "inexigibilidade de licitacao"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/174938",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/174938/detalhe/322:2873:21_2873",
+   "frase": null
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/agrupador/174882",
+   "frase": "fiscais de contratos"
+  },
+  "11.1": {
+   "url": "https://camaraitaquirai.ms.gov.br/documentos_oficiais",
+   "frase": "documentos oficiais"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/consulta/405535",
+   "frase": "lrf 2022"
+  },
+  "12.1": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.2": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/",
+   "frase": "camara municipal de itaquirai"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/xqfz4MZCWhCazT-W3xM_xg==",
+   "frase": null
+  },
+  "13.3": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/",
+   "frase": "camara municipal de itaquirai"
+  },
+  "13.4": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/",
+   "frase": "camara municipal de itaquirai"
+  },
+  "13.5": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/",
+   "frase": "camara municipal de itaquirai"
+  },
+  "14.1": {
+   "url": "https://camaraitaquirai.servicosaocidadao.net.br/services/ombudsman",
+   "frase": null
+  },
+  "14.2": {
+   "url": "https://camaraitaquirai.servicosaocidadao.net.br/services/ombudsman",
+   "frase": null
+  },
+  "15.3": {
+   "url": "https://camaraitaquirai.servicosaocidadao.net.br/services/e-sic",
+   "frase": null
+  },
+  "20.1": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/vereadores",
+   "frase": "vereadores"
+  },
+  "20.2": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/projetos_de_leis",
+   "frase": "projetos de leis"
+  },
+  "20.3": {
+   "url": "https://www.camaraitaquirai.ms.gov.br/projetos_de_leis",
+   "frase": "projetos de leis"
+  },
+  "20.9": {
+   "url": "https://www.youtube.com/@camaramunicipaldeitaquirai/streams",
+   "frase": null
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "recusados"
+  ],
+  [
+   "2.8",
+   "camara municipal de itaquirai",
+   "recusados"
+  ],
+  [
+   "2.9",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada poder legislativo",
+   "recusados"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios",
+   "recusados"
+  ],
+  [
+   "5.2",
+   "convenios",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "editais e processos seletivos",
+   "recusados"
+  ],
+  [
+   "6.7",
+   "concursos",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "inexigibilidade de licitacao",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "documentos oficiais",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "documentos oficiais",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "lrf 2022",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "recusados"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "emendas parlamentares",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara municipal de itaquirai",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "vereadores",
+   "recusados"
+  ],
+  [
+   "20.2",
+   "portarias",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "projetos de leis",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "projetos de leis",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "projetos de leis",
+   "aceitos"
+  ]
+ ],
+ "residuo": -9.35,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 15:03:09"
+}

@@ -1,0 +1,818 @@
+{
+ "orgao": "santa-terezinha-mt_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://santaterezinha.mt.gov.br/",
+   "frase": "administracao prefeitura de santa terezinha / mt"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/",
+   "frase": null
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/30820",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/30820",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://santaterezinha.mt.gov.br/administracao/secretarios/",
+   "frase": "secretarios"
+  },
+  "2.4": {
+   "url": "https://santaterezinha.mt.gov.br/contato/#telefones-uteis",
+   "frase": "telefones uteis santa terezinha"
+  },
+  "2.5": {
+   "url": "https://santaterezinha.mt.gov.br/contato/",
+   "frase": "contato"
+  },
+  "2.6": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/legislacao/",
+   "frase": "legislacao"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "3.1": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/receita/",
+   "frase": "receita"
+  },
+  "3.2": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/receita/",
+   "frase": "receita"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/327848",
+   "frase": "divida ativa"
+  },
+  "4.1": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2022/07/03-SUMARIO-GERAL-DA-RECEITA-E-DESPESA-LOA-2022.pdf",
+   "frase": "03 sumario geral da receita e despesa loa 2022"
+  },
+  "4.2": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2022/07/07-DESPESA-POR-ORGAO-LOA-2022.pdf",
+   "frase": "07 despesa por orgao loa 2022"
+  },
+  "4.3": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2026/12/Decreto-No-2001-2026-Dispoe-sobre-medidas-de-controle-e-racionalizacao-de-despesas-e-disciplina-a-limitacao-de-empenho-e-movimentacao-financeira.pdf",
+   "frase": null
+  },
+  "5.1": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/convenios-e-transferencias/",
+   "frase": "convenios e transferencias"
+  },
+  "5.2": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/convenios-e-transferencias/",
+   "frase": "convenios e transferencias"
+  },
+  "5.3": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2026/07/LEI-MUNICIPAL-No-1067-2026-TERMO-DE-COOPERACAO-BARRACAO-DA-COMUNIDADE.pdf",
+   "frase": null
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/29687",
+   "frase": null
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/29687",
+   "frase": null
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/328460",
+   "frase": null
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/328459",
+   "frase": null
+  },
+  "6.5": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/344893",
+   "frase": null
+  },
+  "6.6": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/concurso-publico/",
+   "frase": "concurso publico"
+  },
+  "6.7": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/concurso-publico/",
+   "frase": "concurso publico"
+  },
+  "7.1": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/diarias/",
+   "frase": "diarias"
+  },
+  "7.2": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/30824",
+   "frase": null
+  },
+  "8.1": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/licitacoes/#post-16929",
+   "frase": "processo licitatorio no 01/2026"
+  },
+  "8.2": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2026/08/EDITAL_DE_CONCORRENCIA_PUBLICA_ELETRONICA_NC2BA_008_assinado.pdf",
+   "frase": "edital de concorrencia publica eletronica nc2ba 008 assinado"
+  },
+  "8.3": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/licitacoes/#post-14557",
+   "frase": "edital de licitacao processo administrativo no 70/2024"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/29713",
+   "frase": null
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/405476",
+   "frase": "atas de registro srp"
+  },
+  "8.6": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/341524",
+   "frase": "plano de contratacoes anual"
+  },
+  "8.7": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/328378",
+   "frase": null
+  },
+  "9.1": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2024/06/CONTRATO-No-12-2024-ENGREGO-SERV.-DE-ENGENHARIA-REFORMA-E-AMPLIACAO-DO-HOSPITAL-MUNICIPAL.pdf",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2024/06/CONTRATO-No-12-2024-ENGREGO-SERV.-DE-ENGENHARIA-REFORMA-E-AMPLIACAO-DO-HOSPITAL-MUNICIPAL.pdf",
+   "frase": null
+  },
+  "9.3": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/fiscais-de-contrato/",
+   "frase": "fiscais de contrato"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/agrupador/53493",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.1": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2022/07/05-OBRAS-E-PROJETOS-EM-ANDAMENTO-2022.pdf",
+   "frase": "05 obras e projetos em andamento 2022"
+  },
+  "10.2": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2022/07/05-OBRAS-E-PROJETOS-EM-ANDAMENTO-2022.pdf",
+   "frase": "05 obras e projetos em andamento 2022"
+  },
+  "10.3": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2022/07/05-OBRAS-E-PROJETOS-EM-ANDAMENTO-2022.pdf",
+   "frase": "05 obras e projetos em andamento 2022"
+  },
+  "10.4": {
+   "url": "https://santaterezinha.mt.gov.br/",
+   "frase": "administracao prefeitura de santa terezinha / mt"
+  },
+  "11.1": {
+   "url": "https://santaterezinha.mt.gov.br/publicacoes/#post-17444",
+   "frase": "balanco anual 2025 contas de governo"
+  },
+  "11.2": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/balanco-anual/#post-13112",
+   "frase": null
+  },
+  "11.3": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/186388",
+   "frase": "contas anuais de governo"
+  },
+  "11.4": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/186388",
+   "frase": "contas anuais de governo"
+  },
+  "11.8": {
+   "url": "https://santaterezinha.mt.gov.br/category/plano-plurianual-ppa/#post-15565",
+   "frase": "plano plurianual 2022 2025 ppa"
+  },
+  "11.9": {
+   "url": "https://santaterezinha.mt.gov.br/category/lei-de-diretrizes-orcamentarias-ldo/#post-15574",
+   "frase": "lei de diretrizes orcamentarias ldo 2025"
+  },
+  "11.10": {
+   "url": "https://santaterezinha.mt.gov.br/category/lei-orcamentaria-anual-loa/#post-15546",
+   "frase": "lei orcamentaria anual loa 2025"
+  },
+  "12.1": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.2": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://santaterezinha.mt.gov.br/",
+   "frase": "administracao prefeitura de santa terezinha / mt"
+  },
+  "13.2": {
+   "url": "https://santaterezinha.mt.gov.br/",
+   "frase": "administracao prefeitura de santa terezinha / mt"
+  },
+  "13.3": {
+   "url": "https://santaterezinha.mt.gov.br/",
+   "frase": "administracao prefeitura de santa terezinha / mt"
+  },
+  "13.4": {
+   "url": "https://santaterezinha.mt.gov.br/",
+   "frase": "administracao prefeitura de santa terezinha / mt"
+  },
+  "13.5": {
+   "url": "https://santaterezinha.mt.gov.br/",
+   "frase": "administracao prefeitura de santa terezinha / mt"
+  },
+  "14.1": {
+   "url": "https://santaterezinha.mt.gov.br/contato/#post-200",
+   "frase": "prefeitura de santa terezinha"
+  },
+  "14.2": {
+   "url": "https://santaterezinha.mt.gov.br/contato/#post-200",
+   "frase": "prefeitura de santa terezinha"
+  },
+  "14.3": {
+   "url": "https://santaterezinha.mt.gov.br/",
+   "frase": "administracao prefeitura de santa terezinha / mt"
+  },
+  "15.1": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2025/05/PORTARIA-No-161-2025-NOMEIA-SERVIDOR-RESPONSAVEL-LGPD.pdf",
+   "frase": "portaria no 161 2025 nomeia servidor responsavel lgpd"
+  },
+  "15.3": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "15.4": {
+   "url": "https://santaterezinha.mt.gov.br/ouvidoria/",
+   "frase": "ouvidoria prefeitura de santa terezinha / mt"
+  },
+  "15.6": {
+   "url": "https://santaterezinha.mt.gov.br/",
+   "frase": "administracao prefeitura de santa terezinha / mt"
+  },
+  "16.1": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2025/04/Demonstrativo-7-Estimativa-e-Compensacao-da-Renuncia-da-Receita.pdf",
+   "frase": null
+  },
+  "16.2": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2025/04/Demonstrativo-7-Estimativa-e-Compensacao-da-Renuncia-da-Receita.pdf",
+   "frase": null
+  },
+  "16.3": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2025/04/Demonstrativo-7-Estimativa-e-Compensacao-da-Renuncia-da-Receita.pdf",
+   "frase": null
+  },
+  "18.1": {
+   "url": "https://santaterezinha.mt.gov.br/sem-categoria/plano-municipal-de-saude-2022-2025/",
+   "frase": null
+  },
+  "18.2": {
+   "url": "https://santaterezinha.mt.gov.br/category/publicacoes/escalas-medicas/",
+   "frase": "escalas medicas archives prefeitura de santa terezinha / mt"
+  },
+  "18.3": {
+   "url": "https://santaterezinha.mt.gov.br/contato/#post-200",
+   "frase": "prefeitura de santa terezinha"
+  },
+  "18.4": {
+   "url": "https://santaterezinha.mt.gov.br/wp-content/uploads/2026/11/RELACAO-DE-MEDICAMENTOS-DISPONIVEIS-NA-FARMACIA-BASICA-NOVEMBRO-2026.pdf",
+   "frase": "relacao de medicamentos disponiveis na farmacia basica novembro 2026"
+  },
+  "18.5": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/29718",
+   "frase": "movimentacao de estoque"
+  },
+  "18.6": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/30818",
+   "frase": "conselhos municipais"
+  },
+  "19.2": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/338870",
+   "frase": "creche"
+  },
+  "19.3": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/343895",
+   "frase": "fundeb"
+  },
+  "19.4": {
+   "url": "https://transparencia.betha.cloud/#/pEAECnf5YJUCZD5uZeS-Qw==/consulta/30818",
+   "frase": "conselhos municipais"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "secretarios",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "telefones uteis santa terezinha",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "divida ativa",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "divida ativa",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "03 sumario geral da receita e despesa loa 2022",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "07 despesa por orgao loa 2022",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios estadual/federal",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios e transferencias",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "convenios estadual/federal",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "convenios e transferencias",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "convenios estadual/federal",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "diarias",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processo licitatorio no 01/2026",
+   "recusados"
+  ],
+  [
+   "8.2",
+   "edital de concorrencia publica eletronica nc2ba 008 assinado",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "edital de licitacao processo administrativo no 70/2024",
+   "recusados"
+  ],
+  [
+   "8.5",
+   "atas de registro srp",
+   "recusados"
+  ],
+  [
+   "8.6",
+   "plano de contratacoes anual",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacoes anual",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contrato",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "05 obras e projetos em andamento 2022",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "05 obras e projetos em andamento 2022",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "05 obras e projetos em andamento 2022",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balanco anual 2025 contas de governo",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "contas anuais de governo",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "contas anuais de governo",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "contas anuais de governo",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "contas anuais de governo",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "plano plurianual 2022 2025 ppa",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "lei de diretrizes orcamentarias ldo 2025",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "lei orcamentaria anual loa 2025",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "prefeitura de santa terezinha",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "prefeitura de santa terezinha",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "portaria no 161 2025 nomeia servidor responsavel lgpd",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "ouvidoria prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "ouvidoria prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "administracao prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "18.2",
+   "escalas medicas archives prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "18.2",
+   "escalas medicas archives prefeitura de santa terezinha / mt",
+   "aceitos"
+  ],
+  [
+   "18.3",
+   "prefeitura de santa terezinha",
+   "aceitos"
+  ],
+  [
+   "18.4",
+   "relacao de medicamentos disponiveis na farmacia basica novembro 2026",
+   "aceitos"
+  ],
+  [
+   "18.5",
+   "movimentacao de estoque",
+   "aceitos"
+  ],
+  [
+   "18.6",
+   "conselhos municipais",
+   "aceitos"
+  ],
+  [
+   "18.6",
+   "conselhos municipais",
+   "aceitos"
+  ],
+  [
+   "19.2",
+   "creche",
+   "aceitos"
+  ],
+  [
+   "19.2",
+   "creche",
+   "aceitos"
+  ],
+  [
+   "19.3",
+   "fundeb",
+   "aceitos"
+  ],
+  [
+   "19.3",
+   "fundeb",
+   "aceitos"
+  ],
+  [
+   "19.4",
+   "conselhos municipais",
+   "aceitos"
+  ],
+  [
+   "19.4",
+   "conselhos municipais",
+   "aceitos"
+  ]
+ ],
+ "residuo": 12.75,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 15:37:01"
+}

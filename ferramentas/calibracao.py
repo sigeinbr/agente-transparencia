@@ -1,6 +1,8 @@
 """Calibração do Avaliador com as notas oficiais do PNTP.
 
-  python ferramentas/calibracao.py rodar [rapidas|completas|todas] [limite]
+  python ferramentas/calibracao.py rodar [rapidas|completas|todas] [limite] [parte=K/N]
+      parte=K/N divide a fila em N partes e roda só a K-ésima (1 a N): N janelas com partes diferentes
+      avaliam N órgãos ao mesmo tempo (cada uma abre o seu navegador).
       Avalia os órgãos de ferramentas/lista_calibracao.csv que ainda não foram avaliados (pula os já feitos;
       pode ser interrompido e retomado). Salva em relatorios/calibracao/.
         completa = avaliação inteira (15 a 25 min por órgão): mede a nota
@@ -39,7 +41,7 @@ def _log(msg):
     print(time.strftime("%H:%M:%S ") + str(msg), flush=True)
 
 
-def rodar(quais="todas", limite=None):
+def rodar(quais="todas", limite=None, parte=None):
     import avaliacao
     import robo
     os.makedirs(PASTA_CAL, exist_ok=True)
@@ -48,7 +50,10 @@ def rodar(quais="todas", limite=None):
     feitos = {os.path.basename(p).split("_", 1)[1].rsplit(".", 1)[0] for p in glob.glob(os.path.join(PASTA_CAL, "*_*.json"))}
     fila = [x for x in lista if quais == "todas" or x["modo"] == quais.rstrip("s")]
     fila = [x for x in fila if "%s-%s_%s_%s" % (_slug(x["cidade"]), x["uf"].lower(), x["poder"], x["modo"]) not in feitos]
-    if limite:
+    if parte:  # "2/4": segunda de quatro partes, intercaladas para repartir completas e rápidas por igual
+        k, n = (int(x) for x in str(parte).split("/"))
+        fila = fila[k - 1::n]
+    if limite and int(limite) > 0:
         fila = fila[:int(limite)]
     _log("%d órgãos na fila de calibração" % len(fila))
     for i, x in enumerate(fila, 1):
@@ -87,6 +92,7 @@ def analisar():
     import oficial
     arquivos = sorted(glob.glob(os.path.join(RAIZ, "relatorios", "*.json")) + glob.glob(os.path.join(PASTA_CAL, "*.json")))
     notas, itens, etapas = [], collections.defaultdict(collections.Counter), collections.Counter()
+    disp = collections.defaultdict(collections.Counter)  # disponibilidade por critério: robô × PNTP
     vistos = set()
     for arq in arquivos:
         try:
@@ -117,6 +123,13 @@ def analisar():
                           "oficial": of["indice"], "pontos": et.get("pontos", {})})
         data_of = _data_oficial(of) or hoje
         r2 = avaliacao.avaliar(dict(col), data_of)
+        if modo == "completa":
+            for x in r2["resultados"]:
+                letras = of["criterios"].get(x["id"])
+                if letras is None or x["status"] == "manual":
+                    continue
+                disp[x["id"]][_classe_d(x["status"] in ("atende", "parcial"), "D" in letras,
+                                        (of.get("etapas") or {}).get(x["id"], ""))] += 1
         for x in r2["resultados"]:
             letras = of["criterios"].get(x["id"])
             if not letras or "D" not in letras or x["status"] not in ("atende", "parcial"):
@@ -130,10 +143,25 @@ def analisar():
                 rb = "T" if ok is True else ("?" if ok is None else "F")
                 itens[(x["id"], item)][(rb, item in letras)] += 1
                 etapas[(item, rb, item in letras)] += 1
-    _relatorio(notas, itens, etapas, len(vistos))
+    _relatorio(notas, itens, etapas, len(vistos), disp)
 
 
-def _relatorio(notas, itens, etapas, n_orgaos):
+def _classe_d(robo, pntp, etapa):
+    """Por que robô e PNTP concordam ou discordam sobre a disponibilidade de um critério.
+    etapa: código de 4 letras do PNTP (órgão, Tribunal, ATRICON, final), T = sim."""
+    if robo and pntp:
+        return "ambos_sim"
+    if not robo and not pntp:
+        return "ambos_nao"
+    if not robo:
+        return "robo_nao_achou"          # erro do robô: o PNTP aceitou e ele não encontrou
+    if not etapa or etapa[0] != "T":
+        return "orgao_nao_declarou"      # o robô achou; o órgão não declarou (não é erro do robô)
+    return "tribunal_recusou"            # o órgão declarou e o Tribunal recusou (conteúdo insuficiente?)
+
+
+def _relatorio(notas, itens, etapas, n_orgaos, disp=None):
+    disp = disp or {}
     os.makedirs(PASTA_CAL, exist_ok=True)
     e = lambda x: html.escape(str(x))
     linhas_notas = "".join(
@@ -164,6 +192,13 @@ def _relatorio(notas, itens, etapas, n_orgaos):
         e(cid), item, fn, ff, tot, item) for fn, cid, item, tot, ff in sorted(sug, reverse=True))
     conf = "".join("<tr><td>%s</td><td>%s</td><td>%s</td><td>%d</td></tr>" % (
         it, rb, "sim" if of else "não", v) for (it, rb, of), v in sorted(etapas.items()))
+    cols = ("ambos_sim", "ambos_nao", "robo_nao_achou", "orgao_nao_declarou", "tribunal_recusou")
+    linhas_d = "".join("<tr><td>%s</td>%s<td>%d</td></tr>" % (e(cid), "".join("<td>%d</td>" % c[k] for k in cols), sum(c.values()))
+                       for cid, c in sorted(disp.items(), key=lambda kv: -(kv[1]["robo_nao_achou"] + kv[1]["tribunal_recusou"])))
+    # resumo em JSON, para comparar calibrações e regras
+    with open(os.path.join(PASTA_CAL, "resultado_%s.json" % datetime.date.today().isoformat()), "w", encoding="utf-8") as f:
+        json.dump({"notas": notas, "disponibilidade": {k: dict(v) for k, v in disp.items()}, "orgaos": n_orgaos},
+                  f, ensure_ascii=False, indent=1)
     saida = os.path.join(PASTA_CAL, "resultado_%s.html" % datetime.date.today().isoformat())
     with open(saida, "w", encoding="utf-8") as f:
         f.write("""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Calibração</title>
@@ -171,10 +206,14 @@ def _relatorio(notas, itens, etapas, n_orgaos):
 th,td{border-bottom:1px solid #ddd;padding:5px 9px;font-size:13px;text-align:left}th{background:#f0f2f5}</style></head><body>
 <h1>Calibração com o PNTP — %s</h1><p>%d órgãos comparados.</p>%s
 <h2>Notas (avaliações completas)</h2><table><tr><th>Órgão</th><th>Técnica</th><th>Provável</th><th>Faixa</th><th>Oficial</th><th>Provável − oficial</th><th>Dentro da faixa</th></tr>%s</table>
+<h2>Disponibilidade por critério: robô × PNTP (avaliações completas, na data da resposta oficial)</h2>
+<p>Erro do robô: <b>robô não achou</b> (o PNTP aceitou). Não é erro do robô: <b>órgão não declarou</b> o que publica.
+<b>Tribunal recusou</b>: o órgão declarou e o Tribunal não aceitou (em geral falta algum dado exigido).</p>
+<table><tr><th>Critério</th><th>Ambos sim</th><th>Ambos não</th><th>Robô não achou</th><th>Órgão não declarou</th><th>Tribunal recusou</th><th>Casos</th></tr>%s</table>
 <h2>Itens que o robô recusa e o PNTP aceita (na data da resposta oficial)</h2>
 <table><tr><th>Critério</th><th>Item</th><th>Robô não / PNTP sim</th><th>Robô não / PNTP não</th><th>Comparações</th><th>Sugestão</th></tr>%s</table>
 <h2>Leitura dos itens: robô × PNTP</h2><table><tr><th>Item</th><th>Robô (T sim, F não, ? conferir)</th><th>PNTP aceitou</th><th>Casos</th></tr>%s</table>
-</body></html>""" % (datetime.date.today().strftime("%d/%m/%Y"), n_orgaos, resumo, linhas_notas, linhas_sug or "<tr><td colspan=6>Nenhuma.</td></tr>", conf))
+</body></html>""" % (datetime.date.today().strftime("%d/%m/%Y"), n_orgaos, resumo, linhas_notas, linhas_d or "<tr><td colspan=7>Nenhuma.</td></tr>", linhas_sug or "<tr><td colspan=6>Nenhuma.</td></tr>", conf))
     print("Resultado em", saida)
     return saida
 
@@ -182,7 +221,9 @@ th,td{border-bottom:1px solid #ddd;padding:5px 9px;font-size:13px;text-align:lef
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "rodar":
-        rodar(*(sys.argv[2:4]))
+        args = [a for a in sys.argv[2:] if not a.startswith("parte=")]
+        parte = next((a.split("=", 1)[1] for a in sys.argv[2:] if a.startswith("parte=")), None)
+        rodar(*(args[:2]), parte=parte)
     elif cmd == "analisar":
         analisar()
     else:

@@ -1,0 +1,383 @@
+{
+ "orgao": "santa-maria-de-itabira-mg_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/",
+   "frase": null
+  },
+  "1.2": {
+   "url": "https://www.transparencia.mg.gov.br/",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/",
+   "frase": null
+  },
+  "2.4": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/institucional/faleconosco.aspx",
+   "frase": "fale conosco"
+  },
+  "2.6": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=371",
+   "frase": "contratos e aditivos documentos"
+  },
+  "2.7": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/informacoes/faq.aspx",
+   "frase": "perguntas frequentes"
+  },
+  "2.9": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/",
+   "frase": null
+  },
+  "3.1": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/orcamento/orcamentoreceitas.aspx",
+   "frase": "orcamento das receitas"
+  },
+  "3.2": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/orcamento/orcamentoreceitas.aspx",
+   "frase": "orcamento das receitas"
+  },
+  "4.1": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/orcamento/orcamentodespesas.aspx",
+   "frase": "orcamento das despesas"
+  },
+  "4.2": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/orcamento/orcamentodespesas.aspx",
+   "frase": "orcamento das despesas"
+  },
+  "4.3": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/despesas/empenhos.aspx",
+   "frase": "empenhos e favorecidos"
+  },
+  "5.1": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=33",
+   "frase": "contratos e aditivos documentos"
+  },
+  "5.2": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=33",
+   "frase": "contratos e aditivos documentos"
+  },
+  "7.1": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/despesas/diarias.aspx",
+   "frase": "despesas com diarias"
+  },
+  "8.1": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/compras/licitacoes.aspx",
+   "frase": "licitacoes"
+  },
+  "8.2": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=34",
+   "frase": "contratos e aditivos documentos"
+  },
+  "8.3": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/compras/licitacoes.aspx",
+   "frase": "licitacoes"
+  },
+  "8.4": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/compras/dispensas.aspx",
+   "frase": "dispensas e inexigibilidades"
+  },
+  "8.5": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=77",
+   "frase": "contratos e aditivos documentos"
+  },
+  "8.6": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=1012",
+   "frase": "contratos e aditivos documentos"
+  },
+  "9.1": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/compras/contratos.aspx",
+   "frase": "contratos e aditivos"
+  },
+  "9.2": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/compras/contratos.aspx",
+   "frase": "contratos e aditivos"
+  },
+  "9.3": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=219",
+   "frase": "contratos e aditivos documentos"
+  },
+  "9.4": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/despesas/ordemcronologica.aspx",
+   "frase": "ordem cronologica dos pagamentos"
+  },
+  "10.1": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/despesas/obras.aspx",
+   "frase": "despesas com obras"
+  },
+  "10.2": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/despesas/obras.aspx",
+   "frase": "despesas com obras"
+  },
+  "10.3": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/despesas/obras.aspx",
+   "frase": "despesas com obras"
+  },
+  "11.1": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=7",
+   "frase": "contratos e aditivos documentos"
+  },
+  "11.5": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=5",
+   "frase": "contratos e aditivos documentos"
+  },
+  "11.6": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=4",
+   "frase": "contratos e aditivos documentos"
+  },
+  "11.8": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=1",
+   "frase": "contratos e aditivos documentos"
+  },
+  "11.9": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=2",
+   "frase": "contratos e aditivos documentos"
+  },
+  "11.10": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/documentos.aspx?id=3",
+   "frase": "contratos e aditivos documentos"
+  },
+  "12.1": {
+   "url": "https://santamariadeitabira.portalfacil.com.br/servico-de-informacao-ao-cidadao",
+   "frase": null
+  },
+  "12.2": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/informacoes/acesso.aspx",
+   "frase": "acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/informacoes/acesso.aspx",
+   "frase": "acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/",
+   "frase": null
+  },
+  "13.2": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/mapasite.aspx",
+   "frase": "mapa do site"
+  },
+  "13.3": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/",
+   "frase": null
+  },
+  "13.4": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/",
+   "frase": null
+  },
+  "13.5": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/",
+   "frase": null
+  },
+  "14.1": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/institucional/ouvidoria.aspx",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/institucional/ouvidoria.aspx",
+   "frase": "ouvidoria"
+  },
+  "15.3": {
+   "url": "https://santamariadeitabira.portalfacil.com.br/principal",
+   "frase": null
+  },
+  "15.4": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/api/dadosabertos.aspx#DescricaoApi",
+   "frase": "dados abertos api"
+  },
+  "18.5": {
+   "url": "https://santamariadeitabira-mg.portaltp.com.br/consultas/materiais/entradas.aspx",
+   "frase": "entrada de estoque"
+  }
+ },
+ "observacoes": [
+  [
+   "2.4",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "contratos e aditivos documentos",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "recusados"
+  ],
+  [
+   "3.1",
+   "orcamento das receitas",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "orcamento das receitas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "orcamento das despesas",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "orcamento das despesas",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "empenhos e favorecidos",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "contratos e aditivos documentos",
+   "recusados"
+  ],
+  [
+   "5.2",
+   "contratos e aditivos documentos",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "despesas com diarias",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "contratos e aditivos documentos",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "licitacoes",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "dispensas e inexigibilidades",
+   "recusados"
+  ],
+  [
+   "8.5",
+   "contratos e aditivos documentos",
+   "recusados"
+  ],
+  [
+   "8.6",
+   "contratos e aditivos documentos",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos e aditivos",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos e aditivos",
+   "recusados"
+  ],
+  [
+   "9.3",
+   "contratos e aditivos documentos",
+   "recusados"
+  ],
+  [
+   "9.4",
+   "ordem cronologica dos pagamentos",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "despesas com obras",
+   "recusados"
+  ],
+  [
+   "10.2",
+   "despesas com obras",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "despesas com obras",
+   "recusados"
+  ],
+  [
+   "11.1",
+   "contratos e aditivos documentos",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "contratos e aditivos documentos",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "contratos e aditivos documentos",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "contratos e aditivos documentos",
+   "recusados"
+  ],
+  [
+   "11.9",
+   "contratos e aditivos documentos",
+   "recusados"
+  ],
+  [
+   "11.10",
+   "contratos e aditivos documentos",
+   "recusados"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "recusados"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos api",
+   "aceitos"
+  ],
+  [
+   "18.5",
+   "entrada de estoque",
+   "aceitos"
+  ]
+ ],
+ "residuo": 1.02,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 14:11:49"
+}

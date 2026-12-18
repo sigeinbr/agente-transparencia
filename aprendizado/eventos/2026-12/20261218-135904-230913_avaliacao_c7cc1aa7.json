@@ -1,0 +1,735 @@
+{
+ "orgao": "canarana-mt_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.canarana.mt.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==",
+   "frase": "portal transparencia"
+  },
+  "1.3": {
+   "url": "https://www.canarana.mt.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "1.4": {
+   "url": "https://www.canarana.mt.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "2.1": {
+   "url": "https://www.canarana.mt.leg.br/institucional/estrutura/estrutura-administrativa-e-organizacional",
+   "frase": "estrutura administrativa e organizacional camara municipal"
+  },
+  "2.2": {
+   "url": "https://www.canarana.mt.leg.br/institucional/estrutura/estrutura-administrativa-e-organizacional",
+   "frase": "estrutura administrativa e organizacional camara municipal"
+  },
+  "2.3": {
+   "url": "https://www.canarana.mt.leg.br/leis/responsaveis-pela-instituicao-1",
+   "frase": "responsaveis pela instituicao"
+  },
+  "2.4": {
+   "url": "https://www.canarana.mt.leg.br/transparencia/acesso-a-informacao",
+   "frase": "fale conosco"
+  },
+  "2.5": {
+   "url": "https://sapl.canarana.mt.leg.br/sessao/274/expediente",
+   "frase": "expediente diversos"
+  },
+  "2.6": {
+   "url": "https://www.canarana.mt.leg.br/lexml",
+   "frase": "legislacao municipal"
+  },
+  "2.7": {
+   "url": "https://www.canarana.mt.leg.br/copy_of_faq",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.canarana.mt.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "2.9": {
+   "url": "https://www.canarana.mt.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264829",
+   "frase": "transferencias financeiras recebidas"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264749",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264749",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264745",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://www.canarana.mt.leg.br/transparencia/convenios",
+   "frase": "convenios"
+  },
+  "5.2": {
+   "url": "https://www.canarana.mt.leg.br/transparencia/convenios",
+   "frase": "convenios"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264808",
+   "frase": "servidores cedidos/recebidos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264810",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264731",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.4": {
+   "url": "https://www.canarana.mt.leg.br/leis/estagiarios",
+   "frase": "estagiarios"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264732",
+   "frase": "despesas de diarias e viagens"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264782",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.2": {
+   "url": "https://www.canarana.mt.leg.br/transparencia/licitacoes",
+   "frase": "licitacoes"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264782",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264739",
+   "frase": "dispensa de licitacao"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264817",
+   "frase": null
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/agrupador/264734",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/agrupador/264765",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264807",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.2": {
+   "url": "https://www.canarana.mt.leg.br/transparencia/relatorio-de-gestao-fiscal",
+   "frase": "relatorio de gestao fiscal"
+  },
+  "11.3": {
+   "url": "https://sapl.canarana.mt.leg.br/materia/pesquisar-materia",
+   "frase": "materias legislativas"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/consulta/264807",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "12.1": {
+   "url": "https://www.canarana.mt.leg.br/transparencia/acesso-a-informacao#parent-fieldname-text-aaba2dc420144fafb7b6e849e1e0e2b8",
+   "frase": "servico de informacao"
+  },
+  "12.2": {
+   "url": "https://www.canarana.mt.leg.br/transparencia/acesso-a-informacao#parent-fieldname-text-aaba2dc420144fafb7b6e849e1e0e2b8",
+   "frase": "servico de informacao"
+  },
+  "12.3": {
+   "url": "https://www.canarana.mt.leg.br/transparencia/e-sic-camara-canarana",
+   "frase": "e sic camara canarana"
+  },
+  "12.5": {
+   "url": "https://www.canarana.mt.leg.br/processo-legislativo/lai",
+   "frase": "lei de acesso a informacao lai"
+  },
+  "12.7": {
+   "url": "https://sapl.canarana.mt.leg.br/sistema/relatorios/estatisticas-acesso",
+   "frase": "estatisticas de acesso de normas"
+  },
+  "13.1": {
+   "url": "https://www.canarana.mt.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.2": {
+   "url": "https://www.canarana.mt.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.3": {
+   "url": "https://www.canarana.mt.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.4": {
+   "url": "https://www.canarana.mt.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.5": {
+   "url": "https://www.canarana.mt.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "14.1": {
+   "url": "https://www.canarana.mt.leg.br/transparencia/ouvidoria-camara-canarana",
+   "frase": "ouvidoria camara canarana"
+  },
+  "14.2": {
+   "url": "https://www.canarana.mt.leg.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//www.canarana.mt.leg.br/transparencia/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://www.canarana.mt.leg.br/faq",
+   "frase": "carta de servicos ao cidadao"
+  },
+  "15.1": {
+   "url": "https://transparencia.betha.cloud/#/OfsUnG7aCFN-3sYma-Bo0A==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.2": {
+   "url": "https://www.canarana.mt.leg.br/processo-legislativo/lei-geral-de-protecao-de-dados-pessoais-lgpd",
+   "frase": "lei geral de protecao de dados lgpd"
+  },
+  "15.3": {
+   "url": "https://www.canarana.mt.leg.br/faq",
+   "frase": "carta de servicos ao cidadao"
+  },
+  "15.4": {
+   "url": "https://www.canarana.mt.leg.br/transparencia/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "15.6": {
+   "url": "https://www.canarana.mt.leg.br/lexml",
+   "frase": "legislacao municipal"
+  },
+  "20.1": {
+   "url": "https://www.canarana.mt.leg.br/processo-legislativo/galeria-dos-vereadores-1",
+   "frase": "galeria dos vereadores"
+  },
+  "20.2": {
+   "url": "https://sapl.canarana.mt.leg.br/norma/pesquisar",
+   "frase": "sapl camara municipal de canarana mt"
+  },
+  "20.3": {
+   "url": "https://sapl.canarana.mt.leg.br/sistema/relatorios/materia-por-tramitacao",
+   "frase": "materias em tramitacao"
+  },
+  "20.4": {
+   "url": "https://sapl.canarana.mt.leg.br/sessao/pauta-sessao/pesquisar-pauta?data_inicio__year=2026",
+   "frase": "pesquisar pauta da sessao"
+  },
+  "20.6": {
+   "url": "https://sapl.canarana.mt.leg.br/sistema/relatorios/presenca",
+   "frase": "presenca nas sessoes"
+  },
+  "20.7": {
+   "url": "https://sapl.canarana.mt.leg.br/sessao/265/resumo",
+   "frase": "votacoes nominais"
+  },
+  "20.8": {
+   "url": "https://sapl.canarana.mt.leg.br/materia/5054",
+   "frase": "projeto de decreto legislativo no 5 de 2026"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura administrativa e organizacional camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura administrativa e organizacional camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura administrativa e organizacional camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura administrativa e organizacional camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "responsaveis pela instituicao",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "responsaveis pela instituicao",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "expediente diversos",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "sapl",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao municipal",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios",
+   "recusados"
+  ],
+  [
+   "5.2",
+   "convenios",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "servidores cedidos/recebidos",
+   "recusados"
+  ],
+  [
+   "6.2",
+   "servidores publicos ativos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios finalizados",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao fiscal",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "materias legislativas",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "e sic camara canarana",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "servico de informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "ouvidoria camara canarana",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "servico de informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "e sic camara canarana",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "e sic camara canarana",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas de acesso de normas",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria camara canarana",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria camara canarana",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria camara canarana",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos ao cidadao",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos ao cidadao",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lei geral de protecao de dados lgpd",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "lei geral de protecao de dados lgpd",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "lei geral de protecao de dados lgpd",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "carta de servicos ao cidadao",
+   "recusados"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "recusados"
+  ],
+  [
+   "15.6",
+   "legislacao municipal",
+   "recusados"
+  ],
+  [
+   "20.1",
+   "parlamentares",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "galeria dos vereadores",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "sapl camara municipal de canarana mt",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "sapl camara municipal de canarana mt",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "materias em tramitacao",
+   "recusados"
+  ],
+  [
+   "20.4",
+   "sapl camara municipal de canarana mt",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "pesquisar pauta da sessao",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "atas",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "presenca nas sessoes",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "sapl camara municipal de canarana mt",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "votacoes nominais",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "contas anuais gestao",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "projeto de decreto legislativo no 5 de 2026",
+   "aceitos"
+  ]
+ ],
+ "residuo": -6.73,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 13:59:04"
+}

@@ -1,0 +1,671 @@
+{
+ "orgao": "jordao-ac_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.jordao.ac.gov.br/",
+   "frase": "prefeitura de jordao acre"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.jordao.ac.gov.br/",
+   "frase": "prefeitura de jordao acre"
+  },
+  "1.4": {
+   "url": "https://www.jordao.ac.gov.br/",
+   "frase": "prefeitura de jordao acre"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.4": {
+   "url": "https://www.jordao.ac.gov.br/paginas/fale-conosco",
+   "frase": "fale conosco"
+  },
+  "2.5": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consultas/77067",
+   "frase": null
+  },
+  "2.6": {
+   "url": "https://www.jordao.ac.gov.br/bdpublicacoes?categoria=contas-publicas",
+   "frase": "contas publicas"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.jordao.ac.gov.br/",
+   "frase": "prefeitura de jordao acre"
+  },
+  "2.9": {
+   "url": "https://www.jordao.ac.gov.br/",
+   "frase": "prefeitura de jordao acre"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/agrupador/282365",
+   "frase": "3 1 receitas previsao e realizacao"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/agrupador/282365",
+   "frase": "3 1 receitas previsao e realizacao"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/282367",
+   "frase": "3 3 lista dos inscritos em divida ativa"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/282368",
+   "frase": null
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/282368",
+   "frase": null
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/282371",
+   "frase": "4 3 despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/280513",
+   "frase": "transferencias financeiras recebidas"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/280501",
+   "frase": "servidores cedidos/recebidos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/282372",
+   "frase": null
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/282373",
+   "frase": "6 2 padrao remuneratorio de cargos e funcoes"
+  },
+  "6.6": {
+   "url": "https://www.jordao.ac.gov.br/bdpublicacoes?categoria=concursos",
+   "frase": "contas publicas"
+  },
+  "6.7": {
+   "url": "https://www.jordao.ac.gov.br/bdpublicacoes?categoria=concursos",
+   "frase": "contas publicas"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/280491",
+   "frase": "receitas orcamentarias diarias"
+  },
+  "7.2": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/364144",
+   "frase": "tabela de diarias e regulamentacao"
+  },
+  "8.1": {
+   "url": "https://www.jordao.ac.gov.br/bdpublicacoes?categoria=contas-publicas",
+   "frase": "contas publicas"
+  },
+  "8.2": {
+   "url": "https://www.jordao.ac.gov.br/bdpublicacoes?categoria=contas-publicas",
+   "frase": "contas publicas"
+  },
+  "8.3": {
+   "url": "https://www.jordao.ac.gov.br/bdpublicacoes?categoria=contas-publicas",
+   "frase": "contas publicas"
+  },
+  "8.6": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/364145",
+   "frase": "plano anual de contratacao pac"
+  },
+  "8.7": {
+   "url": "https://www.jordao.ac.gov.br/paginas/san%C3%A7%C3%B5es-e-penalidades",
+   "frase": "sancoes e penalidades"
+  },
+  "9.1": {
+   "url": "https://www.jordao.ac.gov.br/bdpublicacoes?categoria=contas-publicas",
+   "frase": "contas publicas"
+  },
+  "9.2": {
+   "url": "https://www.jordao.ac.gov.br/bdpublicacoes?categoria=contas-publicas",
+   "frase": "contas publicas"
+  },
+  "9.3": {
+   "url": "https://www.jordao.ac.gov.br/paginas/fiscal-de-contratos",
+   "frase": "fiscal e gestor de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/agrupador/280471",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consultas/76934",
+   "frase": null
+  },
+  "10.2": {
+   "url": "https://www.jordao.ac.gov.br/blog/categories/obras#pgi2512425e0f23406b9c431f9a06fa3b06_0",
+   "frase": null
+  },
+  "10.3": {
+   "url": "https://www.jordao.ac.gov.br/blog/categories/obras#pgi2512425e0f23406b9c431f9a06fa3b06_0",
+   "frase": null
+  },
+  "10.4": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consultas/76934",
+   "frase": null
+  },
+  "11.1": {
+   "url": "https://www.jordao.ac.gov.br/bdpublicacoes?categoria=contas-publicas",
+   "frase": "contas publicas"
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/364149",
+   "frase": "saude publica e relatorio de gestao"
+  },
+  "11.3": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/363496",
+   "frase": "parecer previo e acordao"
+  },
+  "11.4": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/363496",
+   "frase": "parecer previo e acordao"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/280500",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/280500",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "12.1": {
+   "url": "https://www.jordao.ac.gov.br/paginas/sic---servi%C3%A7o-de-informa%C3%A7%C3%A3o-ao-cidad%C3%A3o",
+   "frase": "sic servico de informacao ao cidadao"
+  },
+  "12.2": {
+   "url": "https://www.jordao.ac.gov.br/paginas/sic---servi%C3%A7o-de-informa%C3%A7%C3%A3o-ao-cidad%C3%A3o",
+   "frase": "sic servico de informacao ao cidadao"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.8": {
+   "url": "https://www.jordao.ac.gov.br/paginas/grau-de-sigilo",
+   "frase": "rol de documentos com sigilo"
+  },
+  "12.9": {
+   "url": "https://www.jordao.ac.gov.br/paginas/grau-de-sigilo",
+   "frase": "rol de documentos com sigilo"
+  },
+  "13.1": {
+   "url": "https://www.jordao.ac.gov.br/",
+   "frase": "prefeitura de jordao acre"
+  },
+  "13.2": {
+   "url": "https://www.jordao.ac.gov.br/",
+   "frase": "prefeitura de jordao acre"
+  },
+  "13.3": {
+   "url": "https://www.jordao.ac.gov.br/",
+   "frase": "prefeitura de jordao acre"
+  },
+  "13.4": {
+   "url": "https://www.jordao.ac.gov.br/",
+   "frase": "prefeitura de jordao acre"
+  },
+  "13.5": {
+   "url": "https://www.jordao.ac.gov.br/",
+   "frase": "prefeitura de jordao acre"
+  },
+  "14.1": {
+   "url": "https://www.jordao.ac.gov.br/paginas/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.jordao.ac.gov.br/paginas/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://www.jordao.ac.gov.br/bdpublicacoes?categoria=servicos",
+   "frase": "contas publicas"
+  },
+  "15.4": {
+   "url": "https://www.jordao.ac.gov.br/paginas/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "17.1": {
+   "url": "https://www.tesourotransparente.gov.br/ckan/dataset/83e419da-1552-46bf-bfc3-05160b2c46c9/resource/66d69917-a5d8-4500-b4b2-ef1f5d062430/download/Dados-Abertos.csv",
+   "frase": "emendas parlamentares cvs"
+  },
+  "17.2": {
+   "url": "https://www.tesourotransparente.gov.br/ckan/dataset/83e419da-1552-46bf-bfc3-05160b2c46c9/resource/66d69917-a5d8-4500-b4b2-ef1f5d062430/download/Dados-Abertos.csv",
+   "frase": "emendas parlamentares cvs"
+  },
+  "17.3": {
+   "url": "https://www.tesourotransparente.gov.br/ckan/dataset/83e419da-1552-46bf-bfc3-05160b2c46c9/resource/66d69917-a5d8-4500-b4b2-ef1f5d062430/download/Dados-Abertos.csv",
+   "frase": "emendas parlamentares cvs"
+  },
+  "18.6": {
+   "url": "https://transparencia.betha.cloud/#/BWzcvwr_QHwjje3Z425KYw==/consulta/364150",
+   "frase": "conselho municipal de saude"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receitas orcamentarias diarias",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "3 1 receitas previsao e realizacao",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receitas orcamentarias diarias",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "3 1 receitas previsao e realizacao",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "3 3 lista dos inscritos em divida ativa",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "3 3 lista dos inscritos em divida ativa",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "4 2 despesas por classificacao orcamentaria",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "4 3 despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores cedidos/recebidos",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "6 2 padrao remuneratorio de cargos e funcoes",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "receitas orcamentarias diarias",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "tabela de diarias e regulamentacao",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "tabela de diarias e regulamentacao",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "sancoes e penalidades",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscal e gestor de contratos",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "saude publica e relatorio de gestao",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "parecer previo e acordao",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "parecer previo e acordao",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "parecer previo e acordao",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "parecer previo e acordao",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "rol de documentos com sigilo",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "rol de documentos com sigilo",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "prefeitura de jordao acre",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "17.1",
+   "emendas parlamentares cvs",
+   "aceitos"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares cvs",
+   "recusados"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares cvs",
+   "recusados"
+  ],
+  [
+   "18.6",
+   "conselho municipal de saude",
+   "recusados"
+  ]
+ ],
+ "residuo": 13.12,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 14:13:01"
+}

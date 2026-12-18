@@ -1,0 +1,612 @@
+{
+ "orgao": "turvo-sc_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://turvo.sc.gov.br/",
+   "frase": "prefeitura de turvo"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==",
+   "frase": "portal de transparencia"
+  },
+  "1.3": {
+   "url": "https://turvo.sc.gov.br/",
+   "frase": "prefeitura de turvo"
+  },
+  "1.4": {
+   "url": "https://turvo.sc.gov.br/",
+   "frase": "prefeitura de turvo"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "2.3": {
+   "url": "https://turvo.sc.gov.br/prefeitura-de-turvo-tem-novos-secretarios-municipais/#content",
+   "frase": null
+  },
+  "2.4": {
+   "url": "https://turvo.sc.gov.br/contato/",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://turvo.sc.gov.br/legislacao/prestacao-de-contas-2021/#content",
+   "frase": "educacao passa por processo de informatizacao"
+  },
+  "2.6": {
+   "url": "https://turvo.sc.gov.br/legislacao/",
+   "frase": "legislacao"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://turvo.sc.gov.br/",
+   "frase": "prefeitura de turvo"
+  },
+  "2.9": {
+   "url": "https://turvo.sc.gov.br/",
+   "frase": "prefeitura de turvo"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/agrupador/3024",
+   "frase": "receita prevista x realizada comparativo"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/agrupador/3024",
+   "frase": "receita prevista x realizada comparativo"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/3026",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/3028",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/288757",
+   "frase": "emendas parlamentares consolidado"
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/2742",
+   "frase": "parcerias e convenios repassados"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/2729",
+   "frase": "servidores publicos ativos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/2734",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/2734",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.6": {
+   "url": "https://turvo.sc.gov.br/concursos-publicos/",
+   "frase": "concursos publicos"
+  },
+  "6.7": {
+   "url": "https://turvo.sc.gov.br/concursos-publicos/",
+   "frase": "concursos publicos"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/3027",
+   "frase": "despesas com diarias e passagens"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/393031",
+   "frase": "processos licitatorios consulta geral"
+  },
+  "8.2": {
+   "url": "https://turvo.sc.gov.br/turvo-lanca-edital-da-politica-nacional-aldir-blanc-para-selecao-de-projetos-culturais/",
+   "frase": "edital pss 02 2021 saude"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/393031",
+   "frase": "processos licitatorios consulta geral"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/3756",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/102043",
+   "frase": "atas de registro de precos"
+  },
+  "8.7": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/2746",
+   "frase": "fornecedores sancionados"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/3763",
+   "frase": "contratos"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/3763",
+   "frase": "contratos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/agrupador/170634",
+   "frase": "fiscais de contratos"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/2753",
+   "frase": "obras publicas"
+  },
+  "10.2": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/2753",
+   "frase": "obras publicas"
+  },
+  "10.3": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/2753",
+   "frase": "obras publicas"
+  },
+  "11.1": {
+   "url": "https://turvo.sc.gov.br/legislacao/prestacao-de-contas-2022/",
+   "frase": "prestacao de contas 2022"
+  },
+  "11.3": {
+   "url": "https://turvo.sc.gov.br/transparencia-publica/",
+   "frase": "publica prefeitura de turvo"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/2732",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/333359",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "11.8": {
+   "url": "https://turvo.sc.gov.br/pagina-23578/",
+   "frase": "leis orcamentarias"
+  },
+  "11.9": {
+   "url": "https://turvo.sc.gov.br/pagina-23578/",
+   "frase": "leis orcamentarias"
+  },
+  "11.10": {
+   "url": "https://turvo.sc.gov.br/pagina-23578/",
+   "frase": "leis orcamentarias"
+  },
+  "12.1": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.2": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://turvo.sc.gov.br/",
+   "frase": "prefeitura de turvo"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==",
+   "frase": "portal de transparencia"
+  },
+  "13.3": {
+   "url": "https://turvo.sc.gov.br/",
+   "frase": "prefeitura de turvo"
+  },
+  "13.4": {
+   "url": "https://turvo.sc.gov.br/",
+   "frase": "prefeitura de turvo"
+  },
+  "13.5": {
+   "url": "https://turvo.sc.gov.br/",
+   "frase": "prefeitura de turvo"
+  },
+  "15.1": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "17.1": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/288757",
+   "frase": "emendas parlamentares consolidado"
+  },
+  "17.2": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/288757",
+   "frase": "emendas parlamentares consolidado"
+  },
+  "17.3": {
+   "url": "https://transparencia.betha.cloud/#/tJhZtGlUQMqw5EPPg3-hyQ==/consulta/333359",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "18.3": {
+   "url": "https://turvo.sc.gov.br/turvo-recebe-visita-institucional-do-28o-gac/#content",
+   "frase": "grupo envelhecer e viver recebe presente personalizado"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "prefeitura de turvo",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "prefeitura de turvo",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "publica prefeitura de turvo",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "portal de transparencia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "publica prefeitura de turvo",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura de turvo",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "publica prefeitura de turvo",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura de turvo",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "estrutura prefeitura de turvo",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "estrutura prefeitura de turvo",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "educacao passa por processo de informatizacao",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao",
+   "recusados"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "prefeitura de turvo",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura de turvo",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada comparativo",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada comparativo",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receitas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita prevista x realizada comparativo",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "execucao das despesas",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "emendas parlamentares consolidado",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "emendas parlamentares consolidado",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "parcerias e convenios repassados",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "parcerias e convenios repassados",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos ativos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "folha de pagamento",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concursos publicos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concursos publicos",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas com diarias e passagens",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas com diarias e passagens",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios consulta geral",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "edital pss 02 2021 saude",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "processos licitatorios consulta geral",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "recusados"
+  ],
+  [
+   "8.5",
+   "atas de registro de precos",
+   "recusados"
+  ],
+  [
+   "8.7",
+   "fornecedores sancionados",
+   "recusados"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "recusados"
+  ],
+  [
+   "10.1",
+   "obras publicas",
+   "recusados"
+  ],
+  [
+   "10.2",
+   "obras publicas",
+   "recusados"
+  ],
+  [
+   "10.3",
+   "obras publicas",
+   "recusados"
+  ],
+  [
+   "11.1",
+   "prestacao de contas 2022",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "publica prefeitura de turvo",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "recusados"
+  ],
+  [
+   "11.6",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "recusados"
+  ],
+  [
+   "11.8",
+   "leis orcamentarias",
+   "recusados"
+  ],
+  [
+   "11.9",
+   "leis orcamentarias",
+   "recusados"
+  ],
+  [
+   "11.10",
+   "leis orcamentarias",
+   "recusados"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "recusados"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "recusados"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "recusados"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "prefeitura de turvo",
+   "recusados"
+  ],
+  [
+   "13.2",
+   "portal de transparencia",
+   "recusados"
+  ],
+  [
+   "13.3",
+   "prefeitura de turvo",
+   "recusados"
+  ],
+  [
+   "13.4",
+   "prefeitura de turvo",
+   "recusados"
+  ],
+  [
+   "13.5",
+   "prefeitura de turvo",
+   "recusados"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "recusados"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "recusados"
+  ],
+  [
+   "17.1",
+   "emendas parlamentares consolidado",
+   "recusados"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares consolidado",
+   "recusados"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "recusados"
+  ],
+  [
+   "18.3",
+   "grupo envelhecer e viver recebe presente personalizado",
+   "recusados"
+  ]
+ ],
+ "residuo": -42.27,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 13:27:19"
+}

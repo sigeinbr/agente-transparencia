@@ -1,0 +1,799 @@
+{
+ "orgao": "nhandeara-sp_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.nhandeara.sp.gov.br/",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "1.2": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/transparencia",
+   "frase": "prefeitura de nhandeara sp transparencia"
+  },
+  "1.3": {
+   "url": "https://www.nhandeara.sp.gov.br/",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "1.4": {
+   "url": "https://www.nhandeara.sp.gov.br/",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "2.1": {
+   "url": "https://www.nhandeara.sp.gov.br/arquivos/f1a97ea656f1e62c7bc48df3f0740b98_14091733.pdf",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://www.nhandeara.sp.gov.br/arquivos/f1a97ea656f1e62c7bc48df3f0740b98_14091733.pdf",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/servicos/201/vereadores/",
+   "frase": "vereadores"
+  },
+  "2.4": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/contato",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://nhandear.swop.com.br/arquivos/horarios-medicos-odontologos_18082600.pdf",
+   "frase": "horarios de medicos e odontologos"
+  },
+  "2.6": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/leis_decretos",
+   "frase": "legislacao"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.nhandeara.sp.gov.br/",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "2.9": {
+   "url": "https://www.nhandeara.sp.gov.br/",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/agrupador/313383",
+   "frase": "receita prevista x realizada"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/agrupador/313383",
+   "frase": "receita prevista x realizada"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/313343",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/313343",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/313336",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/servicos/1026/convenios--termos-de-colaboracao/",
+   "frase": "convenios / termos de colaboracao"
+  },
+  "5.2": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/servicos/1026/convenios--termos-de-colaboracao/",
+   "frase": "convenios / termos de colaboracao"
+  },
+  "5.3": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/contratos",
+   "frase": "contratos e aditivos"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/313414",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/313414",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/313307",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.6": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/editais/3",
+   "frase": "concursos"
+  },
+  "6.7": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/editais/3",
+   "frase": "concursos"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/313392",
+   "frase": "receitas orcamentarias diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/313380",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.2": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/editais/0/3/5/",
+   "frase": "prefeitura de nhandeara sp edital no 01/2015"
+  },
+  "8.3": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/editais/1",
+   "frase": "licitacoes"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/313324",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/313317",
+   "frase": "atas de registro de precos"
+  },
+  "9.1": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/contratos",
+   "frase": "contratos e aditivos"
+  },
+  "9.2": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/contratos",
+   "frase": "contratos e aditivos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/agrupador/313313",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/agrupador/313362",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/360183",
+   "frase": "balancos orcamentarios"
+  },
+  "11.2": {
+   "url": "https://www.nhandeara.sp.gov.br/imgeditor/file/RELATORIO%20ANUAL%20DA%20OUVIDORIA%202023(1).pdf",
+   "frase": "relatorio anual da ouvidoria 2023"
+  },
+  "11.3": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/contas_publicas/1/60/0/0/0/0/",
+   "frase": "parecer tribunal de contas"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/360191",
+   "frase": "relatorios de gestao fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/333567",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "11.8": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/0/galeria-de-videos/13/plano-plurianual---ppa",
+   "frase": "video plano plurianual ppa"
+  },
+  "11.9": {
+   "url": "https://www.nhandeara.sp.gov.br/publicos/ata_audencia_publica_presencial_ldo_2026_25112316.pdf",
+   "frase": "ata audencia publica presencial ldo 2026 arquivo i"
+  },
+  "11.10": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/0/galeria-de-videos/12/lei-orcamentaria-anual---loa",
+   "frase": "video lei orcamentaria anual loa"
+  },
+  "12.1": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/sic",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "12.2": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/sic",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "12.3": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/sic",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "12.7": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/leis_decretos/estatisticas",
+   "frase": "estatisticas"
+  },
+  "13.1": {
+   "url": "https://www.nhandeara.sp.gov.br/",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==",
+   "frase": "a partir de 2019"
+  },
+  "13.3": {
+   "url": "https://www.nhandeara.sp.gov.br/",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "13.4": {
+   "url": "https://www.nhandeara.sp.gov.br/",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "13.5": {
+   "url": "https://www.nhandeara.sp.gov.br/",
+   "frase": "prefeitura de nhandeara sp"
+  },
+  "14.1": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://www.nhandeara.sp.gov.br/arquivos/carta_de_serviCos_ao_usuArio_2026_04085806.pdf",
+   "frase": null
+  },
+  "15.3": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/servicos_online/",
+   "frase": "servicos online"
+  },
+  "15.4": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "16.1": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==",
+   "frase": "a partir de 2019"
+  },
+  "16.2": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==",
+   "frase": "a partir de 2019"
+  },
+  "16.3": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==",
+   "frase": "a partir de 2019"
+  },
+  "17.1": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/333567",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "17.2": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/333124",
+   "frase": "emendas parlamentares estaduais e municipais"
+  },
+  "17.3": {
+   "url": "https://transparencia.betha.cloud/#/5vDZGs6QZw1gwbU-t7mXvA==/consulta/333567",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "18.2": {
+   "url": "https://www.nhandeara.sp.gov.br/portal/secretarias/325/departamento-municipal-de-saude",
+   "frase": "prefeitura de nhandeara sp departamento municipal de saude"
+  },
+  "19.3": {
+   "url": "https://www.nhandeara.sp.gov.br/publicos/parecer_fundeb_2_trimestre_de_2026_06020812.pdf",
+   "frase": "parecer fundeb 2o trimestre de 2026 arquivo i"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "prefeitura de nhandeara sp transparencia",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "prefeitura de nhandeara sp transparencia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "recusados"
+  ],
+  [
+   "2.2",
+   "secretarias",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "secretarias",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "secretarias",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "secretarias",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "horarios de medicos e odontologos",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "a partir de 2019",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios recebidos",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios / termos de colaboracao",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "parcerias e convenios repassados",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "convenios / termos de colaboracao",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "contratos e aditivos",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "recusados"
+  ],
+  [
+   "6.6",
+   "concursos",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concursos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concursos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concursos",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "receitas orcamentarias diarias",
+   "recusados"
+  ],
+  [
+   "8.1",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "prefeitura de nhandeara sp edital no 01/2015",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "licitacoes",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "recusados"
+  ],
+  [
+   "8.5",
+   "atas de registro de precos",
+   "recusados"
+  ],
+  [
+   "9.1",
+   "contratos e aditivos",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos e aditivos",
+   "recusados"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balancos orcamentarios",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balancos orcamentarios",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio anual da ouvidoria 2023",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "parecer tribunal de contas",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "parecer tribunal de contas",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios de gestao fiscal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios de gestao fiscal",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "relatorios resumidos da execucao orcamentaria",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "video plano plurianual ppa",
+   "recusados"
+  ],
+  [
+   "11.9",
+   "ata audencia publica presencial ldo 2026 arquivo i",
+   "recusados"
+  ],
+  [
+   "11.10",
+   "video lei orcamentaria anual loa",
+   "recusados"
+  ],
+  [
+   "12.1",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "atas de registro de precos",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "a partir de 2019",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "prefeitura de nhandeara sp acessibilidade",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "prefeitura de nhandeara sp acessibilidade",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "prefeitura de nhandeara sp acessibilidade",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "prefeitura de nhandeara sp",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "servicos online",
+   "recusados"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "recusados"
+  ],
+  [
+   "16.1",
+   "a partir de 2019",
+   "recusados"
+  ],
+  [
+   "16.2",
+   "a partir de 2019",
+   "recusados"
+  ],
+  [
+   "16.3",
+   "a partir de 2019",
+   "recusados"
+  ],
+  [
+   "17.1",
+   "emendas parlamentares federais",
+   "aceitos"
+  ],
+  [
+   "17.1",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "aceitos"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares estaduais e municipais",
+   "aceitos"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares estaduais e municipais",
+   "aceitos"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "aceitos"
+  ],
+  [
+   "18.2",
+   "prefeitura de nhandeara sp departamento municipal de saude",
+   "aceitos"
+  ],
+  [
+   "18.2",
+   "prefeitura de nhandeara sp departamento municipal de saude",
+   "aceitos"
+  ],
+  [
+   "19.3",
+   "parecer fundeb 2o trimestre de 2026 arquivo i",
+   "recusados"
+  ]
+ ],
+ "residuo": -12.15,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 15:05:12"
+}

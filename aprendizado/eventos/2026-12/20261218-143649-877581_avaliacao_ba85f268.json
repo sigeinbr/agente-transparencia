@@ -1,0 +1,663 @@
+{
+ "orgao": "humaita-am_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.humaita.am.gov.br/",
+   "frase": "prefeitura municipal de humaita"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==",
+   "frase": "chevron right chevron right"
+  },
+  "1.3": {
+   "url": "https://www.humaita.am.gov.br/",
+   "frase": "prefeitura municipal de humaita"
+  },
+  "1.4": {
+   "url": "https://www.humaita.am.gov.br/",
+   "frase": "prefeitura municipal de humaita"
+  },
+  "2.2": {
+   "url": "https://www.humaita.am.gov.br/pagina/povos-indigenas#section-about",
+   "frase": "antonio enesio tenharim secretario municipal dos povos indigenas"
+  },
+  "2.3": {
+   "url": "https://www.humaita.am.gov.br/pagina/prefeito",
+   "frase": "prefeitura municipal de humaita"
+  },
+  "2.4": {
+   "url": "https://www.humaita.am.gov.br/mapa#q-app",
+   "frase": "menu rapido"
+  },
+  "2.5": {
+   "url": "https://www.humaita.am.gov.br/faleconosco#section-about",
+   "frase": "endereco"
+  },
+  "2.6": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/75956",
+   "frase": "leis municipais"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.9": {
+   "url": "https://www.humaita.am.gov.br/",
+   "frase": "prefeitura municipal de humaita"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71886",
+   "frase": "receitas orcamentarias"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71886",
+   "frase": "receitas orcamentarias"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/74914",
+   "frase": "relatorio opcionais"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71903",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71903",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71904",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71893/detalhe/638:1140:convenio_5781_0082015_2015-05-20",
+   "frase": null
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71893",
+   "frase": "parcerias e convenios repassados"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71872",
+   "frase": "servidores cedidos/recebidos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71878",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71916",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.6": {
+   "url": "https://www.humaita.am.gov.br/pagina/educacao",
+   "frase": "prefeitura municipal de humaita"
+  },
+  "6.7": {
+   "url": "https://www.humaita.am.gov.br/pagina/educacao",
+   "frase": "prefeitura municipal de humaita"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71887",
+   "frase": "receitas orcamentarias diarias"
+  },
+  "7.2": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/75956",
+   "frase": "leis municipais"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71888",
+   "frase": "processos licitatorios covid 19"
+  },
+  "8.2": {
+   "url": "https://www.humaita.am.gov.br/transparencia/#!/licitacao/2",
+   "frase": null
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71888",
+   "frase": "processos licitatorios covid 19"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71892",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/101754",
+   "frase": "atas de registro de precos"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71874",
+   "frase": "contratos covid 19"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71874",
+   "frase": "contratos covid 19"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/75094",
+   "frase": "balanco anual"
+  },
+  "11.3": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/74914",
+   "frase": "relatorio opcionais"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71879",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71879",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.8": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/161702",
+   "frase": "ppa plano plurianual"
+  },
+  "11.9": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/74914",
+   "frase": "relatorio opcionais"
+  },
+  "11.10": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/74914",
+   "frase": "relatorio opcionais"
+  },
+  "12.1": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.2": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://www.humaita.am.gov.br/",
+   "frase": "prefeitura municipal de humaita"
+  },
+  "13.2": {
+   "url": "https://www.humaita.am.gov.br/mapa",
+   "frase": "mapa do site"
+  },
+  "13.3": {
+   "url": "https://www.humaita.am.gov.br/",
+   "frase": "prefeitura municipal de humaita"
+  },
+  "13.4": {
+   "url": "https://www.humaita.am.gov.br/",
+   "frase": "prefeitura municipal de humaita"
+  },
+  "13.5": {
+   "url": "https://www.humaita.am.gov.br/",
+   "frase": "prefeitura municipal de humaita"
+  },
+  "15.1": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.2": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.3": {
+   "url": "https://humaita.tributariomunicipal.com.br/portalPrefeitura/jsp/principal/principal.jsf",
+   "frase": null
+  },
+  "17.1": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/370939",
+   "frase": "emenda parlamentares federais relatorio"
+  },
+  "17.2": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/370939",
+   "frase": "emenda parlamentares federais relatorio"
+  },
+  "17.3": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/333605",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "18.5": {
+   "url": "https://transparencia.betha.cloud/#/5vuY9Kw0okjfFHyBExFaBA==/consulta/71897",
+   "frase": "movimentacao de estoque"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "chevron right chevron right",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "chevron right chevron right",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "chevron right chevron right",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "antonio enesio tenharim secretario municipal dos povos indigenas",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "chevron right chevron right",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "menu rapido",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "endereco",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "leis municipais",
+   "recusados"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "chevron right chevron right",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receitas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receitas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "relatorio opcionais",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "relatorio opcionais",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "parcerias e convenios repassados",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "servidores cedidos/recebidos",
+   "recusados"
+  ],
+  [
+   "6.2",
+   "folha de pagamento",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "receitas orcamentarias diarias",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "leis municipais",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "leis municipais",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios covid 19",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "processos licitatorios covid 19",
+   "recusados"
+  ],
+  [
+   "8.5",
+   "atas de registro de precos",
+   "aceitos"
+  ],
+  [
+   "8.5",
+   "atas de registro de precos",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos covid 19",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos covid 19",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balanco anual",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balanco anual",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "relatorio opcionais",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "relatorio opcionais",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "ppa plano plurianual",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "ppa plano plurianual",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "relatorio opcionais",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "relatorio opcionais",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "relatorio opcionais",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "relatorio opcionais",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "chevron right chevron right",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "chevron right chevron right",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "chevron right chevron right",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "prefeitura municipal de humaita",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "17.1",
+   "emenda parlamentares federais relatorio",
+   "aceitos"
+  ],
+  [
+   "17.2",
+   "emenda parlamentares federais relatorio",
+   "recusados"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "recusados"
+  ],
+  [
+   "18.5",
+   "movimentacao de estoque",
+   "recusados"
+  ]
+ ],
+ "residuo": -1.27,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 14:36:49"
+}
