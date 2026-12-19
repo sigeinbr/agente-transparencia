@@ -131,16 +131,32 @@ def _texto_pdf(dados):
     return "\n".join(partes)
 
 
-def baixar():
-    """Abre cada página com o navegador e guarda o texto visível. Retoma de onde parou."""
+def _vazia(info):
+    return len((info.get("texto") or "").strip()) < 200
+
+
+def baixar(refazer_vazias=False):
+    """Abre cada página com o navegador e guarda o texto visível. Retoma de onde parou.
+    Usa o mesmo navegador e a mesma identificação do robô: portais como a Betha recusam (403) o navegador automático."""
     from playwright.sync_api import sync_playwright
+    from robo import CONFIG
     urls = sorted({k["url"] for k in _ler(CASOS)["casos"]})
     paginas = _ler(PAGINAS) if os.path.exists(PAGINAS) else {}
-    faltam = [u for u in urls if u not in paginas]
+    faltam = [u for u in urls if u not in paginas or (refazer_vazias and _vazia(paginas[u]))]
     print("%d páginas, faltam %d." % (len(urls), len(faltam)))
     with sync_playwright() as p:
-        nav = p.chromium.launch()
-        ctx = nav.new_context(ignore_https_errors=True, locale="pt-BR")
+        nav = None
+        for canal in CONFIG["navegadores"]:
+            try:
+                nav = p.chromium.launch(channel=canal) if canal else p.chromium.launch()
+                break
+            except Exception:
+                continue
+        versao = (nav.version or "150").split(".")[0]
+        agente = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                  "Chrome/%s.0.0.0 Safari/537.36 Edg/%s.0.0.0" % (versao, versao))
+        ctx = nav.new_context(ignore_https_errors=True, locale="pt-BR", viewport={"width": 1366, "height": 900},
+                              user_agent=agente, extra_http_headers={"Accept-Language": "pt-BR,pt;q=0.9"})
         page = ctx.new_page()
         for i, url in enumerate(faltam, 1):
             info = {"erro": None, "texto": ""}
@@ -175,7 +191,7 @@ def baixar():
                 print("  %d/%d" % (i, len(faltam)), flush=True)
         nav.close()
     _gravar(PAGINAS, paginas)
-    vazias = sum(1 for u in urls if len((paginas[u].get("texto") or "").strip()) < 200)
+    vazias = sum(1 for u in urls if _vazia(paginas[u]))
     print("Pronto. %d páginas com menos de 200 caracteres de texto (vazias ou com erro)." % vazias)
 
 
@@ -348,8 +364,8 @@ Acerto do robô (aceita tudo o que achou): %.1f%%.</p>
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
-    arg = int(sys.argv[2]) if len(sys.argv) > 2 else None
-    acoes = {"montar": montar, "baixar": baixar, "analisar": analisar, "buscar": buscar,
+    arg = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else None
+    acoes = {"montar": montar, "baixar": lambda: baixar(len(sys.argv) > 2 and sys.argv[2] == "vazias"),"analisar": analisar, "buscar": buscar,
              "tokens": lambda: tokens(arg), "julgar": lambda: julgar(arg)}
     if cmd not in acoes:
         sys.exit(__doc__)
