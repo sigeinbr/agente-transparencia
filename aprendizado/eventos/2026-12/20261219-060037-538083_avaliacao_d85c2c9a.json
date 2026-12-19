@@ -1,0 +1,895 @@
+{
+ "orgao": "salto-do-itarare-pr_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.saltodoitarare.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.saltodoitarare.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de"
+  },
+  "1.4": {
+   "url": "https://www.saltodoitarare.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://www.saltodoitarare.pr.leg.br/institucional/galeria-de-gestores-responsaveis",
+   "frase": "galeria de gestores responsaveis"
+  },
+  "2.4": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==",
+   "frase": null
+  },
+  "2.5": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/lgpd/politica-de-privacidade-e-protecao-de-dados#parent-fieldname-text-bb7fe1a8a7d041418d83899175200c20",
+   "frase": "1 apresentacao"
+  },
+  "2.6": {
+   "url": "https://sapl.saltodoitarare.pr.leg.br/norma/pesquisar",
+   "frase": "sapl camara municipal de salto do itarare"
+  },
+  "2.7": {
+   "url": "https://www.saltodoitarare.pr.leg.br/faq",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.saltodoitarare.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de"
+  },
+  "2.9": {
+   "url": "https://www.saltodoitarare.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/335718",
+   "frase": "receita prevista x realizada poder legislativo"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144640",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144640",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144623",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144800",
+   "frase": "transferencias financeiras recebidas"
+  },
+  "5.2": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/convenios-e-transferencias/convenios-transferencias-voluntarias-realizadas",
+   "frase": "convenios transferencias voluntarias realizadas"
+  },
+  "5.3": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/convenios-e-transferencias/acordos-firmados-que-nao-envolvam-transferencia-de-recursos-financeiros",
+   "frase": "acordos firmados qu nao envolvam transferencia de recursos financeiros"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/223184",
+   "frase": "servidores e remuneracoes camara dos vereadores"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/223184",
+   "frase": "servidores e remuneracoes camara dos vereadores"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144799",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.4": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/recursos-humanos/estagiarios",
+   "frase": "estagiarios"
+  },
+  "6.5": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/recursos-humanos/servidores-tercerizados",
+   "frase": "servidores tercerizados"
+  },
+  "6.6": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/concursos-publicos-e-testes-seletivos/concurso-publico-2008",
+   "frase": "concurso publico 2008"
+  },
+  "6.7": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/concursos-publicos-e-testes-seletivos/concurso-publico-2008",
+   "frase": "concurso publico 2008"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144659",
+   "frase": "despesas de diarias e viagens"
+  },
+  "7.2": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/210919",
+   "frase": null
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144724",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.2": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/avisos-e-editais-de-licitacao",
+   "frase": "avisos e editais de licitacao"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144724",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144604",
+   "frase": "dispensa de licitacao"
+  },
+  "8.6": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/plano-de-contratacao-anual/plano-de-contratacao-anual-2026-1",
+   "frase": "plano de contratacao anual 2026"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144789",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia#parent-fieldname-text-cb9be4b9e50347e4b447021a90e623b9",
+   "frase": "orcamento e financas"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/agrupador/170455",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/agrupador/144682",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.1": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/obras/informacoes-sobre-as-obras",
+   "frase": "informacoes sobre as obras"
+  },
+  "10.2": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/obras/informacoes-sobre-as-obras",
+   "frase": "informacoes sobre as obras"
+  },
+  "10.3": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/obras/informacoes-sobre-as-obras",
+   "frase": "informacoes sobre as obras"
+  },
+  "10.4": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/obras/obras-paralizadas",
+   "frase": "obras paralizadas"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144771",
+   "frase": "relatorios da lei 4 320/64"
+  },
+  "11.3": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/controle-e-fiscalizacao-do-executivo/controle-e-fiscalizacao-do-executivo",
+   "frase": "controle e fiscalizacao do executivo camara municipal de"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/144775",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.7": {
+   "url": "https://www.saltodoitarare.pr.leg.br/institucional/plano-estrategico-institucional",
+   "frase": "plano estrategico institucional"
+  },
+  "12.1": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia#parent-fieldname-text-cb9be4b9e50347e4b447021a90e623b9",
+   "frase": "orcamento e financas"
+  },
+  "12.2": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia#parent-fieldname-text-cb9be4b9e50347e4b447021a90e623b9",
+   "frase": "orcamento e financas"
+  },
+  "12.3": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia#parent-fieldname-text-cb9be4b9e50347e4b447021a90e623b9",
+   "frase": "orcamento e financas"
+  },
+  "12.5": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "12.9": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://www.saltodoitarare.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de"
+  },
+  "13.2": {
+   "url": "https://www.saltodoitarare.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de"
+  },
+  "13.3": {
+   "url": "https://www.saltodoitarare.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de"
+  },
+  "13.4": {
+   "url": "https://www.saltodoitarare.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de"
+  },
+  "13.5": {
+   "url": "https://www.saltodoitarare.pr.leg.br/",
+   "frase": "pagina inicial camara municipal de"
+  },
+  "14.1": {
+   "url": "https://www.saltodoitarare.pr.leg.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.saltodoitarare.pr.leg.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://www.saltodoitarare.pr.leg.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "15.1": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.2": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/lgpd/politica-de-privacidade-e-protecao-de-dados",
+   "frase": "politica de privacidade e protecao de dados"
+  },
+  "15.3": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/acesso-informacao/solicitacao-acesso-informacao",
+   "frase": null
+  },
+  "15.4": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia#parent-fieldname-text-cb9be4b9e50347e4b447021a90e623b9",
+   "frase": "orcamento e financas"
+  },
+  "15.6": {
+   "url": "https://www.saltodoitarare.pr.leg.br/institucional/pesquisa-e-satisfacao",
+   "frase": "pesquisa e satisfacao"
+  },
+  "20.1": {
+   "url": "https://transparencia.betha.cloud/#/uz9aIX5wmZGbQyzKwgG70g==/consulta/223184",
+   "frase": "servidores e remuneracoes camara dos vereadores"
+  },
+  "20.2": {
+   "url": "https://sapl.saltodoitarare.pr.leg.br/norma/pesquisar?tipo=&numero=&ano=&data_0=&data_1=&data_publicacao_0=&data_publicacao_1=&ementa=&assuntos=&data_vigencia_0=&data_vigencia_1=&orgao=&o=&indexacao=&",
+   "frase": "sapl camara municipal de salto do itarare"
+  },
+  "20.3": {
+   "url": "https://sapl.saltodoitarare.pr.leg.br/materia/pesquisar-materia",
+   "frase": "materias legislativas"
+  },
+  "20.4": {
+   "url": "https://sapl.saltodoitarare.pr.leg.br/sessao/pesquisar-sessao?data_inicio__year=2026",
+   "frase": "sessoes plenarias"
+  },
+  "20.6": {
+   "url": "https://sapl.saltodoitarare.pr.leg.br/sistema/relatorios/atas?data_inicio_0=&data_inicio_1=&pesquisar=Pesquisar",
+   "frase": "sapl camara municipal de salto do itarare"
+  },
+  "20.7": {
+   "url": "https://sapl.saltodoitarare.pr.leg.br/sistema/relatorios/votacoes_nominais?tipo_id=1&numero=&ano=&data_hora_0=&data_hora_1=&pesquisar=Pesquisar",
+   "frase": "sapl camara municipal de salto do itarare"
+  },
+  "20.8": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/controle-e-fiscalizacao-do-executivo/controle-e-fiscalizacao-do-executivo",
+   "frase": "controle e fiscalizacao do executivo camara municipal de"
+  },
+  "20.9": {
+   "url": "https://www.facebook.com/legislativosaltodoitarare?rdid=KBfKDP8O9NK0W9nK&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BD2u7sgxf%2F#",
+   "frase": null
+  },
+  "20.10": {
+   "url": "https://www.saltodoitarare.pr.leg.br/transparencia/verba-indenizatoria/verba-indenizatoria",
+   "frase": "verba indenizatoria"
+  },
+  "20.11": {
+   "url": "https://sapl.saltodoitarare.pr.leg.br/sistema/relatorios/materia-por-autor?tipo=&data_apresentacao_0=&data_apresentacao_1=&autoria__autor=&pesquisar=Pesquisar",
+   "frase": "sapl camara municipal de salto do itarare"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "funcao e definicao camara municipal de",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "galeria de gestores responsaveis",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "1 apresentacao",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "sapl camara municipal de salto do itarare",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "sapl camara municipal de salto do itarare",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "convenios transferencias voluntarias realizadas",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "acordos firmados qu nao envolvam transferencia de recursos financeiros",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores e remuneracoes camara dos vereadores",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes camara dos vereadores",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes camara dos vereadores",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "servidores tercerizados",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "servidores tercerizados",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concursos publicos e testes seletivos",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico 2008",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concursos publicos e testes seletivos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico 2008",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "avisos e editais de licitacao",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "avisos e editais de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "todos os anos camara municipal de",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacao anual 2026",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacao anual 2026",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "orcamento e financas",
+   "recusados"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos pagos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "informacoes sobre as obras",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "informacoes sobre as obras",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "informacoes sobre as obras",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "obras paralizadas",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "relatorios da lei 4 320/64",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "relatorios da lei 4 320/64",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "controle e fiscalizacao do executivo camara municipal de",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "controle e fiscalizacao do executivo camara municipal de",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "plano estrategico institucional",
+   "recusados"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "orcamento e financas",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "orcamento e financas",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "orcamento e financas",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "noticias camara municipal de",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial camara municipal de",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria camara municipal de",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade e protecao de dados",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade e protecao de dados",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "orcamento e financas",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "politica de privacidade e protecao de dados",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa e satisfacao",
+   "recusados"
+  ],
+  [
+   "20.1",
+   "servidores e remuneracoes camara dos vereadores",
+   "recusados"
+  ],
+  [
+   "20.2",
+   "sapl camara municipal de salto do itarare",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "sapl camara municipal de salto do itarare",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "materias legislativas",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "materias legislativas",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "sessoes plenarias",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "sapl camara municipal de salto do itarare",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "sapl camara municipal de salto do itarare",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "sapl camara municipal de salto do itarare",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "sapl camara municipal de salto do itarare",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "controle e fiscalizacao do executivo camara municipal de",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "controle e fiscalizacao do executivo camara municipal de",
+   "aceitos"
+  ],
+  [
+   "20.10",
+   "verba indenizatoria",
+   "aceitos"
+  ],
+  [
+   "20.10",
+   "verba indenizatoria",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "sapl camara municipal de salto do itarare",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "sapl camara municipal de salto do itarare",
+   "aceitos"
+  ]
+ ],
+ "residuo": -6.84,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 06:00:37"
+}
