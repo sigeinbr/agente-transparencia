@@ -178,6 +178,19 @@ A maior parte da manutenção é de dados e regras, não de código. Toda mudan�
 - Nos relatórios, só endereços `http(s)` viram link clicável. Os links da base do PNTP são digitados pelos órgãos e trazem também `javascript:` e `file:///`.
 - Antes de commit, rodar `5-testes.bat`. Se um erro aparecer durante uma avaliação, o detalhe completo fica na janela preta e em `/api/status`.
 
+## Rodada de aprendizado
+
+`6-aprender.bat` (ou `ferramentas/aprender.py`) junta num comando o que faz o sistema melhorar com o uso:
+
+1. Conta o que chegou desde a última rodada (avaliações, correções da equipe, decisões sobre regras).
+2. Recalibra a nota prevista (`calibracao.py recalibrar`; só grava evento se alguma diferença mudou).
+3. Mede o sistema em todos os órgãos avaliados por completo que têm nota oficial, os da calibração e os do dia a dia em `relatorios/`: concordância critério a critério e erro da nota prevista, sem usar o resultado que se quer prever (o próprio órgão fica fora da faixa; o histórico é o do ciclo anterior).
+4. Compara com a medição anterior e avisa se piorou (erro da nota prevista mais de 0,5 ponto acima, ou concordância mais de 0,5 ponto percentual abaixo).
+5. Exporta as divergências por critério para a revisão do Claude.
+6. Grava o resumo (só números gerais) em `aprendizado/medicoes/`, que vai para o Git, e os detalhes em `relatorios/calibracao/aprendizado_<data>.md`, que fica no computador.
+
+Depois, numa sessão do Claude Code, "revisar o aprendizado" segue o roteiro do `CLAUDE.md`: propostas de regra, teste, aplicação só do que tem ganho medido, nova medição. A primeira rodada (19/12/2026): 62 órgãos, concordância de 77,9%, erro médio da nota prevista de 9,19 pontos (mediana 7,17), oficial dentro da faixa em 48.
+
 ## Revisão das regras com o Claude
 
 `ferramentas/revisao_regras.py` melhora as palavras e exclusões do `criterios.json` usando as divergências da

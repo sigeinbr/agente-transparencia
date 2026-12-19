@@ -252,9 +252,13 @@ def recalibrar():
         r = avaliacao.avaliar(dict(col), datetime.date.fromisoformat(data) if data else datetime.date.today())
         saida[chave] = {"diferenca": round(of["indice"] - r["indice_provavel"], 2), "tecnica": r["indice"]}
         print("%-45s técnica %5.1f  provável sem faixa %5.1f  oficial %5.2f" % (chave, r["indice"], r["indice_provavel"], of["indice"]))
-    if saida:
-        aprendizado._gravar_evento("recalibracao", residuos=saida)
-    print("%d órgãos recalibrados." % len(saida))
+    atuais = aprendizado.residuos()
+    mudou = {k: v for k, v in saida.items() if (atuais.get(k) or {}).get("diferenca") != v["diferenca"]
+             or (atuais.get(k) or {}).get("tecnica") != v["tecnica"]}
+    if mudou:
+        aprendizado._gravar_evento("recalibracao", residuos=mudou)
+    print("%d órgãos recalibrados (%d mudaram)." % (len(saida), len(mudou)))
+    return mudou
 
 
 if __name__ == "__main__":

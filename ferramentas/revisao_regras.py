@@ -56,13 +56,18 @@ def _gravar(caminho, dados):
 
 
 def _coletas():
-    """A coleta mais recente de cada órgão avaliado por completo na calibração, com a avaliação oficial."""
+    """A coleta mais recente de cada órgão avaliado por completo (calibração e avaliações do dia a dia em relatorios/),
+    com a avaliação oficial. Cresce com o uso: cada avaliação nova entra na medição."""
     import oficial
     vistos, saida = set(), []
-    for a in sorted(glob.glob(os.path.join(PASTA_CAL, "*_completa.json")), reverse=True):
-        d = _ler(a)
-        col = d.get("coleta") or (d.get("resultado") or {}).get("coleta")
-        if not col:
+    arqs = glob.glob(os.path.join(PASTA_CAL, "*_completa.json")) + glob.glob(os.path.join(RAIZ, "relatorios", "*.json"))
+    for a in sorted(arqs, key=os.path.getmtime, reverse=True):
+        try:
+            d = _ler(a)
+        except (OSError, ValueError):
+            continue
+        col = d.get("coleta") if isinstance(d, dict) else None
+        if not col or not col.get("nos") or col.get("site_bloqueado"):
             continue
         chave = (col["cidade"], col["uf"], col["poder"])
         if chave in vistos:

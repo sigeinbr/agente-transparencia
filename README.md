@@ -27,6 +27,8 @@ Antes de enviar uma mudança de código ao Git, rode `5-testes.bat` (menos de 1 
 | `app/dados/` | Dados abertos do PNTP 2026 compactados (notas, respostas e datas) |
 | `app/index.html` | Tela do programa |
 | `testes/` | Testes automáticos do motor e do servidor (`5-testes.bat`) |
+| `ferramentas/aprender.py` | Rodada de aprendizado (`6-aprender.bat`): recalibra, mede contra o PNTP e prepara a revisão do Claude |
+| `CLAUDE.md` | Roteiro que as sessões do Claude Code seguem neste projeto |
 | `requirements.txt` | Versões fixas dos componentes instalados pelo `1-instalar.bat` |
 
 ## Documentação

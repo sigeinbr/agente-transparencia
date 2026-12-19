@@ -1,0 +1,21 @@
+{
+ "quando": "2026-12-19 11:54:11",
+ "orgaos": 62,
+ "concordancia": 0.7794,
+ "classes": {
+  "ambos_sim": 2917,
+  "tribunal_recusou": 629,
+  "ambos_nao": 1311,
+  "orgao_nao_declarou": 340,
+  "robo_nao_achou": 228
+ },
+ "erro_prevista": 9.19,
+ "mediana_prevista": 7.17,
+ "vies_prevista": 1.79,
+ "erro_tecnica": 15.5,
+ "dentro_da_faixa": 48,
+ "novidades": {
+  "avaliacao": 63,
+  "recalibracao": 1
+ }
+}

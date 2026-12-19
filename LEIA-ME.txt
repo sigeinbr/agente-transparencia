@@ -66,3 +66,13 @@ Calibração com o PNTP (deixar rodando à noite)
  - Pode fechar a janela a qualquer momento: na próxima vez ele continua de onde parou.
  - No fim gera relatorios\calibracao\resultado_(data).html com o erro das notas e as sugestões de ajuste.
  - Para gerar outra lista: .venv\Scripts\python.exe ferramentas\gerar_lista_calibracao.py 150 60
+
+Rodada de aprendizado (uma vez por semana, ou depois de várias avaliações)
+-------------------------------------------------------------------------
+ - Faça o Pull no GitHub Desktop e dê dois cliques em 6-aprender.bat (alguns minutos).
+ - Ele recalibra a nota prevista, mede o sistema contra o PNTP, compara com a rodada anterior
+   e avisa se algo piorou. Cada avaliação nova feita pela equipe entra na medição.
+ - Depois, numa sessão do Claude Code nesta pasta, peça: revisar o aprendizado.
+   O Claude revisa as divergências e as correções da equipe, testa as regras novas e só mantém
+   as que melhoram a medição.
+ - No fim, commit e push da pasta aprendizado no GitHub Desktop.
