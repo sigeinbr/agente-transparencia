@@ -11,6 +11,13 @@ Etapas (os arquivos ficam em relatorios/piloto_ia/, fora do Git):
   python ferramentas/piloto_ia.py buscar            baixa as respostas do lote, quando ele terminar
   python ferramentas/piloto_ia.py analisar          compara IA × PNTP e gera o relatório HTML
 
+Sem API paga (pelo plano do Claude, numa sessão do Claude Code):
+  python ferramentas/piloto_ia.py exportar [n]      sorteia n casos (metade aceitos, metade recusados; padrão 200)
+  python ferramentas/piloto_ia.py exportar 11,16    ou: todos os casos ainda não julgados dessas dimensões
+                                                    e grava as partes em relatorios/piloto_ia/plano/
+  (o Claude Code lê cada parte_XX.md e grava a resposta em parte_XX.resp.json)
+  python ferramentas/piloto_ia.py importar          junta as respostas das partes em respostas.json
+
 A IA nunca vê a resposta do PNTP: só o critério, a data da avaliação oficial e o texto da página.
 Login da API: `ant auth login` (ou a variável ANTHROPIC_API_KEY).
 """
@@ -296,6 +303,76 @@ def buscar():
     print("Respostas: %d. Tokens: %s. Custo aproximado: US$ %.2f" % (len(respostas), dict(uso), info["custo_usd"]))
 
 
+PLANO = os.path.join(PASTA, "plano")
+CAMPOS = ("atende", "confianca", "motivo", "trecho")
+
+
+def exportar(n=None, dimensoes=None):
+    """Grava casos em partes para o Claude Code julgar pelo plano (sem API paga).
+
+    Sem dimensões: sorteia uma amostra equilibrada de n casos. Com dimensões (ex.: "11,16,17"): todos os casos
+    dessas dimensões que ainda não foram julgados. As amostras anteriores continuam valendo na importação."""
+    import random
+    n = n or 200
+    casos, paginas = _selecionar()
+    sorteio = random.Random(2026)
+    anteriores = set(_ler(os.path.join(PLANO, "amostra.json"))["ids"]) if os.path.exists(os.path.join(PLANO, "amostra.json")) else set()
+    if dimensoes:
+        julgados = set(_ler(RESPOSTAS)) if os.path.exists(RESPOSTAS) else set()
+        amostra = [c for c in casos if c["criterio"].split(".")[0] in dimensoes and c["id"] not in julgados]
+    else:
+        aceitos = [c for c in casos if c["tribunal_aceitou"]]
+        recusados = [c for c in casos if not c["tribunal_aceitou"]]
+        amostra = sorteio.sample(aceitos, min(len(aceitos), (n + 1) // 2)) + sorteio.sample(recusados, min(len(recusados), n // 2))
+    sorteio.shuffle(amostra)  # a ordem não revela a resposta do Tribunal
+    os.makedirs(PLANO, exist_ok=True)
+    for f in glob.glob(os.path.join(PLANO, "parte_*")):
+        os.remove(f)
+    por_parte = 40
+    formato = ('{"<id do caso>": {"atende": true ou false, "confianca": "alta" | "media" | "baixa", '
+               '"motivo": "...", "trecho": "..."}, ...}')
+    for i in range(0, len(amostra), por_parte):
+        parte = amostra[i:i + por_parte]
+        nome = "parte_%02d" % (i // por_parte + 1)
+        corpo = ["# %s: %d casos\n\n## Instruções\n\n%s\n\nJulgue cada caso de forma independente, só pelo texto "
+                 "dele. Grave a resposta em `%s.resp.json`, nesta mesma pasta, em UTF-8, no formato:\n\n%s\n\n"
+                 % (nome, len(parte), SISTEMA, nome, formato)]
+        for c in parte:
+            corpo.append("---\n\n## CASO %s\n\n%s\n\n" % (c["id"], _mensagem(c, paginas[c["url"]])))
+        with open(os.path.join(PLANO, nome + ".md"), "w", encoding="utf-8") as f:
+            f.write("".join(corpo))
+    _gravar(os.path.join(PLANO, "amostra.json"), {"ids": sorted(anteriores | {c["id"] for c in amostra})})
+    print("Amostra: %d casos (%d aceitos e %d recusados pelo Tribunal), em %d partes, em %s"
+          % (len(amostra), sum(c["tribunal_aceitou"] for c in amostra), sum(not c["tribunal_aceitou"] for c in amostra),
+             (len(amostra) + por_parte - 1) // por_parte, PLANO))
+
+
+def importar():
+    """Junta as respostas das partes julgadas pelo Claude Code em respostas.json (as da API, se houver, ficam)."""
+    ids = set(_ler(os.path.join(PLANO, "amostra.json"))["ids"])
+    respostas = _ler(RESPOSTAS) if os.path.exists(RESPOSTAS) else {}
+    novas, problemas = 0, []
+    for arq in sorted(glob.glob(os.path.join(PLANO, "parte_*.resp.json"))):
+        try:
+            dados = _ler(arq)
+        except ValueError as e:
+            problemas.append("%s: JSON inválido (%s)" % (os.path.basename(arq), e))
+            continue
+        for cid, r in dados.items():
+            if cid not in ids:
+                problemas.append("%s: caso desconhecido %s" % (os.path.basename(arq), cid))
+            elif not isinstance(r, dict) or not isinstance(r.get("atende"), bool):
+                problemas.append("%s: resposta sem 'atende' em %s" % (os.path.basename(arq), cid))
+            else:
+                respostas[cid] = dict({k: r.get(k, "") for k in CAMPOS}, fonte="plano")
+                novas += 1
+    _gravar(RESPOSTAS, respostas)
+    faltam = sorted(ids - set(respostas))
+    print("Importadas %d respostas. Faltam %d casos da amostra." % (novas, len(faltam)))
+    for p in problemas[:20]:
+        print("  aviso:", p)
+
+
 def analisar():
     """IA × Tribunal, caso a caso, e o efeito na nota de cada órgão."""
     import avaliacao
@@ -310,18 +387,25 @@ def analisar():
     for c in casos:
         porcrit[c["criterio"]][(c["tribunal_aceitou"], respostas[c["id"]]["atende"])] += 1
 
-    # nota com a IA: critérios que a IA recusou valem zero; o resto fica como a nota técnica
+    # nota com a IA: critérios que a IA recusou valem zero; o resto fica como a nota técnica.
+    # Numa amostra, o caso não julgado entra pela taxa de recusa da IA nos casos da mesma resposta do Tribunal
+    # (estimativa: a IA continua sem ver a resposta do Tribunal de nenhum caso que julgou).
+    taxa = {t: sum(not respostas[c["id"]]["atende"] for c in casos if c["tribunal_aceitou"] == t)
+            / max(1, sum(c["tribunal_aceitou"] == t for c in casos)) for t in (True, False)}
     notas = []
     julgados = collections.defaultdict(dict)
-    for c in casos:
-        julgados[c["orgao"]][c["criterio"]] = respostas[c["id"]]["atende"]
+    for c in dados["casos"]:
+        r_ = respostas.get(c["id"])
+        julgados[c["orgao"]][c["criterio"]] = (
+            (0.0 if r_["atende"] else 1.0) if r_ and "erro" not in r_ else taxa[c["tribunal_aceitou"]])
+    estimado = len(casos) < len(dados["casos"])
     for o in dados["orgaos"]:
         if o["orgao"] not in julgados:
             continue
         col = _ler(os.path.join(RAIZ, "relatorios", "calibracao", o["arquivo"]))["coleta"]
         r = avaliacao.avaliar(dict(col), datetime.date.fromisoformat(o["data_oficial"]))
-        perda = sum(x.get("peso_indice", 0) * x.get("nota", 0) for x in r["resultados"]
-                    if julgados[o["orgao"]].get(x["id"]) is False)
+        perda = sum(x.get("peso_indice", 0) * x.get("nota", 0) * julgados[o["orgao"]].get(x["id"], 0.0)
+                    for x in r["resultados"])
         notas.append(dict(o, tecnica_data=r["indice"], com_ia=r["indice"] - perda))
 
     def erro(chave):
@@ -352,12 +436,18 @@ td,th{border:1px solid #ccc;padding:4px 8px;text-align:left;font-size:14px}th{ba
 Acerto do robô (aceita tudo o que achou): %.1f%%.</p>
 <table><tr><th></th><th>IA aceitou</th><th>IA recusou</th></tr>
 <tr><th>Tribunal aceitou</th><td>%d</td><td>%d</td></tr><tr><th>Tribunal recusou</th><td>%d</td><td>%d</td></tr></table>
-<p>Erro médio da nota em relação à oficial: técnica %.1f · provável %.1f · <b>com a IA %.1f</b> pontos.</p>
+<p>Erro médio da nota em relação à oficial: técnica %.1f · provável %.1f · <b>com a IA %.1f</b> pontos.%s</p>
 <h2>Notas por órgão</h2><table><tr><th>Órgão</th><th>Técnica</th><th>Provável</th><th>Com a IA</th><th>Oficial</th></tr>%s</table>
 <h2>Por critério</h2><table><tr><th>Critério</th><th>Ambos aceitaram</th><th>IA recusou o aceito</th><th>Ambos recusaram</th><th>IA aceitou o recusado</th></tr>%s</table>
 <h2>Divergências IA × Tribunal</h2><table><tr><th>Órgão</th><th>Critério</th><th>Tribunal</th><th>Página</th><th>Motivo da IA</th></tr>%s</table>
 """ % (len(casos), 100 * acerto, 100 * base, mat[(True, True)], mat[(True, False)], mat[(False, True)], mat[(False, False)],
-            erro("tecnica_data"), erro("provavel"), erro("com_ia"), linhas_n, linhas, exemplos))
+            erro("tecnica_data"), erro("provavel"), erro("com_ia"),
+            " A nota com a IA é <b>estimada</b>: a amostra julgada tem %d de %d casos, e os demais entram pela taxa "
+            "de recusa da IA (%.0f%% dos aceitos pelo Tribunal, %.0f%% dos recusados)."
+            % (len(casos), len(dados["casos"]), 100 * taxa[True], 100 * taxa[False]) if estimado else "",
+            linhas_n, linhas, exemplos))
+    print("IA recusa %.0f%% dos aceitos e %.0f%% dos recusados pelo Tribunal%s"
+          % (100 * taxa[True], 100 * taxa[False], " (nota com IA estimada)" if estimado else ""))
     print("Casos %d | acerto IA %.1f%% | robô %.1f%% | erro médio: técnica %.1f, provável %.1f, com IA %.1f | %s"
           % (len(casos), 100 * acerto, 100 * base, erro("tecnica_data"), erro("provavel"), erro("com_ia"), saida))
 
@@ -366,7 +456,9 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     arg = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else None
     acoes = {"montar": montar, "baixar": lambda: baixar(len(sys.argv) > 2 and sys.argv[2] == "vazias"),"analisar": analisar, "buscar": buscar,
-             "tokens": lambda: tokens(arg), "julgar": lambda: julgar(arg)}
+             "tokens": lambda: tokens(arg), "julgar": lambda: julgar(arg),
+             "exportar": lambda: exportar(arg, None if arg or len(sys.argv) < 3 else set(sys.argv[2].split(","))),
+             "importar": importar}
     if cmd not in acoes:
         sys.exit(__doc__)
     acoes[cmd]()
