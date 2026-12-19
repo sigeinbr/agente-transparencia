@@ -7,6 +7,7 @@ import datetime
 import os
 import sys
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "app"))
 
@@ -142,6 +143,53 @@ class AvaliacaoCompletaTest(unittest.TestCase):
         no = pagina("https://transparencia.betha.cloud/#/abc/consulta/123", "Receitas", atualizado_em="2026-12-15",
                     anos=[2023, 2024, 2025, 2026], filtros=3, exporta=True, registros=120)
         self.assertGreater(av.avaliar(coleta_com(no), HOJE)["indice"], vazio)
+
+
+class NotaPrevistaTest(unittest.TestCase):
+    """Nota prevista com o histórico do órgão e o novo relatório do cliente."""
+
+    def resultados(self):
+        return [{"id": "1.1", "status": "atende", "nota": 1.0, "peso_indice": 50.0},
+                {"id": "1.2", "status": "nao_encontrado", "nota": 0.0, "peso_indice": 50.0}]
+
+    def test_sem_historico_fica_a_nota_provavel(self):
+        fx = {"provavel": 60.0, "min": 50.0, "max": 70.0}
+        with mock.patch.object(av, "_historico_orgao", return_value=None):
+            self.assertEqual(av._previsao(fx, self.resultados(), {})["provavel"], 60.0)
+
+    def test_combina_com_o_historico(self):
+        fx = {"provavel": 60.0, "min": 50.0, "max": 70.0}
+        hist = (80.0, {"1.1": "TTTT", "1.2": "FFNF"}, 2026)
+        with mock.patch.object(av, "_historico_orgao", return_value=hist):
+            r = av._previsao(fx, self.resultados(), {})
+        h = 50 * 1.0 * av.TRANSICOES[(True, "contou")] + 50 * av.TRANSICOES[(False, "nao_declarou")]
+        esperado = 0.4 * 60 + 0.4 * h + 0.2 * 80
+        self.assertAlmostEqual(r["provavel"], round(esperado, 1))
+        self.assertAlmostEqual(r["max"] - r["min"], 20.0, places=1)  # a faixa só é deslocada
+        self.assertEqual(r["componentes"]["ciclo"], 2026)
+
+    def test_estado_do_ciclo(self):
+        self.assertEqual(av._estado_ciclo("TTTT"), "contou")
+        self.assertEqual(av._estado_ciclo("TFNF"), "recusado")
+        self.assertEqual(av._estado_ciclo("FFNF"), "nao_declarou")
+        self.assertEqual(av._estado_ciclo(None), "ausente")
+
+    def test_risco_de_recusa(self):
+        res = {"coleta": {"uf": "ZZ", "poder": "rpps"}, "resultados": [
+            {"id": "4.2", "texto": "x", "classe": "E", "status": "atende", "nota": 1.0, "peso_indice": 3.0, "etapa": "TFNF"},
+            {"id": "4.3", "texto": "y", "classe": "O", "status": "atende", "nota": 1.0, "peso_indice": 2.0, "etapa": "TTTT"}]}
+        self.assertEqual([x["id"] for x in av._riscos_tribunal(res)], ["4.2"])
+
+    def test_nome_do_orgao_ignora_titulo_de_pagina(self):
+        col = {"poder": "executivo", "cidade": "Resende"}
+        self.assertEqual(av._nome_orgao(dict(col, orgao="Home - Prefeitura de Resende")), "Prefeitura Municipal de Resende")
+        self.assertEqual(av._nome_orgao(dict(col, orgao="Câmara Municipal de Pinheiral/RJ")), "Câmara Municipal de Pinheiral/RJ")
+
+    def test_relatorio_do_cliente_mostra_nota_prevista(self):
+        h = av.gerar_html_cliente(av.avaliar(coleta_com(), HOJE))
+        self.assertIn("Nota prevista no PNTP", h)
+        self.assertIn("Potencial do portal", h)
+        self.assertIn("O que fazer para subir a nota", h)
 
 
 if __name__ == "__main__":

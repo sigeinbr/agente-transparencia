@@ -31,6 +31,11 @@ import time
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "app"))
+import avaliacao  # noqa: E402
+import oficial  # noqa: E402
+
+# a nota prevista é comparada com a nota oficial do ciclo atual: o histórico usado nela tem de ser do ciclo anterior
+avaliacao.PREVER_COM_CICLO = oficial.CICLO - 1
 PASTA_CAL = os.path.join(RAIZ, "relatorios", "calibracao")
 LISTA = os.path.join(RAIZ, "ferramentas", "lista_calibracao.csv")
 

@@ -4,6 +4,7 @@ Abre uma tela no navegador (http://127.0.0.1:8765) onde se escolhe a cidade e o
 poder. O robô roda em segundo plano e o relatório fica salvo na pasta 'relatorios'.
 """
 import datetime
+import html
 import json
 import os
 import re
@@ -323,6 +324,23 @@ class Tela(BaseHTTPRequestHandler):
             if re.fullmatch(r"[\w.\-]+\.html", nome) and os.path.exists(caminho):
                 with open(caminho, encoding="utf-8") as f:
                     return self.responder(f.read(), "text/html; charset=utf-8")
+            html_cliente = caminho[:-4] + ".html"
+            if re.fullmatch(r"[\w.\-]+_cliente\.pdf", nome) and os.path.exists(html_cliente):
+                try:
+                    import pdf
+                    pdf.atualizado(html_cliente, caminho)  # gera na hora (ou de novo, se o relatório mudou)
+                except Exception as erro:
+                    return self.responder("<p>Não foi possível gerar o PDF: %s</p>" % html.escape(str(erro)),
+                                          "text/html; charset=utf-8", codigo=500)
+                with open(caminho, "rb") as f:
+                    corpo = f.read()
+                self.send_response(200)
+                self.send_header("Content-Type", "application/pdf")
+                self.send_header("Content-Disposition", 'attachment; filename="%s"' % nome)
+                self.send_header("Content-Length", str(len(corpo)))
+                self.end_headers()
+                self.wfile.write(corpo)
+                return
             if re.fullmatch(r"[\w.\-]+\.csv", nome) and os.path.exists(caminho):
                 with open(caminho, "rb") as f:
                     corpo = f.read()

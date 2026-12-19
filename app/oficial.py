@@ -161,7 +161,7 @@ def historico(ent_id, nome, uf, poder_pntp, anos=3):
         if not a:
             continue
         et = _carregar("etapas_%d.json.gz" % ano).get("entidades", {}).get(chave, {})
-        saida.append({"ano": ano, "indice": a.get("indice"), "nivel": a.get("nivel"),
+        saida.append({"ano": ano, "indice": a.get("indice"), "nivel": a.get("nivel"), "etapas": et,
                       "nao_declarados": sorted((c for c, cod in et.items() if cod[:1] in ("F", "N")),
                                                key=lambda c: [int(x) for x in c.split(".")]),
                       "recusados": sorted((c for c, cod in et.items() if cod[:1] == "T" and cod[-1:] == "F"),

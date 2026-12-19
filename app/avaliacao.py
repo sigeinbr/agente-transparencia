@@ -92,6 +92,59 @@ FAIXAS_TECNICA = ((0, 75), (75, 85), (85, 101))
 MIN_POR_FAIXA = 8
 
 
+# Nota prevista: combina a nota provável (acima) com o histórico do órgão no último ciclo oficial, critério a critério,
+# e com a nota oficial desse ciclo. Calibração de 19/12/2026, 62 órgãos, prevendo 2026 só com dados de 2025 e deixando
+# um órgão de fora por vez: erro médio de 10,6 (só a nota provável) para 9,1 pontos.
+PESOS_PREVISAO = {"provavel": 0.4, "historico": 0.4, "oficial_anterior": 0.2}
+# Chance de o critério contar na avaliação oficial seguinte, conforme o robô achou ou não e o que aconteceu com ele no
+# ciclo anterior (contou, recusado pelo Tribunal, não declarado pelo órgão, ausente). Mesma calibração.
+TRANSICOES = {
+    (True, "contou"): 0.86, (True, "recusado"): 0.59, (True, "nao_declarou"): 0.50, (True, "ausente"): 0.55,
+    (False, "contou"): 0.36, (False, "recusado"): 0.07, (False, "nao_declarou"): 0.07, (False, "ausente"): 0.18,
+}
+PREVER_COM_CICLO = None  # ciclo oficial usado como histórico; None = o mais recente. A calibração usa o anterior ao comparado.
+
+
+def _estado_ciclo(cod):
+    if not cod:
+        return "ausente"
+    if cod[-1:] == "T":
+        return "contou"
+    return "recusado" if cod[:1] == "T" else "nao_declarou"
+
+
+def _historico_orgao(coleta):
+    """(nota oficial, etapas por critério) do ciclo usado como histórico, ou None."""
+    try:
+        import oficial
+        of = oficial.buscar(coleta["cidade"], coleta["uf"], coleta["poder"])
+    except Exception:
+        return None
+    if not of:
+        return None
+    if PREVER_COM_CICLO in (None, of.get("ciclo")):
+        return (of.get("indice"), of.get("etapas") or {}, of.get("ciclo")) if of.get("etapas") else None
+    h = next((h for h in of.get("historico") or [] if h.get("ano") == PREVER_COM_CICLO), None)
+    return (h.get("indice"), h.get("etapas") or {}, h["ano"]) if h and h.get("etapas") else None
+
+
+def _previsao(fx, resultados, coleta):
+    """Nota prevista e faixa: a nota provável combinada com o histórico do órgão. Sem histórico, fica a nota provável."""
+    base = _historico_orgao(coleta)
+    if not base or base[0] is None:
+        return dict(fx, componentes=None)
+    ind_ant, etapas, ciclo = base
+    hist = sum(r["peso_indice"] * (r["nota"] if r["status"] in ("atende", "parcial") else 1.0)
+               * TRANSICOES[(r["status"] in ("atende", "parcial"), _estado_ciclo(etapas.get(r["id"])))]
+               for r in resultados if "peso_indice" in r)
+    p = PESOS_PREVISAO
+    prev = p["provavel"] * fx["provavel"] + p["historico"] * hist + p["oficial_anterior"] * ind_ant
+    d = prev - fx["provavel"]
+    lim = lambda v: round(max(0.0, min(100.0, v)), 1)
+    return dict(fx, provavel=lim(prev), min=lim(fx["min"] + d), max=lim(fx["max"] + d),
+                componentes={"provavel": fx["provavel"], "historico": round(hist, 1), "oficial_anterior": ind_ant, "ciclo": ciclo})
+
+
 def _faixa(indice, tecnica=None, orgao=None):
     """Faixa provável da nota numa avaliação oficial do PNTP: a nota do sistema ajustada pela diferença
     observada entre sistema e avaliadores oficiais nos órgãos calibrados. Usa os órgãos com nota técnica parecida
@@ -656,7 +709,7 @@ def avaliar(coleta, hoje=None):
         "indice_provavel": indice_provavel,
         "ajuste_tribunal": round(ajuste_tribunal, 1),
         "aceite_tribunal_uf": aceite_uf,
-        "faixa": _faixa(indice_provavel, indice, _chave_orgao(coleta)),
+        "faixa": _previsao(_faixa(indice_provavel, indice, _chave_orgao(coleta)), resultados, coleta),
         "plano": _plano(indice, essenciais_ok, [r for r in essenciais if r.get("nota_itens", r["nota"]) < 0.999], contam),
     }
 
@@ -903,9 +956,9 @@ def _secao_etapas(res, cliente=False):
             return ""
         linhas = "".join("<li><b>%s</b> %s <span class='tag %s'>%s</span> <span class='ganho'>%s pts</span></li>" % (
             _e(x["id"]), _e(x["texto"]), x["classe"], NOME_CLASSE[x["classe"]], _pts(x["pontos"])) for x in nd)
-        return ("<section><h2>Pontos que o órgão deixou de ganhar no PNTP %s</h2>"
+        return ("<h3>3. Declarar no questionário do PNTP (PNTP %s)</h3>"
                 "<p>Estas informações já estão publicadas, mas o órgão respondeu “não” no questionário do PNTP. "
-                "Basta declará-las, com o link, no próximo ciclo: juntas valem cerca de <b>%s pontos</b> no índice.</p><ul>%s</ul></section>") % (
+                "Basta declará-las, com o link, no próximo ciclo: juntas valem cerca de <b>%s pontos</b> no índice.</p><ul>%s</ul>") % (
             of.get("ciclo", ""), ("%.1f" % p["nao_declarado"]).replace(".", ","), linhas)
 
     def tabela(itens, extra=False):
@@ -1009,11 +1062,19 @@ def _card_faixa(res):
                  _e(res["coleta"].get("uf")), round(100 * au), ("%.1f" % res.get("ajuste_tribunal", 0)).replace(".", ","))) if au else ""
     ft = fx.get("faixa_tecnica")
     quais = ("órgãos com nota técnica entre %d%% e %d%%" % tuple(ft)) if ft else "órgãos"
-    return ('<div class="card"><div>Nota provável no PNTP</div><div class="nota" style="color:#1d3557">{p}%</div>'
+    comp = fx.get("componentes")
+    if comp:
+        rigor += ("Nota prevista = 40%% da nota provável sem histórico (%s%%) + 40%% do histórico do órgão no PNTP %s, critério a "
+                  "critério (%s%%) + 20%% da nota oficial %s (%s%%). " % (
+                      _br(comp["provavel"]), comp["ciclo"], _br(comp["historico"]), comp["ciclo"], _br(comp["oficial_anterior"])))
+    nv = nivel(fx["provavel"], res.get("essenciais_ok"))
+    return ('<div class="card"><div>Nota prevista no PNTP</div><div class="nota" style="color:#1d3557">{p}%</div>'
+            '<div class="nivel" style="color:{cn}">{nv}</div>'
             '<small>{rigor}Faixa: entre <b>{a}%</b> e <b>{b}%</b> (diferença medida em {n} {quais} com nota oficial). '
             'Se o órgão deixar de declarar o que publica, a nota oficial fica abaixo da faixa.</small></div>').format(
         p=("%.1f" % fx["provavel"]).replace(".", ","), a=("%.1f" % fx["min"]).replace(".", ","), rigor=rigor,
-        b=("%.1f" % fx["max"]).replace(".", ","), n=fx.get("amostras") or "vários", quais=quais)
+        b=("%.1f" % fx["max"]).replace(".", ","), n=fx.get("amostras") or "vários", quais=quais,
+        nv=_e(nv), cn=COR_NIVEL.get(nv, "#555"))
 
 
 def _chave_orgao(col):
@@ -1343,8 +1404,10 @@ def declaracao(cid, orgao, cidade, uf, hoje=None):
 
 
 def _nome_orgao(col):
-    if col.get("orgao"):
-        return col["orgao"]
+    # o nome lido do site só vale quando parece nome de órgão (não título de página, como "Home - Prefeitura de X")
+    o = (col.get("orgao") or "").strip()
+    if o and " - " not in o and " | " not in o and re.match(r"(prefeitura|camara|instituto|fundo|municipio)\b", norm(o)):
+        return o
     base = {"executivo": "Prefeitura Municipal de ", "camara": "Câmara Municipal de ", "rpps": "Instituto de Previdência de "}
     return base.get(col.get("poder"), "") + col.get("cidade", "")
 
@@ -1410,7 +1473,30 @@ def _secao_plano(res, cliente=False):
     if not pl.get("pendencias"):
         return "<p>Nenhuma pendência encontrada.</p>"
     topo = ""
-    if pl.get("proxima"):
+    corrigir = set(pl.get("corrigir", []))
+    if cliente:  # metas pela nota prevista, não pela nota do portal
+        prev = (res.get("faixa") or {}).get("provavel", res["indice"])
+        prox = next(((v, n) for v, n in FAIXAS if v > prev), None)
+        corrigir = set()
+        if prox:
+            falta, acum = prox[0] - prev, 0.0
+            for p in pl["pendencias"]:
+                if acum * FRACAO_CONTA >= falta:
+                    break
+                corrigir.add(p["id"])
+                acum += p["ganho"]
+            texto = ("<p class='meta'>Nota prevista: <b>%s%%</b>. Próximo nível: <b>%s</b> (%d%%), faltam <b>%s pontos</b>. "
+                     "Pela experiência dos últimos ciclos, cerca de 6 em cada 10 pontos que se publicam passam a contar na "
+                     "avaliação oficial. " % (_br(prev), _e(prox[1]), prox[0], _br(falta)))
+            if acum * FRACAO_CONTA >= falta:
+                texto += "Os itens marcados com ★ são os que, juntos, devem bastar para chegar lá.</p>"
+            else:
+                corrigir = set()
+                texto += ("Publicar tudo o que falta soma %s pontos no portal (cerca de %s na nota prevista): para chegar lá é "
+                          "preciso também reforçar o conteúdo e declarar no questionário (itens 2 e 3 abaixo).</p>"
+                          % (_br(acum), _br(acum * FRACAO_CONTA)))
+            topo = texto
+    elif pl.get("proxima"):
         if pl["faltam"] <= 0:
             topo = ("<p class='meta'>A nota já alcança o nível <b>%s</b> (%d%%), mas o selo depende de cumprir 100%% dos "
                     "critérios essenciais (marcados com ★).</p>" % (_e(pl["proxima"]), pl["alvo"]))
@@ -1429,15 +1515,63 @@ def _secao_plano(res, cliente=False):
     linhas = []
     lim = 25 if cliente else 40
     for p in pl["pendencias"][:lim]:
-        estrela = "★ " if p["id"] in pl.get("corrigir", []) else ""
+        estrela = "★ " if p["id"] in corrigir else ""
         acao = " ".join(p["melhorias"]) or "Publicar a informação."
         if p["declaravel"]:
             acao += " <i>Se não houve o fato no período, publique a declaração de inexistência (modelo abaixo).</i>"
         linhas.append("<tr><td>%s%s</td><td>%s <span class='tag %s'>%s</span></td><td>%s</td><td class='ganho'>+%.1f</td></tr>"
                       % (estrela, _e(p["id"]), _e(p["texto"]) + _icone_ajuda(p["id"], (res.get("coleta") or {}).get("poder", "executivo")),
                          p["classe"], NOME_CLASSE[p["classe"]], acao, p["ganho"]))
-    return topo + ("<table class='crit'><tr><th>Nº</th><th>Critério</th><th>O que fazer</th><th>Pontos</th></tr>%s</table>"
-                   % "".join(linhas))
+    return topo + ("<table class='crit'><tr><th>Nº</th><th>Critério</th><th>O que fazer</th><th>%s</th></tr>%s</table>"
+                   % ("Pontos no portal" if cliente else "Pontos", "".join(linhas)))
+
+
+FRACAO_CONTA = 0.6  # do que o robô acha e não contava no ciclo anterior, 50% a 65% contou no ciclo seguinte (TRANSICOES)
+
+
+def _br(v):
+    return ("%.1f" % v).replace(".", ",")
+
+
+def _riscos_tribunal(res):
+    """Critérios publicados que podem não contar: o Tribunal recusou no último ciclo, ou o Tribunal da UF aceita pouco."""
+    col = res["coleta"]
+    try:
+        import oficial
+    except Exception:
+        oficial = None
+    saida = []
+    for r in res.get("resultados", []):
+        if r["status"] not in ("atende", "parcial") or "peso_indice" not in r:
+            continue
+        cod = r.get("etapa") or ""
+        aceite = None
+        if oficial and col.get("poder") in ("executivo", "camara"):
+            aceite = oficial.aceite_tribunal(col["uf"], col["poder"], r["id"])
+        if cod[:1] == "T" and cod[-1:] == "F":
+            motivo = "O Tribunal de Contas recusou este critério na última avaliação oficial."
+        elif cod[-1:] != "T" and cod[:1] not in ("F", "N") and aceite is not None and aceite < 0.7:
+            motivo = "O Tribunal de Contas de %s aceita só %d%% do que os órgãos declaram neste critério." % (col["uf"], round(100 * aceite))
+        else:
+            continue
+        saida.append({"id": r["id"], "texto": r["texto"], "classe": r["classe"], "pontos": r["peso_indice"] * r["nota"],
+                      "motivo": motivo, "evidencia": r.get("evidencia")})
+    return sorted(saida, key=lambda x: -x["pontos"])
+
+
+def _secao_reforcar(res):
+    itens = _riscos_tribunal(res)
+    if not itens:
+        return ""
+    linhas = "".join("<tr><td>%s</td><td>%s <span class='tag %s'>%s</span></td><td>%s Confira se a página traz tudo o que o "
+                     "critério pede (veja o ícone ?), atualizado, e se o link declarado leva direto a ela.</td>"
+                     "<td class='ganho'>%s</td></tr>" % (
+                         _e(x["id"]), _e(x["texto"]) + _icone_ajuda(x["id"], res["coleta"].get("poder", "executivo")),
+                         x["classe"], NOME_CLASSE[x["classe"]], _e(x["motivo"]), _br(x["pontos"])) for x in itens[:20])
+    return ("<h3>2. Reforçar o conteúdo do que já está publicado</h3><p>Estas informações estão no portal, mas correm risco de "
+            "não contar na avaliação oficial. Juntas valem até <b>%s pontos</b>.</p><table class='crit'><tr><th>Nº</th>"
+            "<th>Critério</th><th>Por que há risco</th><th>Pontos</th></tr>%s</table>") % (
+        _br(sum(x["pontos"] for x in itens)), linhas)
 
 
 def _secao_declaracoes(res):
@@ -1472,6 +1606,15 @@ def _secao_anterior(res):
 
 def gerar_html_cliente(res):
     col = res["coleta"]
+    fx = res.get("faixa") or {}
+    nivel_prev = nivel(fx.get("provavel", res["indice"]), res.get("essenciais_ok"))
+    comp = fx.get("componentes")
+    base_prev = (" Combina o que está publicado com o histórico do órgão no PNTP %s." % comp["ciclo"]) if comp else ""
+    of = res.get("oficial") or {}
+    card_oficial = ('<div class="card"><div>Último resultado oficial (PNTP %s)</div><div class="nota" style="color:%s">%s%%</div>'
+                    '<div class="nivel" style="color:%s">%s</div><small>Avaliação validada pelo Tribunal de Contas.</small></div>' % (
+                        of.get("ciclo", ""), COR_NIVEL.get(of.get("nivel"), "#555"), ("%.2f" % of["indice"]).replace(".", ","),
+                        COR_NIVEL.get(of.get("nivel"), "#555"), _e(of.get("nivel")))) if of.get("indice") is not None else ""
     cor = COR_NIVEL.get(res["nivel"], "#555")
     data_br = datetime.date.fromisoformat(res["data"]).strftime("%d/%m/%Y")
     dims = "".join("<tr><td>%s</td><td><div class='barra'><div style='width:%d%%;background:%s'></div></div></td><td>%.0f%%</td></tr>"
@@ -1484,6 +1627,7 @@ header{{background:#1d3557;color:#fff;padding:20px 24px;border-radius:10px}} hea
 section{{background:#fff;border-radius:10px;padding:16px 20px;margin:16px 0;box-shadow:0 1px 3px #0002}}
 .cards{{display:flex;gap:16px;margin:16px 0}} .card{{background:#fff;border-radius:10px;padding:14px 18px;flex:1;box-shadow:0 1px 3px #0002}}
 .nota{{font-size:40px;font-weight:700;color:{cor}}} .nivel{{font-size:22px;font-weight:600;color:{cor}}}
+.card.principal{{flex:1.3;border-top:4px solid #1d3557}} .card small{{display:block;margin-top:6px;color:#555}} h3{{font-size:16px;margin:18px 0 6px;color:#1d3557}}
 table{{border-collapse:collapse;width:100%}} th,td{{text-align:left;padding:6px 8px;border-bottom:1px solid #eee;font-size:13px;vertical-align:top}}
 th{{background:#f0f2f5}} .ganho{{font-weight:700;color:#2e7d32;white-space:nowrap}} .meta{{font-size:14px}}
 .tag{{font-size:10px;padding:1px 5px;border-radius:8px;color:#fff}} .tag.E{{background:#c62828}} .tag.O{{background:#1565c0}} .tag.R{{background:#6d6d6d}}
@@ -1497,20 +1641,23 @@ pre{{white-space:pre-wrap;background:#fafafa;border:1px solid #ddd;padding:12px;
 </style></head><body><div class="pg">
 <header><button class="imprimir" onclick="document.querySelectorAll('details').forEach(d=>d.open=true);window.print()">Salvar em PDF</button>
 <h1>{orgao}</h1><p>Diagnóstico de transparência pelos critérios do PNTP 2026 (ATRICON) · {data}</p></header>
-<div class="cards"><div class="card"><div>Índice estimado</div><div class="nota">{indice:.1f}%</div></div>
-<div class="card"><div>Nível</div><div class="nivel">{nivel}</div></div>
-<div class="card"><div>Numa avaliação oficial do PNTP</div><div class="nivel" style="color:#1d3557">entre {fmin} e {fmax}%</div><small>mais provável: {fprov}%</small></div></div>
-{etapas}
+<div class="cards"><div class="card principal"><div>Nota prevista no PNTP</div><div class="nota" style="color:{cor_prev}">{fprov}%</div>
+<div class="nivel" style="color:{cor_prev}">{nivel_prev}</div><small>Provavelmente entre {fmin}% e {fmax}%.{base_prev}</small></div>
+<div class="card"><div>Potencial do portal</div><div class="nota">{indice_br}%</div><div class="nivel">{nivel}</div>
+<small>O que já está publicado, pela fórmula do PNTP. É a nota que o órgão alcança se declarar tudo no questionário e o Tribunal aceitar.</small></div>
+{card_oficial}</div>
 <section><h2>Situação por área</h2><table class="areas">{dims}</table></section>
-<section><h2>O que fazer, em ordem de impacto</h2>{plano}</section>
+<section><h2>O que fazer para subir a nota</h2><h3>1. Publicar o que falta (em ordem de impacto)</h3>{plano}{reforcar}{etapas}</section>
 {declaracoes}
 <p class="aviso">Diagnóstico automático e estimado, com base na Cartilha PNTP 2026 da ATRICON. O resultado oficial é o da avaliação validada pelo Tribunal de Contas.</p>
 </div></body></html>""".format(orgao=_e(_nome_orgao(col)), data=data_br, cor=cor, indice=res["indice"], nivel=_e(res["nivel"]),
+                               cor_prev=COR_NIVEL.get(nivel_prev, "#1d3557"), nivel_prev=_e(nivel_prev), base_prev=base_prev,
+                               card_oficial=card_oficial, reforcar=_secao_reforcar(res), indice_br=_br(res["indice"]),
                                dims=dims, plano=_secao_plano(res, cliente=True), declaracoes=_secao_declaracoes(res),
                                etapas=_secao_etapas(res, cliente=True),
-                               fmin=("%.0f" % res.get("faixa", {}).get("min", res["indice"])),
-                               fmax=("%.0f" % res.get("faixa", {}).get("max", res["indice"])),
-                               fprov=("%.0f" % res.get("faixa", {}).get("provavel", res["indice"])))
+                               fmin=("%.0f" % fx.get("min", res["indice"])),
+                               fmax=("%.0f" % fx.get("max", res["indice"])),
+                               fprov=_br(fx.get("provavel", res["indice"])))
 
 
 def gerar_planilha_lote(itens, pasta_rel, nome):
@@ -1519,7 +1666,8 @@ def gerar_planilha_lote(itens, pasta_rel, nome):
     caminho = os.path.join(pasta_rel, nome + ".csv")
     with open(caminho, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, delimiter=";")
-        w.writerow(["Município", "Poder", "Situação", "Índice estimado", "Mínimo garantido", "Nível", "Essenciais pendentes",
+        w.writerow(["Município", "Poder", "Situação", "Índice estimado", "Mínimo garantido", "Nível",
+                    "Nota prevista", "Faixa prevista", "Nível previsto", "Essenciais pendentes",
                     "Índice oficial PNTP", "Nível oficial", "Concordância com o PNTP (%)", "Próximo nível", "Faltam (pontos)",
                     "Principais pendências (pontos)", "Relatório"])
         br = lambda v: ("%.1f" % v).replace(".", ",") if isinstance(v, (int, float)) else ""
@@ -1528,8 +1676,11 @@ def gerar_planilha_lote(itens, pasta_rel, nome):
             of = res.get("oficial") or {}
             pl = res.get("plano") or {}
             pend = "; ".join("%s (+%s)" % (p["id"], br(p["ganho"])) for p in pl.get("pendencias", [])[:6])
+            fx = res.get("faixa") or {}
             w.writerow([it["municipio"], NOME_PODER.get(it["poder"], it["poder"]), it.get("status", ""),
                         br(res.get("indice")), br(res.get("indice_minimo")), res.get("nivel", ""),
+                        br(fx.get("provavel")), ("%s a %s" % (br(fx.get("min")), br(fx.get("max")))) if fx else "",
+                        nivel(fx["provavel"], res.get("essenciais_ok")) if fx.get("provavel") is not None else "",
                         ", ".join(res.get("essenciais_falhando", [])), br(of.get("indice")), of.get("nivel", ""),
                         of.get("concordancia", ""), pl.get("proxima") or "", br(pl.get("faltam")), pend, it.get("relatorio", "")])
     return nome + ".csv"
