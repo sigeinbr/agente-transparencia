@@ -1,0 +1,778 @@
+{
+ "orgao": "antonio-dias-mg_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.antoniodias.mg.gov.br/",
+   "frase": "prefeitura municipal de antonio dias principal"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==",
+   "frase": "em tempo real"
+  },
+  "1.3": {
+   "url": "https://www.antoniodias.mg.gov.br/",
+   "frase": "prefeitura municipal de antonio dias principal"
+  },
+  "1.4": {
+   "url": "https://www.antoniodias.mg.gov.br/",
+   "frase": "prefeitura municipal de antonio dias principal"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.4": {
+   "url": "https://www.antoniodias.mg.gov.br/map_site.aspx#pnl_MenuSuperior",
+   "frase": "leis municipais"
+  },
+  "2.5": {
+   "url": "https://www.antoniodias.mg.gov.br/horarios-medicos",
+   "frase": "horarios medicos"
+  },
+  "2.6": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/360193",
+   "frase": "legislacao"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.antoniodias.mg.gov.br/",
+   "frase": "prefeitura municipal de antonio dias principal"
+  },
+  "2.9": {
+   "url": "https://www.antoniodias.mg.gov.br/",
+   "frase": "prefeitura municipal de antonio dias principal"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/agrupador/188705",
+   "frase": "receita prevista x realizada"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/agrupador/188705",
+   "frase": "receita prevista x realizada"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consultas/68114",
+   "frase": null
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115280",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115280",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115275",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115290",
+   "frase": "convenios recebidos"
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/363520",
+   "frase": "convenios ativos"
+  },
+  "5.3": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/190286",
+   "frase": null
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/88553",
+   "frase": "servidores publicos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/185098",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/185098",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/88550",
+   "frase": "estagiarios"
+  },
+  "6.5": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/184372",
+   "frase": "servidores terceirizados"
+  },
+  "6.6": {
+   "url": "https://www.antoniodias.mg.gov.br/processos-seletivos#h3_nmTitulo_26",
+   "frase": "concurso publico 1/2023"
+  },
+  "6.7": {
+   "url": "https://www.antoniodias.mg.gov.br/processos-seletivos#h3_nmTitulo_26",
+   "frase": "concurso publico 1/2023"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/188708",
+   "frase": "receitas orcamentarias diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115276",
+   "frase": "processos licitatorios"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115288",
+   "frase": "processos licitatorios abertos/em andamento"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115276",
+   "frase": "processos licitatorios"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115284",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/186944",
+   "frase": "atas de adesao srp"
+  },
+  "8.6": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/189735",
+   "frase": "anexos pca"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115274/detalhe/134327:10664:842_10664",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115274/detalhe/134327:10664:842_10664",
+   "frase": null
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/agrupador/171150",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/agrupador/115287",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115291",
+   "frase": null
+  },
+  "10.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/115291/detalhe/134327:10664:10664_2023_1",
+   "frase": null
+  },
+  "10.3": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/mapa-obras/197895",
+   "frase": "mapa de obras"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/191081",
+   "frase": "processos pca tce"
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/362821",
+   "frase": "relatorio de gestao"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/124695",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/124695",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "12.1": {
+   "url": "https://www.antoniodias.mg.gov.br/servico-de-informacao-ao-cidadao",
+   "frase": "e sic"
+  },
+  "12.2": {
+   "url": "https://www.antoniodias.mg.gov.br/servico-de-informacao-ao-cidadao",
+   "frase": "e sic"
+  },
+  "12.3": {
+   "url": "https://www.antoniodias.mg.gov.br/servico-de-informacao-ao-cidadao",
+   "frase": "e sic"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/124695",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "13.1": {
+   "url": "https://www.antoniodias.mg.gov.br/",
+   "frase": "prefeitura municipal de antonio dias principal"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==",
+   "frase": "em tempo real"
+  },
+  "13.3": {
+   "url": "https://www.antoniodias.mg.gov.br/",
+   "frase": "prefeitura municipal de antonio dias principal"
+  },
+  "13.4": {
+   "url": "https://www.antoniodias.mg.gov.br/",
+   "frase": "prefeitura municipal de antonio dias principal"
+  },
+  "13.5": {
+   "url": "https://www.antoniodias.mg.gov.br/",
+   "frase": "prefeitura municipal de antonio dias principal"
+  },
+  "14.1": {
+   "url": "https://www.antoniodias.mg.gov.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.antoniodias.mg.gov.br/ouvidoria#divSolicitacoes",
+   "frase": "manifestacoes"
+  },
+  "15.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.2": {
+   "url": "https://www.antoniodias.mg.gov.br/politica-de-privacidade",
+   "frase": "politica de privacidade"
+  },
+  "16.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/362215",
+   "frase": "renuncia de receita"
+  },
+  "16.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/362215",
+   "frase": "renuncia de receita"
+  },
+  "16.3": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/362215",
+   "frase": "renuncia de receita"
+  },
+  "17.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/189366",
+   "frase": "emendas federais"
+  },
+  "17.2": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/189367",
+   "frase": "emendas estaduais"
+  },
+  "17.3": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/333308",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "18.1": {
+   "url": "https://www.antoniodias.mg.gov.br/arquivo/download/152/categoria/10008/plano_municipal_de_saude",
+   "frase": "plano municipal de saude"
+  },
+  "18.4": {
+   "url": "https://www.antoniodias.mg.gov.br/arquivo/download/154/categoria/10008/medicamentos_fornecidos_pelo_sus",
+   "frase": "medicamentos fornecidos pelo sus"
+  },
+  "18.5": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/185107",
+   "frase": "movimentacao de estoque"
+  },
+  "18.6": {
+   "url": "https://www.antoniodias.mg.gov.br/arquivo/download/156/categoria/10005/lista_dos_conselheiros_de_saude",
+   "frase": "conselho de saude"
+  },
+  "19.1": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/185260",
+   "frase": "plano anual de educacao"
+  },
+  "19.4": {
+   "url": "https://transparencia.betha.cloud/#/TkkTgSL1PPKOQhWDnL8WSw==/consulta/360235",
+   "frase": "conselho de assistencia social"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "em tempo real",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "em tempo real",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "recusados"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "leis municipais",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "horarios medicos",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receitas e despesas extraorcamentarias",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "recusados"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios recebidos",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios recebidos",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "convenios ativos",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "recusados"
+  ],
+  [
+   "6.2",
+   "remuneracoes e servidores",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "recusados"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "recusados"
+  ],
+  [
+   "6.5",
+   "servidores terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "servidores terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concursos",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico 1/2023",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico 1/2023",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "receitas orcamentarias diarias",
+   "recusados"
+  ],
+  [
+   "8.1",
+   "processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "processos licitatorios abertos/em andamento",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "processos licitatorios abertos/em andamento",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.5",
+   "atas de adesao srp",
+   "aceitos"
+  ],
+  [
+   "8.5",
+   "atas de adesao srp",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "anexos pca",
+   "recusados"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "recusados"
+  ],
+  [
+   "10.3",
+   "mapa de obras",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "processos pca tce",
+   "recusados"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "recusados"
+  ],
+  [
+   "12.1",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "relatorios da lei de responsabilidade fiscal",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "em tempo real",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "em tempo real",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "em tempo real",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "manifestacoes",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade",
+   "recusados"
+  ],
+  [
+   "16.1",
+   "renuncia de receita",
+   "aceitos"
+  ],
+  [
+   "16.2",
+   "renuncia de receita",
+   "recusados"
+  ],
+  [
+   "16.3",
+   "renuncia de receita",
+   "recusados"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares estaduais e municipais",
+   "aceitos"
+  ],
+  [
+   "17.2",
+   "emendas estaduais",
+   "aceitos"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "aceitos"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "aceitos"
+  ],
+  [
+   "18.1",
+   "plano municipal de saude",
+   "recusados"
+  ],
+  [
+   "18.2",
+   "prefeitura municipal de antonio dias principal",
+   "aceitos"
+  ],
+  [
+   "18.4",
+   "medicamentos fornecidos pelo sus",
+   "aceitos"
+  ],
+  [
+   "18.4",
+   "medicamentos fornecidos pelo sus",
+   "aceitos"
+  ],
+  [
+   "18.5",
+   "movimentacao de estoque",
+   "recusados"
+  ],
+  [
+   "18.6",
+   "conselho de saude",
+   "aceitos"
+  ],
+  [
+   "18.6",
+   "conselho de saude",
+   "aceitos"
+  ],
+  [
+   "19.1",
+   "plano anual de educacao",
+   "aceitos"
+  ],
+  [
+   "19.1",
+   "plano anual de educacao",
+   "aceitos"
+  ],
+  [
+   "19.4",
+   "conselho de assistencia social",
+   "aceitos"
+  ]
+ ],
+ "residuo": -8.99,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 04:04:13"
+}

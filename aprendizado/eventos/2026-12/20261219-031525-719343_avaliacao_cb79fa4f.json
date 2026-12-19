@@ -1,0 +1,1001 @@
+{
+ "orgao": "nova-xavantina-mt_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==",
+   "frase": "portal transparencia"
+  },
+  "1.3": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "1.4": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "2.1": {
+   "url": "https://www.novaxavantina.mt.gov.br/Municipio/Estrutura-Organizacional/",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://www.novaxavantina.mt.gov.br/Municipio/Competencias-e-Atribuicoes/",
+   "frase": "competencias e atribuicoes"
+  },
+  "2.3": {
+   "url": "https://www.novaxavantina.mt.gov.br/Municipio/Estrutura-Organizacional/",
+   "frase": "estrutura organizacional"
+  },
+  "2.4": {
+   "url": "https://www.novaxavantina.mt.gov.br/Empreendedor/Contatos/",
+   "frase": "contatos"
+  },
+  "2.5": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "2.6": {
+   "url": "https://www.novaxavantina.mt.gov.br/Legislacao/Portarias/",
+   "frase": "portarias"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "2.9": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/agrupador/29421",
+   "frase": "receita prevista x realizada"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/agrupador/29421",
+   "frase": "receita prevista x realizada"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/78886",
+   "frase": "divida ativa"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29440",
+   "frase": "despesas por programas e acoes educacao"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/78351",
+   "frase": null
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29406",
+   "frase": null
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/101723",
+   "frase": "convenios"
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29427",
+   "frase": "parcerias e convenios repassados"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29401",
+   "frase": "servidores publicos ativos educacao"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29411",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/353382",
+   "frase": "tabela vencimentos / cargos / nivel"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/405228",
+   "frase": "estagiario"
+  },
+  "6.5": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/115837",
+   "frase": null
+  },
+  "6.6": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Concurso-publico/",
+   "frase": "concurso publico"
+  },
+  "6.7": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Concurso-publico/",
+   "frase": "concurso publico"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29436",
+   "frase": "despesas de diarias e viagens educacao"
+  },
+  "7.2": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/352864",
+   "frase": "regulamentacao das diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29424",
+   "frase": null
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29424",
+   "frase": null
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29424",
+   "frase": null
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29426",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29424",
+   "frase": null
+  },
+  "8.6": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Plano-de-contratacao-anual/",
+   "frase": "plano de contratacao anual"
+  },
+  "8.7": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/183494",
+   "frase": null
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29447",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29447",
+   "frase": null
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/agrupador/171000",
+   "frase": null
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/agrupador/53932",
+   "frase": null
+  },
+  "10.1": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Obras/",
+   "frase": "obras"
+  },
+  "10.2": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Obras/",
+   "frase": "obras"
+  },
+  "10.3": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Obras/",
+   "frase": "obras"
+  },
+  "10.4": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Obras/",
+   "frase": "obras"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/101462",
+   "frase": "balanco geral bg"
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/183484",
+   "frase": "relatorio de gestao"
+  },
+  "11.3": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/183486",
+   "frase": "executivo"
+  },
+  "11.4": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/183486",
+   "frase": "executivo"
+  },
+  "11.5": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Rgf/",
+   "frase": "rgf prefeitura de nova xavantina mt"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/333585",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "11.7": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/183488",
+   "frase": "plano estrategico"
+  },
+  "11.8": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/101471",
+   "frase": "plano plurianual ppa"
+  },
+  "11.9": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/101470",
+   "frase": "lei de diretrizes orcamentarias ldo"
+  },
+  "11.10": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/101469",
+   "frase": "lei orcamentaria anual loa"
+  },
+  "12.1": {
+   "url": "https://www.novaxavantina.mt.gov.br/Fale-Conosco/",
+   "frase": "sic servico de informacao ao cidadao"
+  },
+  "12.2": {
+   "url": "https://www.novaxavantina.mt.gov.br/Fale-Conosco/",
+   "frase": "sic servico de informacao ao cidadao"
+  },
+  "12.3": {
+   "url": "https://www.novaxavantina.mt.gov.br/Legislacao/Lei-de-acesso-a-informacao/",
+   "frase": "lei de acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://www.novaxavantina.mt.gov.br/Legislacao/Lei-de-acesso-a-informacao/",
+   "frase": "lei de acesso a informacao"
+  },
+  "12.7": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Relatorios-sic/",
+   "frase": "relatorios sic"
+  },
+  "12.8": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Relatorios-sic/",
+   "frase": "relatorios sic"
+  },
+  "12.9": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Relatorios-sic/",
+   "frase": "relatorios sic"
+  },
+  "13.1": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "13.2": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "13.3": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "13.4": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "13.5": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "14.1": {
+   "url": "https://ouvidoria.novaxavantina.mt.gov.br/",
+   "frase": "ouvidoria municipal"
+  },
+  "14.2": {
+   "url": "https://ouvidoria.novaxavantina.mt.gov.br/",
+   "frase": "ouvidoria municipal"
+  },
+  "14.3": {
+   "url": "https://ouvidoria.novaxavantina.mt.gov.br/Carta-Servicos/",
+   "frase": "carta de servicos"
+  },
+  "15.1": {
+   "url": "https://www.novaxavantina.mt.gov.br/lgpd/Encarregado-111/",
+   "frase": "encarregado prefeitura de nova xavantina mt"
+  },
+  "15.2": {
+   "url": "https://lgpd.novaxavantina.mt.gov.br/Politica-de-Privacidade/",
+   "frase": "aviso de privacidade"
+  },
+  "15.3": {
+   "url": "https://www.novaxavantina.mt.gov.br/",
+   "frase": "pagina inicial prefeitura de nova xavantina mt"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "15.6": {
+   "url": "https://ouvidoria.novaxavantina.mt.gov.br/Pesquisa-de-satisfacao/",
+   "frase": "ouvidoria prefeitura nova xavantina mt"
+  },
+  "16.1": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29433",
+   "frase": "incentivos fiscais concedidos"
+  },
+  "16.3": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/29433",
+   "frase": "incentivos fiscais concedidos"
+  },
+  "17.1": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/288969",
+   "frase": "emendas parlamentares consolidado"
+  },
+  "17.2": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/288969",
+   "frase": "emendas parlamentares consolidado"
+  },
+  "17.3": {
+   "url": "https://transparencia.betha.cloud/#/vsosj_6ujbgJOmYURVPviQ==/consulta/333585",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "18.1": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Plano-de-saude/",
+   "frase": "plano de saude"
+  },
+  "18.2": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Unidade-de-saude/",
+   "frase": "unidades de saude"
+  },
+  "19.1": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Plano-de-educacao/",
+   "frase": "plano de educacao"
+  },
+  "19.2": {
+   "url": "https://www.novaxavantina.mt.gov.br/Publicacoes/Lista-de-espera-de-creches/",
+   "frase": "lista de espera de creches"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "competencias e atribuicoes",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "competencias e atribuicoes",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "prefeito prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "telefones uteis",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contatos",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "portarias",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receitas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "divida ativa edital",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "divida ativa",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas por programas e acoes educacao",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios",
+   "recusados"
+  ],
+  [
+   "5.2",
+   "parcerias e convenios repassados",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "servidores publicos ativos educacao",
+   "recusados"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "tabela vencimentos / cargos / nivel",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "tabela vencimentos / cargos / nivel",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiario",
+   "recusados"
+  ],
+  [
+   "6.6",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens educacao",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "regulamentacao das diarias",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "regulamentacao das diarias",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacao anual",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacao anual",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balanco geral bg",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balanco geral bg",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "executivo",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "executivo",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "executivo",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "executivo",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "rgf prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "rgf prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "rreo",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "plano estrategico",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "plano estrategico",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "plano plurianual ppa",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "plano plurianual ppa",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "lei de diretrizes orcamentarias ldo",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "lei de diretrizes orcamentarias ldo",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "lei orcamentaria anual loa",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "lei orcamentaria anual loa",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "contato prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "lei de acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "contato prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "lei de acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "relatorios sic",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "relatorios sic",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "relatorios sic",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "relatorios sic",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "relatorios sic",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "relatorios sic",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria municipal",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria municipal",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria prefeitura nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria municipal",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "encarregado prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "encarregado prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "documentos prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "aviso de privacidade",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "pagina inicial prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "2312/2021 prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "ouvidoria prefeitura nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "ouvidoria prefeitura nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "16.1",
+   "codigo tributario nova xavantina prefeitura de nova xavantina mt",
+   "aceitos"
+  ],
+  [
+   "16.1",
+   "incentivos fiscais concedidos",
+   "aceitos"
+  ],
+  [
+   "16.3",
+   "incentivos fiscais concedidos",
+   "aceitos"
+  ],
+  [
+   "16.3",
+   "incentivos fiscais concedidos",
+   "aceitos"
+  ],
+  [
+   "17.1",
+   "emendas parlamentares consolidado",
+   "recusados"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares consolidado",
+   "recusados"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "recusados"
+  ],
+  [
+   "18.1",
+   "plano de saude",
+   "aceitos"
+  ],
+  [
+   "18.2",
+   "unidades de saude",
+   "aceitos"
+  ],
+  [
+   "19.1",
+   "plano de educacao",
+   "aceitos"
+  ],
+  [
+   "19.2",
+   "lista de espera de creches",
+   "aceitos"
+  ],
+  [
+   "19.2",
+   "lista de espera de creches",
+   "aceitos"
+  ]
+ ],
+ "residuo": 6.07,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 03:15:25"
+}

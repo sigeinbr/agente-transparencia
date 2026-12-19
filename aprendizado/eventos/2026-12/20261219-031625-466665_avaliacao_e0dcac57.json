@@ -1,0 +1,639 @@
+{
+ "orgao": "cassia-dos-coqueiros-sp_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "1.2": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=Tm1RPU9HTT1PVFk9T1RrPU9EWT1PVGs9TmprPU9UZz1PV1E9T1dFPU9UQT1ZVEE9T0RRPU9UUT1PVEU9&id_cat_btn_web=1#",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "1.3": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "1.4": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "2.1": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/index2.php?pag=T1RjPU9EZz1PVFU9T0dVPU9HST1PVEE9T0dFPU9HRT0=&idmenu=230#",
+   "frase": "legislacao"
+  },
+  "2.2": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/index2.php?pag=T1RjPU9EZz1PVFU9T0dVPU9HST1PVEE9T0dFPU9HRT0=&idmenu=230#",
+   "frase": "legislacao"
+  },
+  "2.3": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=vereadores",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "2.4": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=TmpjPU9UST1PVFU9T1RJPU9XRT1PVE09T0RnPU9XST1PVEk9T1dFPU56RT1PR1U9T1RrPU9UUT1Oekk9WVRBPU9XWT1ZVEk9WVRZPU9UZz1ZVFE9&form=TRUE",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "2.5": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RZPU9XST1PVE09T0dFPU9Eaz1PVEE9T0dNPU9UYz1PV1E9T1RBPQ==",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "2.6": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RNPU9UZz1PVFk9T0RnPU9EWT1Oamc9T1dRPU9HRT1PVGM9T0dVPU9HTT1PVEU9T0dVPU4yST1PVFE9T1dFPVlUUT0=",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "2.7": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T1RjPU9EZz1PVFU9T0dVPU9HST1PVEE9T0dFPU9HRT0=&idmenu=228#",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/7Bx1rLcLcV9kmaevqb2RVg==/consulta/335690",
+   "frase": null
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/7Bx1rLcLcV9kmaevqb2RVg==/consulta/67843",
+   "frase": null
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/7Bx1rLcLcV9kmaevqb2RVg==/consultas/33874",
+   "frase": null
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/7Bx1rLcLcV9kmaevqb2RVg==/consultas/33874",
+   "frase": null
+  },
+  "5.3": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RJPU9EWT1PRGc9T1RnPU9UZz1PVFk9T0RZPU9UST1PVGM9T1RFPU9XRT1PV1k9T1dFPU9UQT1PVEk9T1RJPVlUQT0=",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "6.1": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/index1.php?pag=T0RRPU9UST1PVEU9T1RrPU9EWT1PV0U9T0RZPU9Uaz1PV1U9T0dRPU9UYz1PVFk9T1RBPU9UQT1ZVEk9#conteudo_site",
+   "frase": "contas publicas da camara"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/7Bx1rLcLcV9kmaevqb2RVg==/consultas/33887",
+   "frase": null
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/7Bx1rLcLcV9kmaevqb2RVg==/consultas/71863",
+   "frase": null
+  },
+  "8.1": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RZPU9EYz1PR009T1RrPU9EWT1PVEE9T1dFPQ==&view=LISTA_EDITAIS&tp=3",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "8.2": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RZPU9EYz1PR009T1RrPU9EWT1PVEE9T1dFPQ==&view=LISTA_EDITAIS&tp=3",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "8.3": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RZPU9EYz1PR009T1RrPU9EWT1PVEE9T1dFPQ==&view=LISTA_EDITAIS&tp=3",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "8.4": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RZPU9EYz1PR009T1RrPU9EWT1PVEE9T1dFPQ==&view=LISTA_EDITAIS&tp=7",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/7Bx1rLcLcV9kmaevqb2RVg==/consulta/67853",
+   "frase": null
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/7Bx1rLcLcV9kmaevqb2RVg==/consulta/67853",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RJPU9EYz1PR009T1RrPU9EWT1PVFE9T0dNPU9UYz1PV1E9T1dFPU9XVT1PR009T0dVPU9XUT1PV1U9WVRRPQ==",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/7Bx1rLcLcV9kmaevqb2RVg==/consulta/67844",
+   "frase": null
+  },
+  "10.1": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RRPU9UST1PVEE9T0dVPU9UZz1PV0U9T1RZPU9HVT1PV009#headingThree",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "10.2": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RRPU9UST1PVEE9T0dVPU9UZz1PV0U9T1RZPU9HVT1PV009#headingThree",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "10.3": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RRPU9UST1PVEE9T0dVPU9UZz1PV0U9T1RZPU9HVT1PV009#headingThree",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "11.1": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/index1.php?pag=T0RRPU9UST1PVEU9T1RrPU9EWT1PV0U9T0RZPU9Uaz1PV1U9T0dRPU9UYz1PVFk9T1RBPU9UQT1ZVEk9#conteudo_site",
+   "frase": "contas publicas da camara"
+  },
+  "11.2": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T1RjPU9EZz1PVFU9T0dFPU9EWT1PR0k9T1RZPU9XST1PR1U9T1dVPQ==&view=relatorioAtividades",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "11.3": {
+   "url": "https://camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RjPU9HTT1PVEU9T0RZPU9UTT1PR0U9T0dNPU9UST1PV0k9T1dFPQ&view=LIST-FIN&&idtipo=21",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "11.5": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/index1.php?pag=T0RRPU9UST1PVEU9T1RrPU9EWT1PV0U9T0RZPU9Uaz1PV1U9T0dRPU9UYz1PVFk9T1RBPU9UQT1ZVEk9#conteudo_site",
+   "frase": "contas publicas da camara"
+  },
+  "12.1": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/esic/?pag=TmpjPU9UST1PVFU9T1RJPU9EWT1PV0U9TjJFPU9UZz1PVFU9T1RRPU9HVT1PVFk9WVRFPU9UQT1PVEk9T1RJPVlUQT0=&tipo=pessoalmente#",
+   "frase": "sic fisico"
+  },
+  "12.2": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/esic/?pag=TmpjPU9UST1PVFU9T1RJPU9EWT1PV0U9TjJFPU9UZz1PVFU9T1RRPU9HVT1PVFk9WVRFPU9UQT1PVEk9T1RJPVlUQT0=&tipo=pessoalmente#",
+   "frase": "sic fisico"
+  },
+  "12.3": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/esic/?pag=TmpjPU9UST1PVFU9T1RJPU9EWT1PV0U9TjJFPU9UZz1PVFU9T1RRPU9HVT1PVFk9WVRFPU9UQT1PVEk9T1RJPVlUQT0=&tipo=pessoalmente#",
+   "frase": "sic fisico"
+  },
+  "12.5": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/esic/?pag=TmpjPU9UST1PVFU9T1RJPU9EWT1PV0U9TjJFPU9UZz1PVFU9T1RRPU9HVT1PVFk9WVRFPU9UQT1PVEk9T1RJPVlUQT0=&tipo=pessoalmente#",
+   "frase": "sic fisico"
+  },
+  "12.7": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/esic/?pag=TmpjPU9UST1PVFU9T1RJPU9EWT1PV0U9TjJFPU9UZz1PVFU9T1RRPU9HVT1PVFk9WVRFPU9UQT1PVEk9T1RJPVlUQT0=&tipo=pessoalmente#",
+   "frase": "sic fisico"
+  },
+  "12.9": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/esic/?pag=TmpjPU9UST1PVFU9T1RJPU9EWT1PV0U9TjJFPU9UZz1PVFU9T1RRPU9HVT1PVFk9WVRFPU9UQT1PVEk9T1RJPVlUQT0=&tipo=pessoalmente#",
+   "frase": "sic fisico"
+  },
+  "13.1": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "13.2": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "13.3": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "13.4": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "13.5": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "14.3": {
+   "url": "https://camaradecassiadoscoqueiros.sp.gov.br/arquivos_cliente/Carta_de_Servicos_ao_Cidadao.pdf",
+   "frase": "carta de servicos ao cidadao"
+  },
+  "15.2": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T1RFPU9UST1PR1k9T0dVPU9Uaz1PVEE9T0dFPU9HRT1ObU09T1dFPU9XRT1PVEE9T1RnPU9UZz1PVFE9WVRRPQ==",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "15.3": {
+   "url": "https://camaradecassiadoscoqueiros.sp.gov.br/arquivos_cliente/Carta_de_Servicos_ao_Cidadao.pdf",
+   "frase": "carta de servicos ao cidadao"
+  },
+  "15.4": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RVPU9EUT1PRGM9T1RRPU9UZz1Oamc9T0RrPU9HVT1PV0k9T1dZPU9XRT1ZVEE9",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "20.1": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=vereadores",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "20.2": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T0dRPU9EZz1PR009T1RnPQ==&idtipolei=1",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "20.3": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/?pag=T1RFPU9UVT1PVEk9T0dZPU9HRT1PV0k9T1RZPU9XTT1PV1E9T1dRPU9HTT1PV0U9T1RZPVlUTT1PVEE9T1RRPU9UST1ZVEk9",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "20.4": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/index2.php?pag=T1RFPU9EUT1PVGc9T1RrPU9EWT1PV0U9TnpVPU9HVT1ZVEE9&ano=&pg=1",
+   "frase": "legislacao"
+  },
+  "20.5": {
+   "url": "https://www.camaradecassiadoscoqueiros.sp.gov.br/index2.php?pag=T0RRPU9UST1PVEU9T1RrPU9EWT1PV0U9T0RZPU9Uaz1PV1U9T0dRPU9UYz1PVFk9T1RBPU9UQT1ZVEk9&idtipo=23#",
+   "frase": "legislacao"
+  },
+  "20.8": {
+   "url": "https://camaradecassiadoscoqueiros.sp.gov.br/?pag=T0RjPU9HTT1PVEU9T0RZPU9UTT1PR0U9T0dNPU9UST1PV0k9T1dFPQ&view=LIST-FIN&&idtipo=20",
+   "frase": "camara municipal de cassia dos coqueiros"
+  },
+  "20.9": {
+   "url": "https://camaradecassiadoscoqueiros.sp.gov.br/?pag=T1RVPU9HTT1PVE09T1RRPU56az1PVGs9T0RnPU9UYz1PV009T1RnPU9UUT1ZVEE9WVRBPU9UQT1PV1U9#",
+   "frase": "camara municipal de cassia dos coqueiros"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "a partir de 2023",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "legislacao",
+   "recusados"
+  ],
+  [
+   "2.2",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "camara municipal de cassia dos coqueiros",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "contas publicas da camara",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "camara municipal de cassia dos coqueiros",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "camara municipal de cassia dos coqueiros",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "camara municipal de cassia dos coqueiros",
+   "recusados"
+  ],
+  [
+   "9.2",
+   "camara municipal de cassia dos coqueiros",
+   "recusados"
+  ],
+  [
+   "10.1",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "contas publicas da camara",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "contas publicas da camara",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "sic fisico",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos ao cidadao",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos ao cidadao",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "camara municipal de cassia dos coqueiros",
+   "recusados"
+  ],
+  [
+   "15.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "carta de servicos ao cidadao",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "camara municipal de cassia dos coqueiros",
+   "recusados"
+  ],
+  [
+   "20.1",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "20.9",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ],
+  [
+   "20.9",
+   "camara municipal de cassia dos coqueiros",
+   "aceitos"
+  ]
+ ],
+ "residuo": 7.78,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 03:16:25"
+}

@@ -1,0 +1,669 @@
+{
+ "orgao": "pinheiral-rj_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.pinheiral.rj.gov.br/",
+   "frase": "home prefeitura municipal de pinheiral"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.pinheiral.rj.gov.br/",
+   "frase": "home prefeitura municipal de pinheiral"
+  },
+  "1.4": {
+   "url": "https://www.pinheiral.rj.gov.br/",
+   "frase": "home prefeitura municipal de pinheiral"
+  },
+  "2.1": {
+   "url": "https://www.pinheiral.rj.gov.br/transparencia/acesso-a-informacao/organograma/",
+   "frase": "organograma"
+  },
+  "2.2": {
+   "url": "https://www.pinheiral.rj.gov.br/governo/secretarias/#secao-0",
+   "frase": "secretarias"
+  },
+  "2.3": {
+   "url": "https://pinheiral.rj.gov.br/governo/secretarias/planejamento-e-gestao-estrategica/",
+   "frase": "erro 404 prefeitura municipal de pinheiral"
+  },
+  "2.4": {
+   "url": "https://www.pinheiral.rj.gov.br/contato/#secao-0",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://www.pinheiral.rj.gov.br/servicos/#secao-14",
+   "frase": "horarios de onibus"
+  },
+  "2.6": {
+   "url": "https://www.pinheiral.rj.gov.br/legislacoes/tag/codigo-de-obras/",
+   "frase": "codigo de obras"
+  },
+  "2.7": {
+   "url": "https://www.pinheiral.rj.gov.br/transparencia/acesso-a-informacao/perguntas-frequentes/",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.pinheiral.rj.gov.br/",
+   "frase": "home prefeitura municipal de pinheiral"
+  },
+  "2.9": {
+   "url": "https://www.pinheiral.rj.gov.br/",
+   "frase": "home prefeitura municipal de pinheiral"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/agrupador/84013",
+   "frase": "receita prevista x realizada"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/agrupador/84013",
+   "frase": "receita prevista x realizada"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84003",
+   "frase": "contribuinte inscritos em divida ativa"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84020",
+   "frase": "execucao de despesa"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84004",
+   "frase": "execucao de programas"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84050",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84008",
+   "frase": "convenios recebidos"
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84040",
+   "frase": "parcerias e convenios repassados"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/163886",
+   "frase": null
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/163883",
+   "frase": null
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84002",
+   "frase": "quadro de pessoal"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/164752",
+   "frase": null
+  },
+  "6.6": {
+   "url": "https://pinheiral.rj.gov.br/transparencia/concurso-e-processo-seletivo/",
+   "frase": "concurso e processo seletivo"
+  },
+  "6.7": {
+   "url": "https://pinheiral.rj.gov.br/transparencia/concurso-e-processo-seletivo/",
+   "frase": "concurso e processo seletivo"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84034",
+   "frase": "receitas orcamentarias diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84007",
+   "frase": "processos licitatorios abertos/em andamento"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/98595",
+   "frase": null
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84007",
+   "frase": "processos licitatorios abertos/em andamento"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84039",
+   "frase": "dispensa de licitacao"
+  },
+  "8.6": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84632",
+   "frase": "plano anual de contratacoes"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84059",
+   "frase": "contratos a partir de 2024"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84059",
+   "frase": "contratos a partir de 2024"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/agrupador/170467",
+   "frase": null
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/agrupador/84009",
+   "frase": "empenhadas liquidadas e pagas"
+  },
+  "10.1": {
+   "url": "https://www.pinheiral.rj.gov.br/legislacoes/tag/codigo-de-obras/",
+   "frase": "codigo de obras"
+  },
+  "10.2": {
+   "url": "https://www.pinheiral.rj.gov.br/legislacoes/tag/codigo-de-obras/",
+   "frase": "codigo de obras"
+  },
+  "10.3": {
+   "url": "https://www.pinheiral.rj.gov.br/legislacoes/tag/codigo-de-obras/",
+   "frase": "codigo de obras"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84012",
+   "frase": "relatorio de gestao fiscal"
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84012",
+   "frase": "relatorio de gestao fiscal"
+  },
+  "11.3": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84663",
+   "frase": "parecer previo das contasde governo/tce rj"
+  },
+  "11.4": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84636",
+   "frase": "julgamento das contas"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84012",
+   "frase": "relatorio de gestao fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/84026",
+   "frase": "relatorio resumido daexecucao orcamentaria"
+  },
+  "11.8": {
+   "url": "https://www.pinheiral.rj.gov.br/legislacoes/tag/ppa-plano-plurianual/",
+   "frase": "ppa plano plurianual"
+  },
+  "11.9": {
+   "url": "https://www.pinheiral.rj.gov.br/legislacoes/tag/ldo-lei-de-diretrizes-orcamentarias/",
+   "frase": "ldo lei de diretrizes orcamentarias"
+  },
+  "11.10": {
+   "url": "https://www.pinheiral.rj.gov.br/legislacoes/tag/loa-lei-orcamentaria-anual/",
+   "frase": "loa lei orcamentaria anual"
+  },
+  "12.1": {
+   "url": "https://www.pinheiral.rj.gov.br/transparencia/acesso-a-informacao/",
+   "frase": "acesso a informacao"
+  },
+  "12.2": {
+   "url": "https://www.pinheiral.rj.gov.br/transparencia/acesso-a-informacao/",
+   "frase": "acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://www.pinheiral.rj.gov.br/transparencia/acesso-a-informacao/",
+   "frase": "acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://www.pinheiral.rj.gov.br/transparencia/acesso-a-informacao/lei-de-acesso-a-informacao/",
+   "frase": "lei de acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://www.pinheiral.rj.gov.br/",
+   "frase": "home prefeitura municipal de pinheiral"
+  },
+  "13.2": {
+   "url": "https://www.pinheiral.rj.gov.br/mapa-do-site/",
+   "frase": "mapa do site"
+  },
+  "13.3": {
+   "url": "https://www.pinheiral.rj.gov.br/",
+   "frase": "home prefeitura municipal de pinheiral"
+  },
+  "13.4": {
+   "url": "https://www.pinheiral.rj.gov.br/",
+   "frase": "home prefeitura municipal de pinheiral"
+  },
+  "13.5": {
+   "url": "https://www.pinheiral.rj.gov.br/",
+   "frase": "home prefeitura municipal de pinheiral"
+  },
+  "14.1": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/acesso-informacao",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/acesso-informacao",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://www.pinheiral.rj.gov.br/transparencia/acesso-a-informacao/carta-de-servicos/",
+   "frase": "carta de servicos"
+  },
+  "15.1": {
+   "url": "https://www.pinheiral.rj.gov.br/lgpd/",
+   "frase": "lgpd"
+  },
+  "15.3": {
+   "url": "https://www.pinheiral.rj.gov.br/servicos/#secao-7",
+   "frase": "nota fiscal eletronica"
+  },
+  "18.2": {
+   "url": "https://www.pinheiral.rj.gov.br/servicos/#secao-21",
+   "frase": "unidades de saude"
+  },
+  "18.4": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/121247",
+   "frase": "lista de medicamentos farmacia basica"
+  },
+  "18.5": {
+   "url": "https://transparencia.betha.cloud/#/LxwrdDMDjzGjXmlXr0SUBg==/consulta/121247",
+   "frase": "lista de medicamentos farmacia basica"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "home prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "home prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "home prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "home prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "home prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "home prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "secretarias",
+   "recusados"
+  ],
+  [
+   "2.3",
+   "erro 404 prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "erro 404 prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "erro 404 prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "erro 404 prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "horarios de onibus",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacoes",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "codigo de obras",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "comunicacao prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "home prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "home prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao de despesa",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao de despesa",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "execucao de programas",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "execucao de programas",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios recebidos",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios recebidos",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "parcerias e convenios repassados",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "parcerias e convenios repassados",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "quadro de pessoal",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "quadro de pessoal",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso e processo seletivo",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso e processo seletivo",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso e processo seletivo",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso e processo seletivo",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "receitas orcamentarias diarias",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios abertos/em andamento",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios abertos/em andamento",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos a partir de 2024",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos a partir de 2024",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos a partir de 2024",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos a partir de 2024",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "empenhadas liquidadas e pagas",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "empenhadas liquidadas e pagas",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "codigo de obras",
+   "recusados"
+  ],
+  [
+   "10.2",
+   "codigo de obras",
+   "recusados"
+  ],
+  [
+   "10.3",
+   "codigo de obras",
+   "recusados"
+  ],
+  [
+   "11.1",
+   "relatorio de gestao fiscal",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "relatorio de gestao fiscal",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao fiscal",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "parecer previo das contasde governo/tce rj",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "parecer previo das contasde governo/tce rj",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "julgamento das contas",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "julgamento das contas",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorio de gestao fiscal",
+   "recusados"
+  ],
+  [
+   "11.8",
+   "ppa ldo e loa",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "ppa plano plurianual",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "ppa ldo e loa",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "ldo lei de diretrizes orcamentarias",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "ppa ldo e loa",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "loa lei orcamentaria anual",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "lei de acesso a informacao",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "home prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "home prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "home prefeitura municipal de pinheiral",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "home prefeitura municipal de pinheiral",
+   "recusados"
+  ],
+  [
+   "15.1",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "nota fiscal eletronica",
+   "recusados"
+  ],
+  [
+   "18.2",
+   "unidades de saude",
+   "recusados"
+  ],
+  [
+   "18.5",
+   "lista de medicamentos farmacia basica",
+   "aceitos"
+  ],
+  [
+   "18.5",
+   "lista de medicamentos farmacia basica",
+   "aceitos"
+  ]
+ ],
+ "residuo": -11.44,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 01:17:14"
+}

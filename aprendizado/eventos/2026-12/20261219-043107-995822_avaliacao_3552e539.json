@@ -1,0 +1,728 @@
+{
+ "orgao": "capixaba-ac_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.capixaba.ac.gov.br/",
+   "frase": "prefeitura de capixaba"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==",
+   "frase": "portal de transparencia"
+  },
+  "1.3": {
+   "url": "https://www.capixaba.ac.gov.br/",
+   "frase": "prefeitura de capixaba"
+  },
+  "1.4": {
+   "url": "https://www.capixaba.ac.gov.br/",
+   "frase": "prefeitura de capixaba"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.4": {
+   "url": "https://www.capixaba.ac.gov.br/paginas/fale-conosco",
+   "frase": "fale conosco outras demandas"
+  },
+  "2.5": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consultas/67588",
+   "frase": null
+  },
+  "2.6": {
+   "url": "https://www.capixaba.ac.gov.br/bdpublicacoes?categoria=legislacao",
+   "frase": "contas publicas"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.capixaba.ac.gov.br/",
+   "frase": "prefeitura de capixaba"
+  },
+  "2.9": {
+   "url": "https://www.capixaba.ac.gov.br/",
+   "frase": "prefeitura de capixaba"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/agrupador/33417",
+   "frase": "receita prevista x realizada"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/agrupador/33417",
+   "frase": "receita prevista x realizada"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/agrupador/403417",
+   "frase": "4 2 despesa por grupo"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/agrupador/403417",
+   "frase": "4 2 despesa por grupo"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/35666",
+   "frase": null
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consultas/21853",
+   "frase": null
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/33428",
+   "frase": "transferencias financeiras concedidas"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/33418",
+   "frase": "servidores publicos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/33467",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/33467",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.6": {
+   "url": "https://www.capixaba.ac.gov.br/bdpublicacoes?categoria=concursos",
+   "frase": "contas publicas"
+  },
+  "6.7": {
+   "url": "https://www.capixaba.ac.gov.br/bdpublicacoes?categoria=concursos",
+   "frase": "contas publicas"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/33438",
+   "frase": "receitas orcamentarias diarias"
+  },
+  "7.2": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/363845",
+   "frase": "tabela de diarias e regulamentacao"
+  },
+  "8.1": {
+   "url": "https://www.capixaba.ac.gov.br/bdpublicacoes?categoria=licitacoes",
+   "frase": "contas publicas"
+  },
+  "8.2": {
+   "url": "https://www.capixaba.ac.gov.br/bdpublicacoes?categoria=licitacoes",
+   "frase": "contas publicas"
+  },
+  "8.3": {
+   "url": "https://www.capixaba.ac.gov.br/bdpublicacoes?categoria=licitacoes",
+   "frase": "contas publicas"
+  },
+  "8.6": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/363848",
+   "frase": "plano anual de contratacao pac"
+  },
+  "8.7": {
+   "url": "https://www.capixaba.ac.gov.br/paginas/san%C3%A7%C3%B5es-e-penalidades",
+   "frase": "sancoes e penalidades"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/agrupador/53518",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/agrupador/53518",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "9.3": {
+   "url": "https://www.capixaba.ac.gov.br/paginas/fiscal-de-contratos",
+   "frase": "gestor e fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/agrupador/53518",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "11.1": {
+   "url": "https://www.capixaba.ac.gov.br/bdpublicacoes?categoria=contas-publicas",
+   "frase": "contas publicas"
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/363854",
+   "frase": "saude publica e relatorio de gestao"
+  },
+  "11.3": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/363486",
+   "frase": "parecer previo e acordao"
+  },
+  "11.4": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/363486",
+   "frase": "parecer previo e acordao"
+  },
+  "12.1": {
+   "url": "https://www.capixaba.ac.gov.br/paginas/sic---servi%C3%A7o-de-informa%C3%A7%C3%A3o-ao-cidad%C3%A3o",
+   "frase": "sic servico de informacao ao cidadao"
+  },
+  "12.2": {
+   "url": "https://www.capixaba.ac.gov.br/paginas/sic---servi%C3%A7o-de-informa%C3%A7%C3%A3o-ao-cidad%C3%A3o",
+   "frase": "sic servico de informacao ao cidadao"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "12.8": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/365767",
+   "frase": "informacoes classificadas e desclassificadas em grau de sigilo"
+  },
+  "12.9": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/365767",
+   "frase": "informacoes classificadas e desclassificadas em grau de sigilo"
+  },
+  "13.1": {
+   "url": "https://www.capixaba.ac.gov.br/",
+   "frase": "prefeitura de capixaba"
+  },
+  "13.2": {
+   "url": "https://www.capixaba.ac.gov.br/",
+   "frase": "prefeitura de capixaba"
+  },
+  "13.3": {
+   "url": "https://www.capixaba.ac.gov.br/",
+   "frase": "prefeitura de capixaba"
+  },
+  "13.4": {
+   "url": "https://www.capixaba.ac.gov.br/",
+   "frase": "prefeitura de capixaba"
+  },
+  "13.5": {
+   "url": "https://www.capixaba.ac.gov.br/",
+   "frase": "prefeitura de capixaba"
+  },
+  "14.1": {
+   "url": "https://www.capixaba.ac.gov.br/paginas/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.capixaba.ac.gov.br/paginas/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://www.capixaba.ac.gov.br/bdpublicacoes?categoria=servicos",
+   "frase": "contas publicas"
+  },
+  "15.3": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "15.4": {
+   "url": "https://www.capixaba.ac.gov.br/paginas/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "17.1": {
+   "url": "https://www.tesourotransparente.gov.br/ckan/dataset/83e419da-1552-46bf-bfc3-05160b2c46c9/resource/66d69917-a5d8-4500-b4b2-ef1f5d062430/download/Dados-Abertos.csv",
+   "frase": "emendas parlamentares cvs"
+  },
+  "17.2": {
+   "url": "https://www.tesourotransparente.gov.br/ckan/dataset/83e419da-1552-46bf-bfc3-05160b2c46c9/resource/66d69917-a5d8-4500-b4b2-ef1f5d062430/download/Dados-Abertos.csv",
+   "frase": "emendas parlamentares cvs"
+  },
+  "17.3": {
+   "url": "https://www.tesourotransparente.gov.br/ckan/dataset/83e419da-1552-46bf-bfc3-05160b2c46c9/resource/66d69917-a5d8-4500-b4b2-ef1f5d062430/download/Dados-Abertos.csv",
+   "frase": "emendas parlamentares cvs"
+  },
+  "18.1": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/363854",
+   "frase": "saude publica e relatorio de gestao"
+  },
+  "18.6": {
+   "url": "https://transparencia.betha.cloud/#/nQGU9c_AfJJOHghs6o4O6Q==/consulta/363858",
+   "frase": "conselho municipal de saude"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "portal de transparencia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "fale conosco outras demandas",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "portal de transparencia",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "4 2 despesa por grupo",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "4 2 despesa por grupo",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "transferencias financeiras concedidas",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "transferencias financeiras concedidas",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "diarias",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "receitas orcamentarias diarias",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "tabela de diarias e regulamentacao",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano anual de contratacao pac",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "sancoes e penalidades",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "gestor e fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "recusados"
+  ],
+  [
+   "11.1",
+   "contas publicas",
+   "recusados"
+  ],
+  [
+   "11.2",
+   "saude publica e relatorio de gestao",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "parecer previo e acordao",
+   "recusados"
+  ],
+  [
+   "11.4",
+   "parecer previo e acordao",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "informacoes classificadas e desclassificadas em grau de sigilo",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "informacoes classificadas e desclassificadas em grau de sigilo",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "informacoes classificadas e desclassificadas em grau de sigilo",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "informacoes classificadas e desclassificadas em grau de sigilo",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "portal de transparencia",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "portal de transparencia",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "prefeitura de capixaba",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "16.4",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "17.1",
+   "emendas parlamentares cvs",
+   "aceitos"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares cvs",
+   "aceitos"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares cvs",
+   "recusados"
+  ],
+  [
+   "18.1",
+   "saude publica e relatorio de gestao",
+   "aceitos"
+  ],
+  [
+   "18.1",
+   "saude publica e relatorio de gestao",
+   "aceitos"
+  ],
+  [
+   "18.6",
+   "conselho municipal de saude",
+   "recusados"
+  ],
+  [
+   "19.1",
+   "contas publicas",
+   "aceitos"
+  ]
+ ],
+ "residuo": 18.63,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 04:31:07"
+}

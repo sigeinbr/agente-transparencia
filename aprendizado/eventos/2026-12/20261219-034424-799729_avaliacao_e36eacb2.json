@@ -1,0 +1,762 @@
+{
+ "orgao": "cerro-azul-pr_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.cerroazul.pr.leg.br/site/",
+   "frase": "camara municipal de cerro azul"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.cerroazul.pr.leg.br/site/",
+   "frase": "camara municipal de cerro azul"
+  },
+  "1.4": {
+   "url": "https://www.cerroazul.pr.leg.br/site/",
+   "frase": "camara municipal de cerro azul"
+  },
+  "2.1": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/39_Estrutura-Organizacional.html",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/13_Competencias-do-Legislativo-Municipal.html",
+   "frase": "competencias do legislativo municipal"
+  },
+  "2.3": {
+   "url": "https://www.cerroazul.pr.leg.br/site/#secao-3",
+   "frase": "vereadores"
+  },
+  "2.4": {
+   "url": "https://www.cerroazul.pr.leg.br/contato/",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==",
+   "frase": null
+  },
+  "2.6": {
+   "url": "https://www.cerroazul.pr.leg.br/legislacao/",
+   "frase": "legislacao municipal"
+  },
+  "2.7": {
+   "url": "https://www.cerroazul.pr.leg.br/faq/",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.cerroazul.pr.leg.br/site/",
+   "frase": "camara municipal de cerro azul"
+  },
+  "2.9": {
+   "url": "https://www.cerroazul.pr.leg.br/site/",
+   "frase": "camara municipal de cerro azul"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/335715",
+   "frase": "receita prevista x realizada poder legislativo"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151679",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151679",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151675",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151732",
+   "frase": null
+  },
+  "5.3": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/405435",
+   "frase": "acordos de cooperacao tecnica transferencias nao pecuniarias"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151722",
+   "frase": "servidores ativos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151718",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/91_Padrao-Remuneratorio-dos-Cargos-e-Funcoes.html",
+   "frase": "padrao remuneratorio dos cargos e funcoes"
+  },
+  "6.4": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/89_Estagiarios.html",
+   "frase": "estagiarios"
+  },
+  "6.5": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/413250",
+   "frase": "terceirizados"
+  },
+  "6.6": {
+   "url": "https://www.cerroazul.pr.leg.br/concursos/",
+   "frase": "concurso publico"
+  },
+  "6.7": {
+   "url": "https://www.cerroazul.pr.leg.br/concursos/",
+   "frase": "concurso publico"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/318060",
+   "frase": "despesas de diarias e viagens"
+  },
+  "7.2": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/47_Valores-de-Diarias-Resolucoes.html",
+   "frase": "valores de diarias resolucoes"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151695",
+   "frase": "licitacoes"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151695",
+   "frase": "licitacoes"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151695",
+   "frase": "licitacoes"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151668",
+   "frase": "dispensa de licitacao"
+  },
+  "8.6": {
+   "url": "https://www.cerroazul.pr.leg.br/uploads/pagina/arquivos/RELATORIO-PCA-EXERCICIO-2024.pdf",
+   "frase": "relatorio anual de controle interno exercicio 2024"
+  },
+  "8.7": {
+   "url": "https://www.cerroazul.pr.leg.br/empresaPenalizada/",
+   "frase": "camara municipal de cerro azul"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151723",
+   "frase": "contratos"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151723",
+   "frase": "contratos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/agrupador/171066",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/agrupador/151690",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.1": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/41_Obras.html",
+   "frase": "obras"
+  },
+  "10.2": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/41_Obras.html",
+   "frase": "obras"
+  },
+  "10.3": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/41_Obras.html",
+   "frase": "obras"
+  },
+  "10.4": {
+   "url": "https://cerroazul.pr.leg.br/pagina/41_Obras.html",
+   "frase": "obras"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151713",
+   "frase": null
+  },
+  "11.2": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/92_Relatorio-de-Gestao-e-Atividades.html",
+   "frase": "relatorio de gestao e atividades"
+  },
+  "11.3": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/49_Parecer-do-Tribunal-de-Contas.html",
+   "frase": "camara municipal de cerro azul"
+  },
+  "11.5": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/27_Orcamento-e-Financas-Demonstrativos.html",
+   "frase": "orcamento e financas demonstrativos"
+  },
+  "13.1": {
+   "url": "https://www.cerroazul.pr.leg.br/site/",
+   "frase": "camara municipal de cerro azul"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/consulta/151695",
+   "frase": "licitacoes"
+  },
+  "13.3": {
+   "url": "https://www.cerroazul.pr.leg.br/site/",
+   "frase": "camara municipal de cerro azul"
+  },
+  "13.4": {
+   "url": "https://www.cerroazul.pr.leg.br/site/",
+   "frase": "camara municipal de cerro azul"
+  },
+  "13.5": {
+   "url": "https://www.cerroazul.pr.leg.br/site/",
+   "frase": "camara municipal de cerro azul"
+  },
+  "14.3": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/58_A-Camara-Carta-de-Servicos-ao-Usuario.html",
+   "frase": "carta de servicos ao usuario"
+  },
+  "15.1": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.2": {
+   "url": "https://www.cerroazul.pr.leg.br/site/",
+   "frase": "camara municipal de cerro azul"
+  },
+  "15.3": {
+   "url": "https://cerroazul.pr.leg.br/contato/",
+   "frase": "contato"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/yGRNwZ42XPR36lc1kzdyCw==/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "15.6": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/82_Pesquisa-de-Satisfacao.html",
+   "frase": "pesquisa de satisfacao"
+  },
+  "20.1": {
+   "url": "https://www.cerroazul.pr.leg.br/site/#secao-3",
+   "frase": "vereadores"
+  },
+  "20.2": {
+   "url": "https://www.cerroazul.pr.leg.br/legislacao/",
+   "frase": "legislacao municipal"
+  },
+  "20.3": {
+   "url": "https://www.cerroazul.pr.leg.br/proposicoes/#page-container",
+   "frase": "categoria"
+  },
+  "20.4": {
+   "url": "https://www.cerroazul.pr.leg.br/sessao/",
+   "frase": "pauta das sessoes"
+  },
+  "20.6": {
+   "url": "https://www.cerroazul.pr.leg.br/legislacao/?idCategoriaLegislacao=32",
+   "frase": "legislacao municipal"
+  },
+  "20.8": {
+   "url": "https://www.cerroazul.pr.leg.br/pagina/49_Julgamento-das-Contas-do-Legislativo.html",
+   "frase": "julgamento das contas do legislativo"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "lei 027/2022",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "competencias do legislativo municipal",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao municipal",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao municipal",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada poder legislativo",
+   "recusados"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "acordos de cooperacao tecnica transferencias nao pecuniarias",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores ativos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "padrao remuneratorio dos cargos e funcoes",
+   "recusados"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "recusados"
+  ],
+  [
+   "6.5",
+   "terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "valores de diarias resolucoes",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "valores de diarias resolucoes",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacao",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "licitacao",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "relatorio anual de controle interno exercicio 2024",
+   "recusados"
+  ],
+  [
+   "8.7",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "recusados"
+  ],
+  [
+   "10.1",
+   "obras publicas",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "obras publicas",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao e atividades",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "orcamento e financas demonstrativos",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "orcamento e financas demonstrativos",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos ao usuario",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos ao usuario",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "camara municipal de cerro azul",
+   "recusados"
+  ],
+  [
+   "15.3",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "legislacao municipal",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "legislacao municipal",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "categoria",
+   "recusados"
+  ],
+  [
+   "20.4",
+   "pauta das sessoes",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "pauta das sessoes",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "legislacao municipal",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "legislacao municipal",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "camara municipal de cerro azul",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "julgamento das contas do legislativo",
+   "aceitos"
+  ]
+ ],
+ "residuo": -8.38,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 03:44:24"
+}

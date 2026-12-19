@@ -1,0 +1,511 @@
+{
+ "orgao": "miraguai-rs_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/acesso-informacao",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "1.4": {
+   "url": "https://www.miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "2.1": {
+   "url": "https://www.miraguai.rs.leg.br/publicacao-oficial/estrutura-organizacional-2/estrutura-organizacional/7595fd57684de48677bae559254406a8",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://www.miraguai.rs.leg.br/publicacao-oficial/estrutura-organizacional-2/estrutura-organizacional/7595fd57684de48677bae559254406a8",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://www.miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "2.4": {
+   "url": "https://miraguai.rs.leg.br/publicacao-oficial/lei-organica-municipal-2/lei-organica-municipal-2/b22e2c086adfe65bd10374ba0faddaab",
+   "frase": "fale conosco"
+  },
+  "2.5": {
+   "url": "https://miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "2.6": {
+   "url": "https://miraguai.rs.leg.br/publicacoes-oficiais-subcategoria/publicacoes/63bd42565a1e447eb9aa16d9badab91b",
+   "frase": "leis e atos infralegais"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "2.9": {
+   "url": "https://www.miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consulta/310356",
+   "frase": "receitas e despesas extraorcamentarias"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consulta/310334",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consulta/310334",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consulta/310330",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consulta/310380",
+   "frase": "transferencias financeiras recebidas"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consulta/310369",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consulta/310369",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consulta/310373",
+   "frase": "servidores publicos ativos"
+  },
+  "7.1": {
+   "url": "https://miraguai.rs.leg.br/publicacoes-oficiais-subcategoria/publicacoes/d6854a359dadc1f2940e916750fb5e03",
+   "frase": "regulamentacao diarias"
+  },
+  "7.2": {
+   "url": "https://miraguai.rs.leg.br/publicacao-oficial/005-decreto-regulamenta-o-pagamento-de-diarias/publicacoes/d6854a359dadc1f2940e916750fb5e03",
+   "frase": null
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consultas/82740",
+   "frase": "licitacoes"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consultas/82740",
+   "frase": "licitacoes"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consultas/82740",
+   "frase": "licitacoes"
+  },
+  "8.6": {
+   "url": "https://www.miraguai.rs.leg.br/publicacoes-oficiais-categoria/plano-anual-de-contratacao/7a987f56815c2e4d92147a71140535ac",
+   "frase": "plano anual de contratacao"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consultas/82739",
+   "frase": "contratos"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/consultas/82739",
+   "frase": "contratos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/agrupador/310319",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/agrupador/310343",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "11.3": {
+   "url": "https://miraguai.rs.leg.br/publicacoes-oficiais-subcategoria/publicacoes/68bcaeeb7b1c3f09a1ce061920fccd4c",
+   "frase": "julgamento de contas camara municipal de vereadores de miraguai"
+  },
+  "12.1": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/acesso-informacao",
+   "frase": null
+  },
+  "12.2": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/acesso-informacao",
+   "frase": null
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/acesso-informacao",
+   "frase": null
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://www.miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "13.2": {
+   "url": "https://www.miraguai.rs.leg.br/mapa-do-site",
+   "frase": "mapa do site"
+  },
+  "13.3": {
+   "url": "https://www.miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "13.4": {
+   "url": "https://www.miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "13.5": {
+   "url": "https://www.miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/tqmY4LCHTi_-yJ8kSDptGQ==/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "15.6": {
+   "url": "https://www.miraguai.rs.leg.br/mapa-do-site#satisfacao",
+   "frase": null
+  },
+  "20.1": {
+   "url": "https://www.miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "20.2": {
+   "url": "https://miraguai.rs.leg.br/publicacoes-oficiais-subcategoria/publicacoes/63bd42565a1e447eb9aa16d9badab91b",
+   "frase": "leis e atos infralegais"
+  },
+  "20.3": {
+   "url": "https://cmmiraguai.cittatec.com.br/citta/portal-legislativo/proposicoes/consulta",
+   "frase": null
+  },
+  "20.8": {
+   "url": "https://miraguai.rs.leg.br/publicacao-oficial/025-ata-julgamento-de-contas-2022/publicacoes/68bcaeeb7b1c3f09a1ce061920fccd4c",
+   "frase": null
+  },
+  "20.9": {
+   "url": "https://miraguai.rs.leg.br/",
+   "frase": "camara municipal de vereadores de miraguai"
+  },
+  "20.11": {
+   "url": "https://www.miraguai.rs.leg.br/menu/atividades-legislativas/61dca87f748f933bbf9dfee6283995aa",
+   "frase": "atividades legislativas"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "leis e atos infralegais",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "leis e atos infralegais",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "camara municipal de vereadores de miraguai",
+   "recusados"
+  ],
+  [
+   "2.9",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada poder legislativo",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receitas e despesas extraorcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos ativos",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "servidores publicos ativos",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "servidores publicos ativos",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "regulamentacao diarias",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "licitacoes",
+   "recusados"
+  ],
+  [
+   "8.2",
+   "licitacoes",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "licitacoes",
+   "recusados"
+  ],
+  [
+   "8.6",
+   "plano anual de contratacao",
+   "recusados"
+  ],
+  [
+   "9.1",
+   "contratos",
+   "recusados"
+  ],
+  [
+   "9.2",
+   "contratos",
+   "recusados"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "recusados"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "julgamento de contas camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "julgamento de contas camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "leis e atos infralegais",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "leis e atos infralegais",
+   "aceitos"
+  ],
+  [
+   "20.9",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "20.9",
+   "camara municipal de vereadores de miraguai",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "atividades legislativas",
+   "aceitos"
+  ]
+ ],
+ "residuo": -12.77,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 04:10:09"
+}

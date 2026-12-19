@@ -1,0 +1,691 @@
+{
+ "orgao": "vila-rica-mt_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.vilarica.mt.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de vila rica mt"
+  },
+  "1.2": {
+   "url": "https://transparencia.vilarica.mt.gov.br/",
+   "frase": "banner portal transparencia"
+  },
+  "1.3": {
+   "url": "https://www.vilarica.mt.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de vila rica mt"
+  },
+  "1.4": {
+   "url": "https://www.vilarica.mt.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de vila rica mt"
+  },
+  "2.1": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Administracao/Estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://www.vilarica.mt.gov.br/Secretarias/Administracao/#secao-8",
+   "frase": "competencias da secretaria"
+  },
+  "2.3": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Administracao/Estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.4": {
+   "url": "https://www.vilarica.mt.gov.br/Mapa-Site/#secao-8",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://www.vilarica.mt.gov.br/Secretarias/Administracao/#secao-7",
+   "frase": null
+  },
+  "2.6": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Atos-normativos-proprios/Decretos",
+   "frase": "decretos"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.vilarica.mt.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de vila rica mt"
+  },
+  "2.9": {
+   "url": "https://www.vilarica.mt.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de vila rica mt"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/agrupador/51611",
+   "frase": null
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/agrupador/51611",
+   "frase": null
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/102931",
+   "frase": null
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51650",
+   "frase": null
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51652/detalhe/1212:2336:2175363",
+   "frase": null
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51620",
+   "frase": null
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/58482",
+   "frase": null
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51640",
+   "frase": null
+  },
+  "5.3": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Relatorios/",
+   "frase": "relatorios"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51614",
+   "frase": null
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51625",
+   "frase": null
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51663",
+   "frase": null
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51655",
+   "frase": null
+  },
+  "6.5": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/340793",
+   "frase": null
+  },
+  "6.6": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Gestao-de-pessoas/Concurso-publico/",
+   "frase": "concurso publico"
+  },
+  "6.7": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Gestao-de-pessoas/Concurso-publico/",
+   "frase": "concurso publico"
+  },
+  "7.1": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Diarias/Decreto-de-diarias",
+   "frase": "decreto de diarias"
+  },
+  "7.2": {
+   "url": "https://www.vilarica.mt.gov.br/Publicacoes/Decreto-de-diarias-149/",
+   "frase": "decreto de diarias prefeitura municipal de vila rica mt"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51637",
+   "frase": null
+  },
+  "8.2": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Gestao-de-pessoas/Concurso-publico/Concurso-publico-0022023-edital-de-convocacao-n-0182026-135",
+   "frase": null
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51637",
+   "frase": null
+  },
+  "8.4": {
+   "url": "https://www.vilarica.mt.gov.br/Licitacoes/Dispensa/",
+   "frase": "dispensa"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51660",
+   "frase": "contratos"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51660",
+   "frase": "contratos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==",
+   "frase": "prefeitura de vila rica mt"
+  },
+  "10.1": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Obras/Obras-em-andamento",
+   "frase": "obras em andamento"
+  },
+  "10.2": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Obras/Obras-em-andamento",
+   "frase": "obras em andamento"
+  },
+  "10.3": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Obras/Obras-em-andamento",
+   "frase": "obras em andamento"
+  },
+  "10.4": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Obras/",
+   "frase": "obras"
+  },
+  "11.1": {
+   "url": "https://www.vilarica.mt.gov.br/Secretarias/Financas/",
+   "frase": "financas"
+  },
+  "11.2": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Planejamento/Relatorio-de-gestao-ou-atividades",
+   "frase": "relatorio de gestao"
+  },
+  "11.4": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Planejamento/",
+   "frase": "planejamento"
+  },
+  "11.5": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Lei-de-responsabilidade-fiscal/",
+   "frase": "lei de responsabilidade fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Lei-de-responsabilidade-fiscal/",
+   "frase": "lei de responsabilidade fiscal"
+  },
+  "11.7": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Planejamento/Plano-estrategico-institucional",
+   "frase": "plano estrategico institucional"
+  },
+  "12.1": {
+   "url": "https://www.vilarica.mt.gov.br/SIC/",
+   "frase": null
+  },
+  "12.2": {
+   "url": "https://www.vilarica.mt.gov.br/SIC/",
+   "frase": null
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://www.vilarica.mt.gov.br/SIC/",
+   "frase": null
+  },
+  "12.8": {
+   "url": "https://www.vilarica.mt.gov.br/SIC/",
+   "frase": null
+  },
+  "12.9": {
+   "url": "https://www.vilarica.mt.gov.br/SIC/",
+   "frase": null
+  },
+  "13.1": {
+   "url": "https://www.vilarica.mt.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de vila rica mt"
+  },
+  "13.2": {
+   "url": "https://www.vilarica.mt.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de vila rica mt"
+  },
+  "13.3": {
+   "url": "https://www.vilarica.mt.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de vila rica mt"
+  },
+  "13.4": {
+   "url": "https://www.vilarica.mt.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de vila rica mt"
+  },
+  "13.5": {
+   "url": "https://www.vilarica.mt.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de vila rica mt"
+  },
+  "14.1": {
+   "url": "https://ouvidoria.vilarica.mt.gov.br/Carta-Servicos/",
+   "frase": "carta de servico ao usuario"
+  },
+  "14.2": {
+   "url": "https://ouvidoria.vilarica.mt.gov.br/Carta-Servicos/",
+   "frase": "carta de servico ao usuario"
+  },
+  "14.3": {
+   "url": "https://ouvidoria.vilarica.mt.gov.br/Carta-Servicos/",
+   "frase": "carta de servico ao usuario"
+  },
+  "15.1": {
+   "url": "https://lgpd.vilarica.mt.gov.br/",
+   "frase": "lgpd"
+  },
+  "15.2": {
+   "url": "https://lgpd.vilarica.mt.gov.br/Politica-de-Privacidade/",
+   "frase": "politica de privacidade"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "15.6": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Pesquisa-de-satisfacao/",
+   "frase": "pesquisa de satisfacao"
+  },
+  "16.1": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Renuncia-de-receita/",
+   "frase": "renuncia de receita"
+  },
+  "16.2": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Renuncia-de-receita/",
+   "frase": "renuncia de receita"
+  },
+  "16.3": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Renuncia-de-receita/",
+   "frase": "renuncia de receita"
+  },
+  "16.4": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/365730",
+   "frase": "projetos culturais e esportivos"
+  },
+  "17.1": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Emendas-parlamentares/",
+   "frase": "emendas parlamentares"
+  },
+  "17.2": {
+   "url": "https://transparencia.vilarica.mt.gov.br/Emendas-parlamentares/",
+   "frase": "emendas parlamentares"
+  },
+  "18.1": {
+   "url": "https://www.vilarica.mt.gov.br/Secretarias/Saude/Plano-de-Saude/",
+   "frase": "plano de saude"
+  },
+  "18.5": {
+   "url": "https://transparencia.betha.cloud/#/_vYhW7WAYQlP3I5JNWvSdA==/consulta/51644",
+   "frase": "almoxarifado"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "prefeitura de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "banner portal transparencia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "administracao",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "competencias da secretaria",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "nosso prefeito prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "decretos prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "decretos",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "ouvidoria prefeitura de vila rica",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "relatorios",
+   "recusados"
+  ],
+  [
+   "6.6",
+   "concurso publico prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas com diarias",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "decreto de diarias",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "decreto de diarias prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "decreto de diarias prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "prefeitura de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "obras em andamento",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "obras em andamento",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "obras em andamento",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "financas",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "planejamento",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "plano estrategico institucional",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "decretos prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial prefeitura municipal de vila rica mt",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "carta de servico ao usuario",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "carta de servico ao usuario",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servico ao usuario",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servico ao usuario",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "16.1",
+   "renuncia de receita",
+   "aceitos"
+  ],
+  [
+   "16.2",
+   "renuncia de receita",
+   "recusados"
+  ],
+  [
+   "16.3",
+   "renuncia de receita",
+   "aceitos"
+  ],
+  [
+   "16.4",
+   "projetos culturais e esportivos",
+   "aceitos"
+  ],
+  [
+   "16.4",
+   "projetos culturais e esportivos",
+   "aceitos"
+  ],
+  [
+   "17.1",
+   "emendas parlamentares",
+   "recusados"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares",
+   "recusados"
+  ],
+  [
+   "18.1",
+   "plano de saude",
+   "aceitos"
+  ],
+  [
+   "18.5",
+   "almoxarifado",
+   "aceitos"
+  ]
+ ],
+ "residuo": 21.47,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 05:02:42"
+}

@@ -1,0 +1,670 @@
+{
+ "orgao": "areias-sp_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.areias.sp.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de areias"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.areias.sp.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de areias"
+  },
+  "1.4": {
+   "url": "https://www.areias.sp.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de areias"
+  },
+  "2.1": {
+   "url": "https://www.areias.sp.gov.br/estrutura-organizacional-do-municipio/",
+   "frase": "estrutura organizacional do municipio"
+  },
+  "2.2": {
+   "url": "https://www.areias.sp.gov.br/estrutura-organizacional-do-municipio/",
+   "frase": "estrutura organizacional do municipio"
+  },
+  "2.3": {
+   "url": "https://www.areias.sp.gov.br/estrutura-organizacional-do-municipio/",
+   "frase": "estrutura organizacional do municipio"
+  },
+  "2.4": {
+   "url": "https://www.areias.sp.gov.br/contato/",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://www.areias.sp.gov.br/educacao/",
+   "frase": "educacao prefeitura municipal de areias"
+  },
+  "2.6": {
+   "url": "https://www.areias.sp.gov.br/diario-oficial/",
+   "frase": "diario oficial"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.areias.sp.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de areias"
+  },
+  "2.9": {
+   "url": "https://www.areias.sp.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de areias"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106085",
+   "frase": "receitas orcamentarias"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106085",
+   "frase": "receitas orcamentarias"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106055",
+   "frase": "execucao detalhada de despesas"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106056",
+   "frase": "despesas por credor"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106056",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106088",
+   "frase": "convenios recebidos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106401",
+   "frase": "consulta de pagamento"
+  },
+  "6.4": {
+   "url": "https://www.areias.sp.gov.br/relacao-de-estagiarios-ciee-centro-de-integracao-empresa-escola/",
+   "frase": null
+  },
+  "6.6": {
+   "url": "https://www.areias.sp.gov.br/category/concurso-publico/",
+   "frase": "concurso publico"
+  },
+  "6.7": {
+   "url": "https://www.areias.sp.gov.br/category/concurso-publico/",
+   "frase": "concurso publico"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106067",
+   "frase": "despesas de diarias e viagens"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106077",
+   "frase": "processos licitatorios abertos/em andamento"
+  },
+  "8.2": {
+   "url": "https://www.areias.sp.gov.br/category/audiencias-publicas/editais/#main-content",
+   "frase": null
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106077",
+   "frase": "processos licitatorios abertos/em andamento"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106050",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106047",
+   "frase": "atas de registro de precos"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106047",
+   "frase": "atas de registro de precos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/agrupador/171303",
+   "frase": "fiscais de contratos"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106068",
+   "frase": "obras publicas"
+  },
+  "10.2": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106068",
+   "frase": "obras publicas"
+  },
+  "10.3": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106068",
+   "frase": "obras publicas"
+  },
+  "10.4": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/358536",
+   "frase": "obras publicas paralisadas"
+  },
+  "11.3": {
+   "url": "https://www.areias.sp.gov.br/transparencia-municipal/parecer-contas-publicas-tcesp/",
+   "frase": "parecer contas publicas tcesp prefeitura municipal de areias"
+  },
+  "11.4": {
+   "url": "https://www.areias.sp.gov.br/transparencia-municipal/julgamento-das-contas-pela-camara-municipal/",
+   "frase": null
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/106095",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/333347",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "11.8": {
+   "url": "https://www.areias.sp.gov.br/category/transparencia-2/planejamento/#main-content",
+   "frase": null
+  },
+  "11.9": {
+   "url": "https://www.areias.sp.gov.br/category/transparencia-2/planejamento/#main-content",
+   "frase": null
+  },
+  "11.10": {
+   "url": "https://www.areias.sp.gov.br/category/transparencia-2/planejamento/#main-content",
+   "frase": null
+  },
+  "12.1": {
+   "url": "https://www.areias.sp.gov.br/e-sic/",
+   "frase": "e sic"
+  },
+  "12.2": {
+   "url": "https://www.areias.sp.gov.br/e-sic/",
+   "frase": "e sic"
+  },
+  "12.3": {
+   "url": "https://www.areias.sp.gov.br/e-sic/",
+   "frase": "e sic"
+  },
+  "12.7": {
+   "url": "https://www.areias.sp.gov.br/relatorios-anuais-de-gestao/",
+   "frase": "relatorios anuais de gestao prefeitura municipal de areias"
+  },
+  "12.8": {
+   "url": "https://www.areias.sp.gov.br/perguntas-frequentes-da-sociedade/",
+   "frase": "perguntas frequentes da sociedade prefeitura municipal de areias"
+  },
+  "12.9": {
+   "url": "https://www.areias.sp.gov.br/perguntas-frequentes-da-sociedade/",
+   "frase": "perguntas frequentes da sociedade prefeitura municipal de areias"
+  },
+  "13.1": {
+   "url": "https://www.areias.sp.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de areias"
+  },
+  "13.2": {
+   "url": "https://www.areias.sp.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de areias"
+  },
+  "13.3": {
+   "url": "https://www.areias.sp.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de areias"
+  },
+  "13.4": {
+   "url": "https://www.areias.sp.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de areias"
+  },
+  "13.5": {
+   "url": "https://www.areias.sp.gov.br/",
+   "frase": "pagina inicial prefeitura municipal de areias"
+  },
+  "14.1": {
+   "url": "https://www.areias.sp.gov.br/category/transparencia-2/ouvidoria/#main-content",
+   "frase": "ouvidoria municipal"
+  },
+  "14.2": {
+   "url": "https://www.areias.sp.gov.br/category/transparencia-2/ouvidoria/#main-content",
+   "frase": "ouvidoria municipal"
+  },
+  "14.3": {
+   "url": "https://www.areias.sp.gov.br/category/transparencia-2/ouvidoria/#main-content",
+   "frase": "ouvidoria municipal"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "16.1": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==",
+   "frase": null
+  },
+  "16.2": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==",
+   "frase": null
+  },
+  "16.3": {
+   "url": "https://www.areias.sp.gov.br/category/secretarias/assistencia-social/lista-de-beneficiarios-do-bolsa-familia/#main-content",
+   "frase": "beneficiarios bolsa familia 2026"
+  },
+  "17.1": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/288745",
+   "frase": "emendas parlamentares consolidado"
+  },
+  "17.2": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/288745",
+   "frase": "emendas parlamentares consolidado"
+  },
+  "17.3": {
+   "url": "https://transparencia.betha.cloud/#/GoRfGQmtjayfyhyNYoyGOw==/consulta/333347",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "18.2": {
+   "url": "https://www.areias.sp.gov.br/category/audiencias-publicas/editais/#main-content",
+   "frase": null
+  },
+  "19.3": {
+   "url": "https://www.areias.sp.gov.br/category/secretarias/educacao/fundeb/",
+   "frase": "fundeb"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "pagina inicial prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "pagina inicial prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional do municipio",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional do municipio",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional do municipio",
+   "recusados"
+  ],
+  [
+   "2.3",
+   "saude prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional do municipio",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "telefones uteis",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "educacao prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "educacao prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "decretos 2026",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes da sociedade prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "pagina inicial prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receitas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receitas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receitas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receitas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "recusados"
+  ],
+  [
+   "6.2",
+   "consulta de pagamento",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "consulta de pagamento",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "processo seletivo 2026 prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios abertos/em andamento",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "processos licitatorios abertos/em andamento",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "recusados"
+  ],
+  [
+   "8.5",
+   "atas de registro de precos",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "atas de registro de precos",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "atas de registro de precos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "recusados"
+  ],
+  [
+   "10.1",
+   "obras publicas",
+   "recusados"
+  ],
+  [
+   "10.2",
+   "obras publicas",
+   "recusados"
+  ],
+  [
+   "10.3",
+   "obras publicas",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "parecer contas publicas tcesp prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "parecer contas publicas tcesp prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "recusados"
+  ],
+  [
+   "11.6",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "recusados"
+  ],
+  [
+   "11.8",
+   "arquivos transparencia prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "arquivos transparencia prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "arquivos transparencia prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "e sic",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "relatorios anuais de gestao prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "relatorios anuais de gestao prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "perguntas frequentes da sociedade prefeitura municipal de areias",
+   "recusados"
+  ],
+  [
+   "12.9",
+   "perguntas frequentes da sociedade prefeitura municipal de areias",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "pagina inicial prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial prefeitura municipal de areias",
+   "recusados"
+  ],
+  [
+   "13.4",
+   "pagina inicial prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria municipal",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria municipal",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos prefeitura municipal de areias",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "ouvidoria municipal",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "lgpd e governo digital",
+   "recusados"
+  ],
+  [
+   "16.3",
+   "beneficiarios bolsa familia 2026",
+   "recusados"
+  ],
+  [
+   "17.1",
+   "emendas parlamentares consolidado",
+   "aceitos"
+  ],
+  [
+   "17.1",
+   "emendas parlamentares consolidado",
+   "aceitos"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "aceitos"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "aceitos"
+  ],
+  [
+   "19.3",
+   "fundeb",
+   "recusados"
+  ]
+ ],
+ "residuo": -19.87,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 00:51:14"
+}

@@ -1,0 +1,742 @@
+{
+ "orgao": "arroio-do-tigre-rs_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/",
+   "frase": "prefeitura municipal de arroio do tigre rs"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/",
+   "frase": "prefeitura municipal de arroio do tigre rs"
+  },
+  "1.4": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/",
+   "frase": "prefeitura municipal de arroio do tigre rs"
+  },
+  "2.1": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/wp-content/uploads/2026/05/Lei-Ordinaria-2884-2017-de-Arroio-do-Tigre-RS.pdf",
+   "frase": "lei da estrutura organizacional"
+  },
+  "2.2": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/wp-content/uploads/2026/05/Lei-Ordinaria-2884-2017-de-Arroio-do-Tigre-RS.pdf",
+   "frase": "lei da estrutura organizacional"
+  },
+  "2.3": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/wp-content/uploads/2026/05/Lei-Ordinaria-2884-2017-de-Arroio-do-Tigre-RS.pdf",
+   "frase": "lei da estrutura organizacional"
+  },
+  "2.4": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/telefones-uteis/",
+   "frase": "telefones uteis"
+  },
+  "2.5": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/",
+   "frase": "prefeitura municipal de arroio do tigre rs"
+  },
+  "2.6": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/decretos-2026/",
+   "frase": "decretos 2026"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/perguntas-frequentes",
+   "frase": "perguntas frequentes faq"
+  },
+  "2.8": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/",
+   "frase": "prefeitura municipal de arroio do tigre rs"
+  },
+  "2.9": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/",
+   "frase": "prefeitura municipal de arroio do tigre rs"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/agrupador/363759",
+   "frase": "receita prevista x realizada"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/agrupador/363759",
+   "frase": "receita prevista x realizada"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363728",
+   "frase": "divida ativa"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363738",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363738",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363734",
+   "frase": "despesas por credor"
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363751",
+   "frase": "parcerias e convenios repassados"
+  },
+  "5.3": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/acordos-firmados-que-nao-envolvam-recursos/",
+   "frase": "acordos firmados que nao envolvam recursos"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363777",
+   "frase": "servidores cedidos/recebidos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363778",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363721",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363729",
+   "frase": "estagiarios"
+  },
+  "6.6": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/processos-seletivos/",
+   "frase": "processos seletivos prefeitura municipal de arroio do tigre rs"
+  },
+  "6.7": {
+   "url": "https://www.arroiodotigre.rs.gov.br/site/concurso-publico-2025/",
+   "frase": null
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363765",
+   "frase": "receitas orcamentarias diarias"
+  },
+  "7.2": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/wp-content/uploads/2026/05/Diarias.pdf",
+   "frase": "tabela de valores de diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363753",
+   "frase": "processos licitatorios abertos/em andamento"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363753",
+   "frase": "processos licitatorios abertos/em andamento"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363753",
+   "frase": "processos licitatorios abertos/em andamento"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/406401",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/413973",
+   "frase": "atas de registro de preco"
+  },
+  "8.6": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/wp-content/uploads/2026/05/PAC.pdf",
+   "frase": "plano anual de contratacoes"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363774",
+   "frase": "contratos educacao"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363774",
+   "frase": "contratos educacao"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/agrupador/363723",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/agrupador/363747",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "11.2": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/relatorio-anual-de-gestao-da-ouvidoria/",
+   "frase": "relatorio anual de gestao da ouvidoria"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363776",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363776",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.8": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/wp-content/uploads/2026/05/PPA.pdf",
+   "frase": null
+  },
+  "11.9": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/wp-content/uploads/2026/05/3.722-25-ldo-2026-copia-impressao.pdf",
+   "frase": null
+  },
+  "11.10": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/wp-content/uploads/2026/05/3.741-Lei-no-162-2025-LOA-2026-copia-impressao.pdf",
+   "frase": null
+  },
+  "12.1": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/servicos-de-informacao-ao-cidadao/",
+   "frase": "servico de informacao ao cidadao sic"
+  },
+  "12.2": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/servicos-de-informacao-ao-cidadao/",
+   "frase": "servico de informacao ao cidadao sic"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/acesso-informacao",
+   "frase": "lei de acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/acesso-informacao",
+   "frase": "lei de acesso a informacao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "12.8": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/servicos-de-informacao-ao-cidadao/",
+   "frase": "servico de informacao ao cidadao sic"
+  },
+  "12.9": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/servicos-de-informacao-ao-cidadao/",
+   "frase": "servico de informacao ao cidadao sic"
+  },
+  "13.1": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/",
+   "frase": "prefeitura municipal de arroio do tigre rs"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/acesso-informacao",
+   "frase": "lei de acesso a informacao"
+  },
+  "13.3": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/",
+   "frase": "prefeitura municipal de arroio do tigre rs"
+  },
+  "13.4": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/",
+   "frase": "prefeitura municipal de arroio do tigre rs"
+  },
+  "13.5": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/",
+   "frase": "prefeitura municipal de arroio do tigre rs"
+  },
+  "14.1": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/relatorio-anual-de-gestao-da-ouvidoria/",
+   "frase": "relatorio anual de gestao da ouvidoria"
+  },
+  "14.2": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/relatorio-anual-de-gestao-da-ouvidoria/",
+   "frase": "relatorio anual de gestao da ouvidoria"
+  },
+  "14.3": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/wp-content/uploads/2026/10/CARTA-DE-SERVICOS.pdf",
+   "frase": "carta de servicos"
+  },
+  "15.3": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/wp-content/uploads/2021/07/CARTA-DE-SERVICOS-1.pdf",
+   "frase": "link de acesso a carta de servicos ao cidadao"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "16.1": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363712",
+   "frase": "incentivos fiscais concedidos"
+  },
+  "16.2": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363712",
+   "frase": "incentivos fiscais concedidos"
+  },
+  "16.3": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363712",
+   "frase": "incentivos fiscais concedidos"
+  },
+  "17.1": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/emendas-parlamentares/",
+   "frase": "emendas parlamentares"
+  },
+  "17.2": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/emendas-parlamentares/",
+   "frase": "emendas parlamentares"
+  },
+  "18.1": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/planejamento-e-servicos-da-saude/",
+   "frase": "panejamento e servicos da saude"
+  },
+  "18.3": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363750",
+   "frase": "pacientes em fila de espera"
+  },
+  "18.4": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363732",
+   "frase": "estoque de medicamentos"
+  },
+  "18.5": {
+   "url": "https://transparencia.betha.cloud/#/skrHNdQn70a7vV8onFznyw==/consulta/363742",
+   "frase": "movimentacao de estoque"
+  },
+  "19.1": {
+   "url": "http://www.arroiodotigre.rs.gov.br/site/planejamento-e-servicos-da-educacao/",
+   "frase": "planejamento e servicos de educacao"
+  },
+  "19.2": {
+   "url": "https://www.arroiodotigre.rs.gov.br/site/wp-content/uploads/2023/07/OFICIO-VAGAS-DAS-EMEIS.pdf",
+   "frase": null
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "prefeitura municipal de arroio do tigre rs",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "prefeitura municipal de arroio do tigre rs",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "lei de acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura municipal de arroio do tigre rs",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura oganizacional prefeitura municipal de arroio do tigre rs",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "lei da estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "lei da estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "lei da estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "lei da estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "telefones uteis",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "prefeitura municipal de arroio do tigre rs",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "decretos 2026",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes faq",
+   "recusados"
+  ],
+  [
+   "2.8",
+   "prefeitura municipal de arroio do tigre rs",
+   "recusados"
+  ],
+  [
+   "2.9",
+   "prefeitura municipal de arroio do tigre rs",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receitas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "divida ativa",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "parcerias e convenios repassados",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "parcerias e convenios repassados",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "acordos firmados que nao envolvam recursos",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "acordos firmados que nao envolvam recursos",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos ativos",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores cedidos/recebidos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores publicos ativos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "padrao remuneratorio dos cargos e funcoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "processos seletivos prefeitura municipal de arroio do tigre rs",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "processos seletivos prefeitura municipal de arroio do tigre rs",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "receitas orcamentarias diarias",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "tabela de valores de diarias",
+   "recusados"
+  ],
+  [
+   "8.1",
+   "processos licitatorios abertos/em andamento",
+   "recusados"
+  ],
+  [
+   "8.2",
+   "processos licitatorios abertos/em andamento",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios abertos/em andamento",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.5",
+   "atas de registro de preco",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano anual de contratacoes",
+   "recusados"
+  ],
+  [
+   "9.1",
+   "contratos educacao",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos educacao",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio anual de gestao da ouvidoria",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "recusados"
+  ],
+  [
+   "11.6",
+   "relatorios da lei de responsabilidade fiscal",
+   "recusados"
+  ],
+  [
+   "12.1",
+   "servico de informacao ao cidadao sic",
+   "recusados"
+  ],
+  [
+   "12.3",
+   "lei de acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "lei de acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "recusados"
+  ],
+  [
+   "12.8",
+   "servico de informacao ao cidadao sic",
+   "recusados"
+  ],
+  [
+   "12.9",
+   "servico de informacao ao cidadao sic",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "prefeitura municipal de arroio do tigre rs",
+   "recusados"
+  ],
+  [
+   "13.2",
+   "lei de acesso a informacao",
+   "recusados"
+  ],
+  [
+   "13.3",
+   "prefeitura municipal de arroio do tigre rs",
+   "recusados"
+  ],
+  [
+   "13.4",
+   "prefeitura municipal de arroio do tigre rs",
+   "recusados"
+  ],
+  [
+   "13.5",
+   "prefeitura municipal de arroio do tigre rs",
+   "recusados"
+  ],
+  [
+   "14.1",
+   "relatorio anual de gestao da ouvidoria",
+   "recusados"
+  ],
+  [
+   "14.2",
+   "relatorio anual de gestao da ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos",
+   "recusados"
+  ],
+  [
+   "15.3",
+   "link de acesso a carta de servicos ao cidadao",
+   "recusados"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "recusados"
+  ],
+  [
+   "16.1",
+   "incentivos fiscais concedidos",
+   "recusados"
+  ],
+  [
+   "16.2",
+   "incentivos fiscais concedidos",
+   "aceitos"
+  ],
+  [
+   "16.2",
+   "incentivos fiscais concedidos",
+   "aceitos"
+  ],
+  [
+   "16.3",
+   "incentivos fiscais concedidos",
+   "aceitos"
+  ],
+  [
+   "16.3",
+   "incentivos fiscais concedidos",
+   "aceitos"
+  ],
+  [
+   "17.1",
+   "emendas parlamentares",
+   "recusados"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares",
+   "recusados"
+  ],
+  [
+   "18.1",
+   "panejamento e servicos da saude",
+   "aceitos"
+  ],
+  [
+   "18.1",
+   "panejamento e servicos da saude",
+   "aceitos"
+  ],
+  [
+   "18.3",
+   "pacientes em fila de espera",
+   "aceitos"
+  ],
+  [
+   "18.3",
+   "pacientes em fila de espera",
+   "aceitos"
+  ],
+  [
+   "18.4",
+   "estoque de medicamentos",
+   "recusados"
+  ],
+  [
+   "18.5",
+   "movimentacao de estoque",
+   "recusados"
+  ],
+  [
+   "19.1",
+   "planejamento e servicos de educacao",
+   "aceitos"
+  ],
+  [
+   "19.1",
+   "planejamento e servicos de educacao",
+   "aceitos"
+  ]
+ ],
+ "residuo": -22.28,
+ "tipo": "avaliacao",
+ "quando": "2026-12-18 23:59:13"
+}

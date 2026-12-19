@@ -1,0 +1,879 @@
+{
+ "orgao": "bujari-ac_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "1.4": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.4": {
+   "url": "https://www.bujari.ac.gov.br/paginas/fale-conosco",
+   "frase": "fale conosco"
+  },
+  "2.5": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "2.6": {
+   "url": "https://www.bujari.ac.gov.br/bdpublicacoes?categoria=legislacao",
+   "frase": "contas publicas"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "2.9": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/agrupador/37530",
+   "frase": "receita prevista x realizada"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/agrupador/37530",
+   "frase": "receita prevista x realizada"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/103341",
+   "frase": "divida ativa"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/403415",
+   "frase": "copia despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/403415",
+   "frase": "copia despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/201023",
+   "frase": "4 3 despesas por credor historico c/licitacoes e/ou contratos"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/37541",
+   "frase": "transferencias financeiras recebidas"
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/153797",
+   "frase": "movimentacao bancaria mensal"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/37531",
+   "frase": "servidores publicos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/37581",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/37581",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/37573",
+   "frase": "estagiarios"
+  },
+  "6.5": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/363827",
+   "frase": "terceirizados listagem"
+  },
+  "6.6": {
+   "url": "https://www.bujari.ac.gov.br/bdpublicacoes?categoria=concursos",
+   "frase": "contas publicas"
+  },
+  "6.7": {
+   "url": "https://www.bujari.ac.gov.br/bdpublicacoes?categoria=concursos",
+   "frase": "contas publicas"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/37552",
+   "frase": "receitas orcamentarias diarias"
+  },
+  "7.2": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/363828",
+   "frase": "tabela de diarias e regulamentacao"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/201023",
+   "frase": "4 3 despesas por credor historico c/licitacoes e/ou contratos"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/201023",
+   "frase": "4 3 despesas por credor historico c/licitacoes e/ou contratos"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/201023",
+   "frase": "4 3 despesas por credor historico c/licitacoes e/ou contratos"
+  },
+  "8.6": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/363829",
+   "frase": "plano anual de contratacao pac"
+  },
+  "8.7": {
+   "url": "https://www.bujari.ac.gov.br/paginas/san%C3%A7%C3%B5es-e-penalidades",
+   "frase": "sancoes e penalidades"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/201023",
+   "frase": "4 3 despesas por credor historico c/licitacoes e/ou contratos"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/201023",
+   "frase": "4 3 despesas por credor historico c/licitacoes e/ou contratos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/363836",
+   "frase": null
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/agrupador/37529",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.4": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==",
+   "frase": null
+  },
+  "11.1": {
+   "url": "https://www.bujari.ac.gov.br/bdpublicacoes?categoria=contas-publicas&modalidade=Balan%C3%A7o+anual",
+   "frase": "contas publicas"
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/363838",
+   "frase": "saude publica e relatorio de gestao"
+  },
+  "11.3": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/363485",
+   "frase": "parecer previo e acordao"
+  },
+  "11.4": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/363485",
+   "frase": "parecer previo e acordao"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/37544",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/37544",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "11.7": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==",
+   "frase": null
+  },
+  "11.10": {
+   "url": "https://www.bujari.ac.gov.br/bdpublicacoes?categoria=contas-publicas&modalidade=LOA",
+   "frase": "contas publicas"
+  },
+  "12.1": {
+   "url": "https://www.bujari.ac.gov.br/paginas/sic---servi%C3%A7o-de-informa%C3%A7%C3%A3o-ao-cidad%C3%A3o",
+   "frase": "sic servico de informacao ao cidadao"
+  },
+  "12.2": {
+   "url": "https://www.bujari.ac.gov.br/paginas/sic---servi%C3%A7o-de-informa%C3%A7%C3%A3o-ao-cidad%C3%A3o",
+   "frase": "sic servico de informacao ao cidadao"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://www.bujari.ac.gov.br/paginas/sic---servi%C3%A7o-de-informa%C3%A7%C3%A3o-ao-cidad%C3%A3o",
+   "frase": "sic servico de informacao ao cidadao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": null
+  },
+  "12.8": {
+   "url": "https://www.bujari.ac.gov.br/paginas/grau-de-sigilo",
+   "frase": "rol de documentos com sigilo"
+  },
+  "12.9": {
+   "url": "https://www.bujari.ac.gov.br/paginas/grau-de-sigilo",
+   "frase": "rol de documentos com sigilo"
+  },
+  "13.1": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "13.2": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "13.3": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "13.4": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "13.5": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "14.1": {
+   "url": "https://www.bujari.ac.gov.br/paginas/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.bujari.ac.gov.br/paginas/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://www.bujari.ac.gov.br/bdpublicacoes?categoria=servicos",
+   "frase": "contas publicas"
+  },
+  "15.1": {
+   "url": "https://www.bujari.ac.gov.br/paginas/lgpd",
+   "frase": "lgpd"
+  },
+  "15.2": {
+   "url": "https://www.bujari.ac.gov.br/",
+   "frase": "bujari prefeitura de bujari brazil"
+  },
+  "15.3": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/acesso-informacao/solicitacao-acesso-informacao",
+   "frase": null
+  },
+  "15.4": {
+   "url": "https://www.bujari.ac.gov.br/paginas/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "15.5": {
+   "url": "https://www.bujari.ac.gov.br/paginas/lgpd",
+   "frase": "lgpd"
+  },
+  "15.6": {
+   "url": "https://www.bujari.ac.gov.br/paginas/pesquisa-de-satisfa%C3%A7%C3%A3o",
+   "frase": "pesquisa de satisfacao"
+  },
+  "16.1": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/37564",
+   "frase": "incentivos fiscais concedidos"
+  },
+  "17.1": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/332624",
+   "frase": "emendas parlamentares federais"
+  },
+  "17.2": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/332624",
+   "frase": "emendas parlamentares federais"
+  },
+  "17.3": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/289113",
+   "frase": "emendas pix"
+  },
+  "18.4": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/209014",
+   "frase": "18 5 estoque de medicamentos quinzenal"
+  },
+  "18.5": {
+   "url": "https://transparencia.betha.cloud/#/rPVa8OT94Vltxm-a4hP2Vw==/consulta/209014",
+   "frase": "18 5 estoque de medicamentos quinzenal"
+  },
+  "19.4": {
+   "url": "https://www.bujari.ac.gov.br/paginas/cmas",
+   "frase": "cmas bujari"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "secretarias",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receitas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "divida ativa",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "divida ativa",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "4 1 despesas empenhadas liquidadas e pagas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "copia despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "copia despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "4 3 despesas por credor historico c/licitacoes e/ou contratos",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "4 3 despesas por credor historico c/licitacoes e/ou contratos",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "movimentacao bancaria mensal",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "folha de pagamento",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "terceirizados listagem",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "terceirizados listagem",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "diarias",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "receitas orcamentarias diarias",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "tabela de diarias e regulamentacao",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "tabela de diarias e regulamentacao",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "4 3 despesas por credor historico c/licitacoes e/ou contratos",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "4 3 despesas por credor historico c/licitacoes e/ou contratos",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "4 3 despesas por credor historico c/licitacoes e/ou contratos",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano anual de contratacao pac",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano anual de contratacao pac",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "sancoes e penalidades",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "4 3 despesas por credor historico c/licitacoes e/ou contratos",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "4 3 despesas por credor historico c/licitacoes e/ou contratos",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "saude publica e relatorio de gestao",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "parecer previo bujari",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "parecer previo e acordao",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "parecer previo bujari",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "parecer previo e acordao",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "rol de documentos com sigilo",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "rol de documentos com sigilo",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "rol de documentos com sigilo",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "rol de documentos com sigilo",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "contas publicas",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "bujari prefeitura de bujari brazil",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa de satisfacao",
+   "recusados"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares federais",
+   "recusados"
+  ],
+  [
+   "17.3",
+   "emendas pix",
+   "recusados"
+  ],
+  [
+   "18.4",
+   "18 5 estoque de medicamentos quinzenal",
+   "recusados"
+  ],
+  [
+   "18.5",
+   "18 5 estoque de medicamentos quinzenal",
+   "aceitos"
+  ],
+  [
+   "18.5",
+   "18 5 estoque de medicamentos quinzenal",
+   "aceitos"
+  ],
+  [
+   "19.4",
+   "cmas bujari",
+   "aceitos"
+  ],
+  [
+   "19.4",
+   "cmas bujari",
+   "aceitos"
+  ]
+ ],
+ "residuo": 5.92,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 00:28:59"
+}

@@ -1,0 +1,544 @@
+{
+ "orgao": "boa-vista-das-missoes-rs_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/",
+   "frase": null
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/",
+   "frase": null
+  },
+  "1.4": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/",
+   "frase": null
+  },
+  "2.1": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/camara/estrutura-organizacional/",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/camara/estrutura-organizacional/",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/vereadores/",
+   "frase": "vereadores"
+  },
+  "2.4": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/mapa-do-site/#custom_html-3",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/mapa-do-site/#custom_html-2",
+   "frase": "expediente"
+  },
+  "2.6": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/atividades-legislativas/atas-das-sessoes/",
+   "frase": "atas das sessoes"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/",
+   "frase": null
+  },
+  "2.9": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/",
+   "frase": null
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==/consulta/169169",
+   "frase": "receitas e despesas extraorcamentarias"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==/consulta/169145",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==/consulta/169145",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==/consulta/169141",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==/consulta/169222",
+   "frase": "transferencias financeiras recebidas"
+  },
+  "5.3": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/ano-2024-relatorio-de-obras/#secao-2",
+   "frase": null
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==/consulta/169192",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==/consulta/169192",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==/consulta/169219",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.4": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/relacao-de-estagiarios/",
+   "frase": "relacao de estagiarios"
+  },
+  "6.6": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/contas-publicas/recursos-humanos/",
+   "frase": "recursos humanos"
+  },
+  "6.7": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/publicacoes/concurso-publico-processos-seletivos/#secao-0",
+   "frase": null
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==/consulta/169151",
+   "frase": "despesas de diarias e viagens"
+  },
+  "7.2": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/contas-publicas/tabela-de-diarias/",
+   "frase": "tabela de diarias"
+  },
+  "8.1": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/ano-2025-relatorio-de-obras/",
+   "frase": "ano 2025 relatorio de obras"
+  },
+  "8.2": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/publicacoes/concurso-publico-processos-seletivos/#secao-0",
+   "frase": null
+  },
+  "8.3": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/ano-2025-relatorio-de-obras/",
+   "frase": "ano 2025 relatorio de obras"
+  },
+  "8.4": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/dispensa-de-licitacao/#secao-0",
+   "frase": null
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/nWd_aDyeng33u8gUScSg3g==/agrupador/169155",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.1": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/ano-2026-relatorio-de-obras/",
+   "frase": "ano 2026 relatorio de obras"
+  },
+  "10.2": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/ano-2026-relatorio-de-obras/",
+   "frase": "ano 2026 relatorio de obras"
+  },
+  "10.3": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/ano-2026-relatorio-de-obras/",
+   "frase": "ano 2026 relatorio de obras"
+  },
+  "11.1": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/contas-publicas/prestacao-de-contas-relativas-ao-ano-anterior/",
+   "frase": "prestacao de contas relativas ao ano anterior"
+  },
+  "11.2": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/relatorio-de-gestao-fiscal-rgf/",
+   "frase": "relatorio de gestao fiscal rgf"
+  },
+  "11.5": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/relatorio-de-gestao-fiscal-rgf/",
+   "frase": "relatorio de gestao fiscal rgf"
+  },
+  "11.7": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/plano-estrategico-institucional/#secao-0",
+   "frase": "plano estrategico institucional"
+  },
+  "12.7": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/wp-content/uploads/2025/03/RELATORIO-ANUAL-OUVIDORIA-2024.pdf",
+   "frase": "relatorio estatistico"
+  },
+  "13.1": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/",
+   "frase": null
+  },
+  "13.2": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/mapa-do-site/",
+   "frase": "mapa do site"
+  },
+  "13.3": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/",
+   "frase": null
+  },
+  "13.4": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/",
+   "frase": null
+  },
+  "13.5": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/",
+   "frase": null
+  },
+  "14.1": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/ouvidoria/",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/ouvidoria/",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/wp-content/uploads/2025/02/Carta-de-Servicos-ao-Usuario.pdf",
+   "frase": "carta pdf"
+  },
+  "15.1": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/portaria-no-014-2025-nomeia-servidor-para-desempenhar-a-funcao-de-encaregado-pelo-tratamento-de-dados-pessoais-lgpd-da-camara-municipal-de-vereadores-evandro-marcos-sangiogo/",
+   "frase": null
+  },
+  "15.4": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/dados-abertos/#secao-0",
+   "frase": "dados abertos informacao"
+  },
+  "15.6": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/pesquisas-de-satisfacao/",
+   "frase": "pesquisas de satisfacao"
+  },
+  "20.1": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/vereadores/",
+   "frase": "vereadores"
+  },
+  "20.2": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/publicacoes/projetos-de-lei-do-legislativo/",
+   "frase": "projetos de lei do legislativo"
+  },
+  "20.3": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/publicacoes/projetos-de-lei-do-executivo/",
+   "frase": "projetos de lei do executivo"
+  },
+  "20.4": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/atividades-legislativas/pauta-das-comissoes/",
+   "frase": "pauta das comissoes"
+  },
+  "20.5": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/atividades-legislativas/pauta-das-comissoes/",
+   "frase": "pauta das comissoes"
+  },
+  "20.6": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/atividades-legislativas/atas-das-comissoes/",
+   "frase": "atas das comissoes"
+  },
+  "20.8": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/ano-2024-relatorio-de-obras/",
+   "frase": "ano 2024 relatorio de obras"
+  },
+  "20.9": {
+   "url": "https://www.facebook.com/camara.boa.vista.das.missoes",
+   "frase": null
+  },
+  "20.10": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/cota-parlamentar/",
+   "frase": "cota parlamentar"
+  },
+  "20.11": {
+   "url": "https://camaraboavistadasmissoes.rs.gov.br/categoria/atividades-legislativas-dos-parlamentares/",
+   "frase": "atividades legislativas dos parlamentares"
+  }
+ },
+ "observacoes": [
+  [
+   "2.1",
+   "mesa diretora 2025",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "mesa diretora 2025",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "expediente",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "atas das sessoes",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "atas das sessoes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada poder legislativo",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receitas e despesas extraorcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "recusados"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "recusados"
+  ],
+  [
+   "4.3",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "relacao de estagiarios",
+   "recusados"
+  ],
+  [
+   "6.6",
+   "concurso publico processos seletivos",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "recursos humanos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico processos seletivos",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "tabela de diarias",
+   "recusados"
+  ],
+  [
+   "8.1",
+   "ano 2025 relatorio de obras",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "ano 2025 relatorio de obras",
+   "recusados"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "recusados"
+  ],
+  [
+   "10.1",
+   "ano 2026 relatorio de obras",
+   "recusados"
+  ],
+  [
+   "10.2",
+   "ano 2026 relatorio de obras",
+   "recusados"
+  ],
+  [
+   "10.3",
+   "ano 2026 relatorio de obras",
+   "recusados"
+  ],
+  [
+   "11.1",
+   "prestacao de contas relativas ao ano anterior",
+   "recusados"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao fiscal rgf",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorio de gestao fiscal rgf",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "plano estrategico institucional",
+   "recusados"
+  ],
+  [
+   "12.7",
+   "relatorio estatistico",
+   "recusados"
+  ],
+  [
+   "13.2",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta pdf",
+   "recusados"
+  ],
+  [
+   "15.4",
+   "dados abertos informacao",
+   "recusados"
+  ],
+  [
+   "15.6",
+   "pesquisas de satisfacao",
+   "recusados"
+  ],
+  [
+   "20.1",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "projetos de lei do legislativo",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "projetos de lei do legislativo",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "projetos de lei do executivo",
+   "recusados"
+  ],
+  [
+   "20.4",
+   "ordem do dia",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "pauta das comissoes",
+   "aceitos"
+  ],
+  [
+   "20.5",
+   "pauta das comissoes",
+   "recusados"
+  ],
+  [
+   "20.6",
+   "atas das comissoes",
+   "recusados"
+  ],
+  [
+   "20.8",
+   "ano 2024 relatorio de obras",
+   "recusados"
+  ],
+  [
+   "20.10",
+   "cota parlamentar",
+   "recusados"
+  ],
+  [
+   "20.11",
+   "atividades legislativas dos parlamentares",
+   "recusados"
+  ]
+ ],
+ "residuo": -31.62,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 00:00:12"
+}

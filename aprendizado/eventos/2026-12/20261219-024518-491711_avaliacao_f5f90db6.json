@@ -1,0 +1,465 @@
+{
+ "orgao": "caarapo-ms_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://camaracaarapo.ms.gov.br/",
+   "frase": "homepage camara municipal de caarapo ms"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://camaracaarapo.ms.gov.br/",
+   "frase": "homepage camara municipal de caarapo ms"
+  },
+  "1.4": {
+   "url": "https://camaracaarapo.ms.gov.br/",
+   "frase": "homepage camara municipal de caarapo ms"
+  },
+  "2.1": {
+   "url": "https://camaracaarapo.ms.gov.br/regimento-interno/",
+   "frase": "regimento interno camara municipal de caarapo ms"
+  },
+  "2.2": {
+   "url": "https://camaracaarapo.ms.gov.br/lei-organica-municipal/",
+   "frase": "lei organica municipal camara municipal de caarapo ms"
+  },
+  "2.3": {
+   "url": "https://camaracaarapo.ms.gov.br/mesa-diretora/",
+   "frase": "mesa diretora"
+  },
+  "2.4": {
+   "url": "https://camaracaarapo.ms.gov.br/contato/",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://camaracaarapo.ms.gov.br/contato/",
+   "frase": "contato"
+  },
+  "2.6": {
+   "url": "https://camaracaarapo.ms.gov.br/category/atividade-legislativa/leis/decretos/",
+   "frase": "decretos"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.9": {
+   "url": "https://camaracaarapo.ms.gov.br/",
+   "frase": "homepage camara municipal de caarapo ms"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/335457",
+   "frase": "receita prevista x realizada poder legislativo"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/218662",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/218662",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/218656",
+   "frase": "despesas por credor"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/218725",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/218725",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/218745",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.6": {
+   "url": "https://camaracaarapo.ms.gov.br/category/publicacoes/concursos/",
+   "frase": "concursos"
+  },
+  "6.7": {
+   "url": "https://camaracaarapo.ms.gov.br/category/publicacoes/concursos/",
+   "frase": "concursos"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/218639",
+   "frase": null
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/218690",
+   "frase": "processos licitatorios abertos/em andamento"
+  },
+  "8.2": {
+   "url": "https://camaracaarapo.ms.gov.br/category/publicacoes/licitacoes/",
+   "frase": "licitacoes"
+  },
+  "8.3": {
+   "url": "https://camaracaarapo.ms.gov.br/category/publicacoes/licitacoes/",
+   "frase": "licitacoes"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/218645",
+   "frase": "dispensa de licitacao"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/218734",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/consulta/218734/detalhe/8187:9520:229_9520",
+   "frase": null
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/agrupador/218640",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/agrupador/218679",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "11.1": {
+   "url": "https://camaracaarapo.ms.gov.br/2026/11/12/proposicoes-legislativa/#tdi_94",
+   "frase": null
+  },
+  "13.1": {
+   "url": "https://camaracaarapo.ms.gov.br/",
+   "frase": "homepage camara municipal de caarapo ms"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==",
+   "frase": null
+  },
+  "13.3": {
+   "url": "https://camaracaarapo.ms.gov.br/",
+   "frase": "homepage camara municipal de caarapo ms"
+  },
+  "13.4": {
+   "url": "https://camaracaarapo.ms.gov.br/",
+   "frase": "homepage camara municipal de caarapo ms"
+  },
+  "13.5": {
+   "url": "https://camaracaarapo.ms.gov.br/",
+   "frase": "homepage camara municipal de caarapo ms"
+  },
+  "15.1": {
+   "url": "https://camaracaarapo.ms.gov.br/wp-content/uploads/2023/10/Cartilha-de-Privacidade-e-Protecao-de-Dados-CAMARA-MUNICIPAL-DE-CAARAPO-1.pdf",
+   "frase": "cartilha de privacidade e protecao de dados"
+  },
+  "15.2": {
+   "url": "https://camaracaarapo.ms.gov.br/politica-de-privacidade/",
+   "frase": "politica de privacidade"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/KRJIDsQnux206KHycMAKYQ==/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "15.5": {
+   "url": "https://camaracaarapo.ms.gov.br/wp-content/uploads/2023/09/Resolucao-no.-2.302-de-21-de-setembro-de-2023-REGULAMENTACAO-DA-LGPD-Camara-Municipal-de-Caarapo-MS.pdf",
+   "frase": "resolucao governanca de dados"
+  },
+  "20.1": {
+   "url": "https://camaracaarapo.ms.gov.br/2026/11/12/proposicoes-legislativa/#tdi_94",
+   "frase": null
+  },
+  "20.2": {
+   "url": "https://camaracaarapo.ms.gov.br/category/atividade-legislativa/leis/",
+   "frase": "leis"
+  },
+  "20.3": {
+   "url": "https://camaracaarapo.ms.gov.br/2026/11/12/proposicoes-legislativa/",
+   "frase": "proposicoes legislativa"
+  },
+  "20.4": {
+   "url": "https://camaracaarapo.ms.gov.br/category/atividade-legislativa/pauta-das-sessoes/",
+   "frase": "pauta das sessoes"
+  },
+  "20.11": {
+   "url": "https://camaracaarapo.ms.gov.br/category/atividade-legislativa/",
+   "frase": "atividade legislativa"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "homepage camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "homepage camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "homepage camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "homepage camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "homepage camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "regimento interno camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "regimento interno camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "lei organica municipal camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "lei organica municipal camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "decretos",
+   "recusados"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "recusados"
+  ],
+  [
+   "2.8",
+   "fotos de caarapo camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "homepage camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada poder legislativo",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios abertos/em andamento",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "homepage camara municipal de caarapo ms",
+   "recusados"
+  ],
+  [
+   "13.2",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "homepage camara municipal de caarapo ms",
+   "recusados"
+  ],
+  [
+   "13.4",
+   "homepage camara municipal de caarapo ms",
+   "recusados"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "homepage camara municipal de caarapo ms",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "cartilha de privacidade e protecao de dados",
+   "recusados"
+  ],
+  [
+   "15.2",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "resolucao governanca de dados",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "resolucao governanca de dados",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "leis",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "leis",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "proposicoes legislativa",
+   "recusados"
+  ],
+  [
+   "20.11",
+   "atividade legislativa",
+   "recusados"
+  ]
+ ],
+ "residuo": -6.82,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 02:45:18"
+}

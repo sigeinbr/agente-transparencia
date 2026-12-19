@@ -1,0 +1,998 @@
+{
+ "orgao": "quatis-rj_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "1.4": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "2.1": {
+   "url": "https://www.quatis.rj.leg.br/institucional/estrutura",
+   "frase": "estrutura camara municipal de quatis"
+  },
+  "2.2": {
+   "url": "https://www.quatis.rj.leg.br/institucional/funcao-e-definicao",
+   "frase": "funcao e definicao camara municipal de quatis"
+  },
+  "2.3": {
+   "url": "https://www.quatis.rj.leg.br/transparencia/padrao-remuneratorio-dos-cargos-e-funcoes#content-core",
+   "frase": "padrao remuneratorio dos cargos e funcoes 2026"
+  },
+  "2.4": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "2.5": {
+   "url": "https://www.quatis.rj.leg.br/processo-legislativo/processo-legislativo-2018-2020#content-core",
+   "frase": "atas"
+  },
+  "2.6": {
+   "url": "https://www.quatis.rj.leg.br/leis#content-core",
+   "frase": "sapl sistema de apoio ao processo legislativo"
+  },
+  "2.7": {
+   "url": "https://www.quatis.rj.leg.br/faq",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "2.9": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31880",
+   "frase": "receitas e despesas extraorcamentarias"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31898",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31898",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31899",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31870",
+   "frase": null
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31867",
+   "frase": "servidores cedidos/recebidos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31912",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.3": {
+   "url": "https://www.quatis.rj.leg.br/transparencia/padrao-remuneratorio-dos-cargos-e-funcoes#content-core",
+   "frase": "padrao remuneratorio dos cargos e funcoes 2026"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31903",
+   "frase": "estagiarios"
+  },
+  "6.6": {
+   "url": "https://www.quatis.rj.leg.br/transparencia#content-core",
+   "frase": null
+  },
+  "6.7": {
+   "url": "https://www.quatis.rj.leg.br/transparencia#content-core",
+   "frase": null
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/47580",
+   "frase": "diarias ate 2022"
+  },
+  "7.2": {
+   "url": "https://www.quatis.rj.leg.br/transparencia/diarias-e-passagens/valores-das-diarias-dos-servidores-e-vereadores#content-core",
+   "frase": "regulamentacao da concessao de diarias resolucao no 003/2025"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31885",
+   "frase": "link para processos licitatorios"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31885",
+   "frase": "link para processos licitatorios"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31885",
+   "frase": "link para processos licitatorios"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/31887",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/108496",
+   "frase": "atas de registro de preco"
+  },
+  "8.6": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/83488",
+   "frase": "plano de contratacoes anual"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/382558",
+   "frase": "link para contratos no portal da transparencia"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/382558",
+   "frase": "link para contratos no portal da transparencia"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/agrupador/171073",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://www.quatis.rj.leg.br/transparencia/despesas-1#content-core",
+   "frase": "despesas"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/78961",
+   "frase": "acompanhamento de obras da camara"
+  },
+  "10.2": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/78961",
+   "frase": "acompanhamento de obras da camara"
+  },
+  "10.3": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/78961",
+   "frase": "acompanhamento de obras da camara"
+  },
+  "10.4": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/83863",
+   "frase": "obras paralisadas na camara"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/35541",
+   "frase": "relatorios anexos anuais"
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/73255",
+   "frase": "relatorio de gestao e atividades"
+  },
+  "11.3": {
+   "url": "https://www.quatis.rj.leg.br/transparencia/julgamento-das-contas-do-poder-legislativo-pelo-tce-rj",
+   "frase": "julgamento das contas do poder legislativo pelo tce rj"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/35542",
+   "frase": "rgf e relatorio circunstanciado"
+  },
+  "11.7": {
+   "url": "https://www.quatis.rj.leg.br/institucional/planejamento-estrategico-institucional#content-core",
+   "frase": "planejamento estrategico da camara municipal de quatis anuenio 2024"
+  },
+  "12.1": {
+   "url": "https://www.quatis.rj.leg.br/ouvidoria",
+   "frase": "ouvidoria e sic"
+  },
+  "12.2": {
+   "url": "https://www.quatis.rj.leg.br/ouvidoria",
+   "frase": "ouvidoria e sic"
+  },
+  "12.3": {
+   "url": "https://www.quatis.rj.leg.br/transparencia#parent-fieldname-text-30b6a3327dec4298bad833972c2ee53a",
+   "frase": "e sic sistema eletronico de informacoes ao cidadao"
+  },
+  "12.5": {
+   "url": "https://www.quatis.rj.leg.br/transparencia#content-core",
+   "frase": null
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "12.8": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/73476",
+   "frase": "informacoes classificadas e desclassificadas"
+  },
+  "12.9": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/73476",
+   "frase": "informacoes classificadas e desclassificadas"
+  },
+  "13.1": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "13.2": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "13.3": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "13.4": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "13.5": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "14.1": {
+   "url": "https://www.quatis.rj.leg.br/ouvidoria",
+   "frase": "ouvidoria e sic"
+  },
+  "14.2": {
+   "url": "https://www.quatis.rj.leg.br/ouvidoria",
+   "frase": "ouvidoria e sic"
+  },
+  "14.3": {
+   "url": "https://www.quatis.rj.leg.br/transparencia#content-core",
+   "frase": null
+  },
+  "15.1": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.2": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.3": {
+   "url": "https://www.quatis.rj.leg.br/",
+   "frase": "pagina inicial camara municipal de quatis"
+  },
+  "15.4": {
+   "url": "https://www.quatis.rj.leg.br/transparencia#content-core",
+   "frase": null
+  },
+  "15.5": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.6": {
+   "url": "https://www.quatis.rj.leg.br/transparencia#content-core",
+   "frase": null
+  },
+  "20.1": {
+   "url": "https://www.quatis.rj.leg.br/transparencia/diarias-e-passagens#content-core",
+   "frase": "valores das diarias dos servidores e vereadores"
+  },
+  "20.2": {
+   "url": "https://www.quatis.rj.leg.br/leis/resolucoes#content-core",
+   "frase": "resolucoes 2026"
+  },
+  "20.3": {
+   "url": "https://sapl.quatis.rj.leg.br/materia/pesquisar-materia",
+   "frase": "sapl camara municipal de quatis"
+  },
+  "20.4": {
+   "url": "https://sapl.quatis.rj.leg.br/",
+   "frase": "sapl"
+  },
+  "20.5": {
+   "url": "https://sapl.quatis.rj.leg.br/comissao/",
+   "frase": "sapl camara municipal de quatis"
+  },
+  "20.6": {
+   "url": "https://transparencia.betha.cloud/#/IVQN1rmu6LhOae80clDR7Q==/consulta/108496",
+   "frase": "atas de registro de preco"
+  },
+  "20.7": {
+   "url": "https://sapl.quatis.rj.leg.br/sessao/pesquisar-sessao?data_inicio__year=&data_inicio__month=&data_inicio__day=&tipo=&salvar=Pesquisar",
+   "frase": "sapl camara municipal de quatis"
+  },
+  "20.8": {
+   "url": "https://www.quatis.rj.leg.br/transparencia/julgamento-das-contas-do-poder-legislativo-pelo-tce-rj",
+   "frase": "julgamento das contas do poder legislativo pelo tce rj"
+  },
+  "20.9": {
+   "url": "https://www.youtube.com/@camaramunicipaldequatis",
+   "frase": null
+  },
+  "20.10": {
+   "url": "https://www.quatis.rj.leg.br/transparencia/cota-para-o-exercicio-de-atividade-parlamentar-verba-indenizatoria#content-core",
+   "frase": null
+  },
+  "20.11": {
+   "url": "https://www.quatis.rj.leg.br/processo-legislativo/relatorios",
+   "frase": "relatorios sapl"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "funcao e definicao camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "funcao e definicao camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "padrao remuneratorio dos cargos e funcoes 2026",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "atas",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "sapl sistema de apoio ao processo legislativo",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receitas e despesas extraorcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores cedidos/recebidos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e suas remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "padrao remuneratorio dos cargos e funcoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "padrao remuneratorio dos cargos e funcoes 2026",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "diarias",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "diarias ate 2022",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "diarias",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "regulamentacao da concessao de diarias resolucao no 003/2025",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "link para processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "link para processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "link para processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "link para processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "link para processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "link para processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.5",
+   "link para processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.5",
+   "atas de registro de preco",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacoes anual",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacoes anual",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "link para contratos no portal da transparencia",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "link para contratos no portal da transparencia",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos cmq",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "despesas",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "acompanhamento de obras da camara",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "acompanhamento de obras da camara",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "acompanhamento de obras da camara",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "acompanhamento de obras da camara",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "acompanhamento de obras da camara",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "obras paralisadas na camara",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "obras paralisadas na camara",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "relatorios anexos anuais",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "relatorios anexos anuais",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao e atividades",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao e atividades",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "julgamento das contas do poder legislativo pelo tce rj",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "julgamento das contas do poder legislativo pelo tce rj",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "rgf e relatorio circunstanciado",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "rgf e relatorio circunstanciado",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "planejamento estrategico institucional",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "planejamento estrategico da camara municipal de quatis anuenio 2024",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "ouvidoria e sic",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "ouvidoria e sic",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "ouvidoria e sic",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "e sic sistema eletronico de informacoes ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "informacoes classificadas e desclassificadas",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "informacoes classificadas e desclassificadas",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "informacoes classificadas e desclassificadas",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "informacoes classificadas e desclassificadas",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria e sic",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria e sic",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria e sic",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria e sic",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos ao usuario",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "pagina inicial camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "resultado da pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "parlamentares",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "valores das diarias dos servidores e vereadores",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "resolucoes 2026",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "sapl camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "sapl camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "sapl",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "sapl",
+   "aceitos"
+  ],
+  [
+   "20.5",
+   "sapl camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "20.5",
+   "sapl camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "sapl camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "atas de registro de preco",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "sapl camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "sapl camara municipal de quatis",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "controle e fiscalizacao do executivo",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "julgamento das contas do poder legislativo pelo tce rj",
+   "aceitos"
+  ],
+  [
+   "20.10",
+   "cota para o exercicio de atividade parlamentar verba indenizatoria",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "relatorios sapl",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "relatorios sapl",
+   "aceitos"
+  ]
+ ],
+ "residuo": 28.7,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 04:58:14"
+}

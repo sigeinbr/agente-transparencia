@@ -1,0 +1,391 @@
+{
+ "orgao": "sarzedo-mg_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.sarzedo.mg.leg.br/",
+   "frase": "pagina inicial camara municipal de sarzedo"
+  },
+  "1.2": {
+   "url": "https://www.sarzedo.mg.leg.br/transparencia",
+   "frase": "camara municipal de sarzedo"
+  },
+  "1.3": {
+   "url": "https://www.sarzedo.mg.leg.br/",
+   "frase": "pagina inicial camara municipal de sarzedo"
+  },
+  "1.4": {
+   "url": "https://www.sarzedo.mg.leg.br/",
+   "frase": "pagina inicial camara municipal de sarzedo"
+  },
+  "2.3": {
+   "url": "https://sapl.sarzedo.mg.leg.br/?iframe=0",
+   "frase": "nossos vereadores"
+  },
+  "2.4": {
+   "url": "https://www.sarzedo.mg.leg.br/faq#parent-fieldname-text-f8c7c11940b44ff38bad186e1c858627",
+   "frase": "perguntas"
+  },
+  "2.5": {
+   "url": "https://www.sarzedo.mg.leg.br/faq#parent-fieldname-text-f8c7c11940b44ff38bad186e1c858627",
+   "frase": "perguntas"
+  },
+  "2.6": {
+   "url": "https://sapl.sarzedo.mg.leg.br/materia/pesquisar-materia",
+   "frase": "materias legislativas"
+  },
+  "2.7": {
+   "url": "https://www.sarzedo.mg.leg.br/faq",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.sarzedo.mg.leg.br/",
+   "frase": "pagina inicial camara municipal de sarzedo"
+  },
+  "6.1": {
+   "url": "https://www.sarzedo.mg.leg.br/transparencia/recursos-humanos/recursos-humanos#parent-fieldname-text-1c096d98af834c1b9f38b4ad481a4269",
+   "frase": "relacao dos servidores da camara"
+  },
+  "6.3": {
+   "url": "https://www.sarzedo.mg.leg.br/transparencia/recursos-humanos/recursos-humanos#parent-fieldname-text-1c096d98af834c1b9f38b4ad481a4269",
+   "frase": "relacao dos servidores da camara"
+  },
+  "6.6": {
+   "url": "https://www.sarzedo.mg.leg.br/transparencia/recursos-humanos",
+   "frase": "recursos humanos"
+  },
+  "7.1": {
+   "url": "https://www.sarzedo.mg.leg.br/transparencia/parlamentares-e-gabinetes/parlamentares-e-gabinetes",
+   "frase": "parlamentares e gabinetes"
+  },
+  "8.1": {
+   "url": "https://www.sarzedo.mg.leg.br/licitacoes/convites-de-licitacoes",
+   "frase": "convites de licitacoes"
+  },
+  "8.2": {
+   "url": "https://www.sarzedo.mg.leg.br/licitacoes/convites-de-licitacoes",
+   "frase": "convites de licitacoes"
+  },
+  "8.3": {
+   "url": "https://www.sarzedo.mg.leg.br/licitacoes/convites-de-licitacoes",
+   "frase": "convites de licitacoes"
+  },
+  "9.1": {
+   "url": "https://www.sarzedo.mg.leg.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//www.sarzedo.mg.leg.br/transparencia/licitacoes-e-contratos",
+   "frase": "leis complementares"
+  },
+  "9.2": {
+   "url": "https://www.sarzedo.mg.leg.br/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//www.sarzedo.mg.leg.br/transparencia/licitacoes-e-contratos",
+   "frase": "leis complementares"
+  },
+  "12.1": {
+   "url": "https://www.sarzedo.mg.leg.br/transparencia#parent-fieldname-text-db15f8eead1449a0b240944cadab453d",
+   "frase": "orcamento e financas"
+  },
+  "12.2": {
+   "url": "https://www.sarzedo.mg.leg.br/transparencia#parent-fieldname-text-db15f8eead1449a0b240944cadab453d",
+   "frase": "orcamento e financas"
+  },
+  "12.3": {
+   "url": "https://www.sarzedo.mg.leg.br/transparencia#parent-fieldname-text-db15f8eead1449a0b240944cadab453d",
+   "frase": "orcamento e financas"
+  },
+  "12.7": {
+   "url": "https://sapl.sarzedo.mg.leg.br/sistema/relatorios/estatisticas-acesso",
+   "frase": "estatisticas de acesso de normas"
+  },
+  "13.1": {
+   "url": "https://www.sarzedo.mg.leg.br/",
+   "frase": "pagina inicial camara municipal de sarzedo"
+  },
+  "13.2": {
+   "url": "https://www.sarzedo.mg.leg.br/",
+   "frase": "pagina inicial camara municipal de sarzedo"
+  },
+  "13.3": {
+   "url": "https://www.sarzedo.mg.leg.br/",
+   "frase": "pagina inicial camara municipal de sarzedo"
+  },
+  "13.4": {
+   "url": "https://www.sarzedo.mg.leg.br/",
+   "frase": "pagina inicial camara municipal de sarzedo"
+  },
+  "13.5": {
+   "url": "https://www.sarzedo.mg.leg.br/",
+   "frase": "pagina inicial camara municipal de sarzedo"
+  },
+  "14.1": {
+   "url": "https://www.sarzedo.mg.leg.br/transparencia#parent-fieldname-text-db15f8eead1449a0b240944cadab453d",
+   "frase": "orcamento e financas"
+  },
+  "14.2": {
+   "url": "https://www.sarzedo.mg.leg.br/transparencia#parent-fieldname-text-db15f8eead1449a0b240944cadab453d",
+   "frase": "orcamento e financas"
+  },
+  "15.4": {
+   "url": "https://www.sarzedo.mg.leg.br/transparencia#parent-fieldname-text-db15f8eead1449a0b240944cadab453d",
+   "frase": "orcamento e financas"
+  },
+  "20.1": {
+   "url": "https://sapl.sarzedo.mg.leg.br/?iframe=0",
+   "frase": "nossos vereadores"
+  },
+  "20.2": {
+   "url": "https://sapl.sarzedo.mg.leg.br/norma/pesquisar",
+   "frase": "sapl camara municipal de sarzedo"
+  },
+  "20.3": {
+   "url": "https://sapl.sarzedo.mg.leg.br/sistema/relatorios/materia-por-tramitacao",
+   "frase": "materias em tramitacao"
+  },
+  "20.4": {
+   "url": "https://sapl.sarzedo.mg.leg.br/sessao/pauta-sessao/pesquisar-pauta?data_inicio__year=2026",
+   "frase": "pesquisar pauta da sessao"
+  },
+  "20.6": {
+   "url": "https://sapl.sarzedo.mg.leg.br/sistema/relatorios/presenca",
+   "frase": "presenca nas sessoes"
+  },
+  "20.7": {
+   "url": "https://sapl.sarzedo.mg.leg.br/sistema/relatorios/votacoes_nominais",
+   "frase": "votacoes nominais"
+  },
+  "20.8": {
+   "url": "https://www.sarzedo.mg.leg.br/leis/decretos",
+   "frase": "decretos"
+  },
+  "20.9": {
+   "url": "https://www.youtube.com/@camaradesarzedo",
+   "frase": null
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "pagina inicial camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal de sarzedo",
+   "recusados"
+  ],
+  [
+   "2.3",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "nossos vereadores",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "perguntas",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "perguntas",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "materias legislativas",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "materias legislativas",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "recusados"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "relacao dos servidores da camara",
+   "recusados"
+  ],
+  [
+   "6.3",
+   "relacao dos servidores da camara",
+   "recusados"
+  ],
+  [
+   "6.6",
+   "recursos humanos",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "parlamentares e gabinetes",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "convites de licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "convites de licitacoes",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "convites de licitacoes",
+   "recusados"
+  ],
+  [
+   "9.1",
+   "leis complementares",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "leis complementares",
+   "recusados"
+  ],
+  [
+   "12.1",
+   "orcamento e financas",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "orcamento e financas",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "orcamento e financas",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas de acesso de normas",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial camara municipal de sarzedo",
+   "recusados"
+  ],
+  [
+   "14.1",
+   "orcamento e financas",
+   "recusados"
+  ],
+  [
+   "14.2",
+   "orcamento e financas",
+   "recusados"
+  ],
+  [
+   "15.4",
+   "orcamento e financas",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "nossos vereadores",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "sapl camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "sapl camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "materias legislativas",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "materias em tramitacao",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "sapl camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "pesquisar pauta da sessao",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "sapl camara municipal de sarzedo",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "presenca nas sessoes",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "votacoes nominais",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "votacoes nominais",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "decretos",
+   "aceitos"
+  ]
+ ],
+ "residuo": 13.35,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 02:04:05"
+}

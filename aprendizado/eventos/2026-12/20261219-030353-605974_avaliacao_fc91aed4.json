@@ -1,0 +1,1044 @@
+{
+ "orgao": "sapezal-mt_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.sapezal.mt.leg.br/",
+   "frase": "pagina inicial camara municipal de sapezal"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.sapezal.mt.leg.br/",
+   "frase": "pagina inicial camara municipal de sapezal"
+  },
+  "1.4": {
+   "url": "https://www.sapezal.mt.leg.br/",
+   "frase": "pagina inicial camara municipal de sapezal"
+  },
+  "2.1": {
+   "url": "https://www.sapezal.mt.leg.br/institucional/estrutura#2b2d4168ec8b491e8eee4a9ec93dda83",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://www.sapezal.mt.leg.br/institucional/competencias-da-camara-municipal",
+   "frase": "competencias da camara municipal"
+  },
+  "2.3": {
+   "url": "https://www.sapezal.mt.leg.br/faq#parent-fieldname-text-5dc399fea909434bbb8cb79605e7f00d",
+   "frase": "1 qual o papel da camara municipal"
+  },
+  "2.4": {
+   "url": "https://www.sapezal.mt.leg.br/lgpd/politica-de-privacidade#parent-fieldname-text-948582a0d1d5454c8ab225cec8358d9e",
+   "frase": "1 informacoes gerais e definicoes"
+  },
+  "2.5": {
+   "url": "https://www.sapezal.mt.leg.br/ouvidoria#aa238f4f879a4afaa663025c8985d1ea",
+   "frase": "horario de atendimento"
+  },
+  "2.6": {
+   "url": "https://www.sapezal.mt.leg.br/transparencia/atos-administrativos/portarias",
+   "frase": "portarias"
+  },
+  "2.7": {
+   "url": "https://www.sapezal.mt.leg.br/faq",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.sapezal.mt.leg.br/",
+   "frase": "pagina inicial camara municipal de sapezal"
+  },
+  "2.9": {
+   "url": "https://www.sapezal.mt.leg.br/",
+   "frase": "pagina inicial camara municipal de sapezal"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/351759",
+   "frase": "receita prevista x realizada poder legislativo"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/98204",
+   "frase": "execucao detalhada de despesas"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/77716",
+   "frase": "despesas por programas e acoes"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/agrupador/77675",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184018",
+   "frase": "transferencias recebidas celebracao de convenio/acordo"
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184120",
+   "frase": "transferencias realizada celebracao de convenio/acordo/ajustes"
+  },
+  "5.3": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184124",
+   "frase": "acordos firmados que nao envolvam transferencia financeira"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/99963",
+   "frase": "servidores publicos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/101479",
+   "frase": "cargos e vencimentos"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/101479",
+   "frase": "cargos e vencimentos"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184028",
+   "frase": "estagiarios declaracao de inexistencia"
+  },
+  "6.5": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184094",
+   "frase": "lista de terceirizados"
+  },
+  "6.6": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184126",
+   "frase": "concursos"
+  },
+  "6.7": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184126",
+   "frase": "concursos"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/396140",
+   "frase": "0 diarias"
+  },
+  "7.2": {
+   "url": "https://www.sapezal.mt.leg.br/transparencia/atos-administrativos/resolucao/resolucao-exercicio-2025",
+   "frase": "pagina camara municipal de sapezal"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/99771",
+   "frase": "processos licitatorios"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/agrupador/285086",
+   "frase": "editais de licitacao"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/99771",
+   "frase": "processos licitatorios"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/396971",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184537",
+   "frase": "atas de registro de preco declaracao de inexistencia"
+  },
+  "8.6": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/186951",
+   "frase": "plano anual de contratacao"
+  },
+  "8.7": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184535",
+   "frase": "fornecedores sancionados declaracao de inexistencia"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/93794",
+   "frase": "contratos"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/93794",
+   "frase": "contratos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/100290",
+   "frase": "fiscal de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/agrupador/77675",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184514",
+   "frase": "obras publicas declaracao de inexistencia"
+  },
+  "10.2": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184514",
+   "frase": "obras publicas declaracao de inexistencia"
+  },
+  "10.3": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184514",
+   "frase": "obras publicas declaracao de inexistencia"
+  },
+  "10.4": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consultas/68028",
+   "frase": null
+  },
+  "11.1": {
+   "url": "https://www.sapezal.mt.leg.br/transparencia/orcamento-e-financas/balanco-geral",
+   "frase": "balanco geral camara municipal de sapezal"
+  },
+  "11.2": {
+   "url": "https://www.sapezal.mt.leg.br/processo-legislativo/relatorio-de-atividades-parlamentar",
+   "frase": "relatorio de atividades parlamentar"
+  },
+  "11.3": {
+   "url": "https://www.sapezal.mt.leg.br/transparencia/contas-anuais-da-gestao#content-core",
+   "frase": "julgamento das contas exercicio 2021 pelo tce/mt"
+  },
+  "11.5": {
+   "url": "https://www.sapezal.mt.leg.br/transparencia/orcamento-e-financas/relatorio-de-gestao-fiscal",
+   "frase": "relatorio de gestao fiscal camara municipal de sapezal"
+  },
+  "11.7": {
+   "url": "https://www.sapezal.mt.leg.br/institucional/planejamento-estrategico",
+   "frase": "planejamento estrategico"
+  },
+  "12.1": {
+   "url": "https://www.sapezal.mt.leg.br/transparencia/acesso-a-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.2": {
+   "url": "https://www.sapezal.mt.leg.br/transparencia/acesso-a-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://www.sapezal.mt.leg.br/transparencia/acesso-a-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://www.sapezal.mt.leg.br/ouvidoria#aba6ff44e3784a0b94820d7ece115f3a",
+   "frase": "pesquisa de satisfacao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/77688",
+   "frase": "transferencias financeiras recebidas"
+  },
+  "12.8": {
+   "url": "https://www.sapezal.mt.leg.br/ouvidoria#aba6ff44e3784a0b94820d7ece115f3a",
+   "frase": "pesquisa de satisfacao"
+  },
+  "12.9": {
+   "url": "https://www.sapezal.mt.leg.br/ouvidoria#aba6ff44e3784a0b94820d7ece115f3a",
+   "frase": "pesquisa de satisfacao"
+  },
+  "13.1": {
+   "url": "https://www.sapezal.mt.leg.br/",
+   "frase": "pagina inicial camara municipal de sapezal"
+  },
+  "13.2": {
+   "url": "https://www.sapezal.mt.leg.br/",
+   "frase": "pagina inicial camara municipal de sapezal"
+  },
+  "13.3": {
+   "url": "https://www.sapezal.mt.leg.br/",
+   "frase": "pagina inicial camara municipal de sapezal"
+  },
+  "13.4": {
+   "url": "https://www.sapezal.mt.leg.br/",
+   "frase": "pagina inicial camara municipal de sapezal"
+  },
+  "13.5": {
+   "url": "https://www.sapezal.mt.leg.br/",
+   "frase": "pagina inicial camara municipal de sapezal"
+  },
+  "14.1": {
+   "url": "https://www.sapezal.mt.leg.br/ouvidoria#ffb637a03ea5484e8785c0705938fea2",
+   "frase": "quando utilizar a ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.sapezal.mt.leg.br/ouvidoria#ffb637a03ea5484e8785c0705938fea2",
+   "frase": "quando utilizar a ouvidoria"
+  },
+  "14.3": {
+   "url": "https://www.sapezal.mt.leg.br/ouvidoria#ab01c5814d134f8fbc007760bf6cb165",
+   "frase": "funcao da ouvidoria"
+  },
+  "15.1": {
+   "url": "https://www.sapezal.mt.leg.br/lgpd#content-core",
+   "frase": "o que e a lgpd"
+  },
+  "15.2": {
+   "url": "https://www.sapezal.mt.leg.br/lgpd#content-core",
+   "frase": "o que e a lgpd"
+  },
+  "15.3": {
+   "url": "https://www.sapezal.mt.leg.br/ouvidoria/quadro-geral-de-servicos-publicos/quadro-geral-de-servicos-publicos",
+   "frase": "quadro geral de servicos publicos camara municipal de sapezal"
+  },
+  "15.4": {
+   "url": "https://www.sapezal.mt.leg.br/transparencia/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "15.5": {
+   "url": "https://www.sapezal.mt.leg.br/governo-digital",
+   "frase": "governo digital"
+  },
+  "15.6": {
+   "url": "https://www.sapezal.mt.leg.br/ouvidoria#aba6ff44e3784a0b94820d7ece115f3a",
+   "frase": "pesquisa de satisfacao"
+  },
+  "20.1": {
+   "url": "https://www.sapezal.mt.leg.br/faq#parent-fieldname-text-5dc399fea909434bbb8cb79605e7f00d",
+   "frase": "1 qual o papel da camara municipal"
+  },
+  "20.2": {
+   "url": "https://www.sapezal.mt.leg.br/leis",
+   "frase": "leis"
+  },
+  "20.3": {
+   "url": "https://www.sapezal.mt.leg.br/processo-legislativo/projetos-de-leis-do-legislativo",
+   "frase": "projetos de lei do legislativo"
+  },
+  "20.4": {
+   "url": "https://www.sapezal.mt.leg.br/processo-legislativo",
+   "frase": "processo legislativo"
+  },
+  "20.5": {
+   "url": "https://www.sapezal.mt.leg.br/processo-legislativo/pauta-de-reuniao-das-comissoes",
+   "frase": "pauta de reuniao das comissoes"
+  },
+  "20.6": {
+   "url": "https://transparencia.betha.cloud/#/McgVfxh1fBubwF5N7wgKEg==/consulta/184537",
+   "frase": "atas de registro de preco declaracao de inexistencia"
+  },
+  "20.7": {
+   "url": "https://www.sapezal.mt.leg.br/processo-legislativo/lista-de-votacao-nominal",
+   "frase": "lista de votacao nominal"
+  },
+  "20.8": {
+   "url": "https://www.sapezal.mt.leg.br/transparencia/controle-e-fiscalizacao-do-executivo",
+   "frase": "controle e fiscalizacao do executivo"
+  },
+  "20.9": {
+   "url": "https://www.sapezal.mt.leg.br/tvcamarasapezal",
+   "frase": "tv camara sapezal"
+  },
+  "20.10": {
+   "url": "https://www.sapezal.mt.leg.br/transparencia/verba-indenizatoria",
+   "frase": "verba indenizatoria"
+  },
+  "20.11": {
+   "url": "https://www.sapezal.mt.leg.br/processo-legislativo/relatorio-de-atividades-parlamentar",
+   "frase": "relatorio de atividades parlamentar"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "competencias da camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "competencias da camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "mesa diretora bienio 2025/2026 camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "1 qual o papel da camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "1 informacoes gerais e definicoes",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "horario de atendimento",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "atos administrativos",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "portarias",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada poder legislativo",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas por programas e acoes",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias recebidas celebracao de convenio/acordo",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias recebidas celebracao de convenio/acordo",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "transferencias realizada celebracao de convenio/acordo/ajustes",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "transferencias realizada celebracao de convenio/acordo/ajustes",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "acordos firmados que nao envolvam transferencia financeira",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "acordos firmados que nao envolvam transferencia financeira",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "recusados"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "cargos e vencimentos",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios declaracao de inexistencia",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios declaracao de inexistencia",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "lista de terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "lista de terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concursos",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concursos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concursos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concursos",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens acumulada ultimos anos",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "0 diarias",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "pagina camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "pagina camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "editais de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.5",
+   "atas de registro de precos",
+   "aceitos"
+  ],
+  [
+   "8.5",
+   "atas de registro de preco declaracao de inexistencia",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano anual de contratacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano anual de contratacao",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "fornecedores sancionados declaracao de inexistencia",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscal de contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscal de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos pagos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "obras publicas declaracao de inexistencia",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "obras publicas declaracao de inexistencia",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "obras publicas declaracao de inexistencia",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balanco geral camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balanco geral camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de atividade da gestao",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de atividades parlamentar",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "contas anuais da gestao",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "julgamento das contas exercicio 2021 pelo tce/mt",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorio de gestao fiscal camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorio de gestao fiscal camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "planejamento estrategico",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "planejamento estrategico",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "quando utilizar a ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "quando utilizar a ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos ao cidadao camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "funcao da ouvidoria",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "encarregado pelo tratamentos dos dados camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "o que e a lgpd",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "o que e a lgpd",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "quadro geral de servicos publicos camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "quadro geral de servicos publicos camara municipal de sapezal",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "governo digital",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "governo digital",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "1 qual o papel da camara municipal",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "leis",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "processo legislativo",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "projetos de lei do legislativo",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "processo legislativo",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "processo legislativo",
+   "aceitos"
+  ],
+  [
+   "20.5",
+   "processo legislativo",
+   "aceitos"
+  ],
+  [
+   "20.5",
+   "pauta de reuniao das comissoes",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "processo legislativo",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "atas de registro de preco declaracao de inexistencia",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "processo legislativo",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "lista de votacao nominal",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "controle e fiscalizacao do executivo",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "controle e fiscalizacao do executivo",
+   "aceitos"
+  ],
+  [
+   "20.9",
+   "tv camara sapezal",
+   "aceitos"
+  ],
+  [
+   "20.10",
+   "verba indenizatoria",
+   "aceitos"
+  ],
+  [
+   "20.10",
+   "verba indenizatoria",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "relatorio de atividades parlamentar",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "relatorio de atividades parlamentar",
+   "aceitos"
+  ]
+ ],
+ "residuo": 6.77,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 03:03:53"
+}

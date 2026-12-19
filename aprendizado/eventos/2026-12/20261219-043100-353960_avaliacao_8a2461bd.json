@@ -1,0 +1,657 @@
+{
+ "orgao": "taquaral-sp_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.camarataquaral.sp.gov.br/",
+   "frase": "camara de taquaral sp"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==",
+   "frase": "portal transparencia"
+  },
+  "1.3": {
+   "url": "https://www.camarataquaral.sp.gov.br/",
+   "frase": "camara de taquaral sp"
+  },
+  "1.4": {
+   "url": "https://www.camarataquaral.sp.gov.br/",
+   "frase": "camara de taquaral sp"
+  },
+  "2.1": {
+   "url": "https://www.camarataquaral.sp.gov.br/uploads/contas/5ab6916a4a9e9e5b1bff2cda0c1e1b52.pdf",
+   "frase": "registro competencias"
+  },
+  "2.2": {
+   "url": "https://www.camarataquaral.sp.gov.br/uploads/contas/5ab6916a4a9e9e5b1bff2cda0c1e1b52.pdf",
+   "frase": "registro competencias"
+  },
+  "2.3": {
+   "url": "https://www.camarataquaral.sp.gov.br/links/vereadores/",
+   "frase": "vereadores"
+  },
+  "2.4": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/fale-conosco/",
+   "frase": "fale conosco"
+  },
+  "2.5": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/fale-conosco/",
+   "frase": "fale conosco"
+  },
+  "2.6": {
+   "url": "https://diario.camarataquaral.sp.gov.br/",
+   "frase": "diario oficial da camara"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.9": {
+   "url": "https://www.camarataquaral.sp.gov.br/",
+   "frase": "camara de taquaral sp"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/agrupador/300152",
+   "frase": "receita prevista x realizada"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consulta/300121",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consulta/300121",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consulta/300117",
+   "frase": "despesas por credor"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consulta/300180",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consulta/300180",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consulta/300103",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.6": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==",
+   "frase": "portal transparencia"
+  },
+  "6.7": {
+   "url": "https://www.camarataquaral.sp.gov.br/",
+   "frase": "camara de taquaral sp"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consulta/300161",
+   "frase": "receitas orcamentarias diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consulta/300148",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.2": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/licitacoes",
+   "frase": "licitacoes"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consulta/300148",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consulta/300111",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consultas/81821",
+   "frase": null
+  },
+  "9.1": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/contratos/",
+   "frase": "contratos"
+  },
+  "9.2": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/contratos/",
+   "frase": "contratos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/agrupador/300106",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/agrupador/300130",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.1": {
+   "url": "https://www.camarataquaral.sp.gov.br/licitacoes/execucao-de-obras-de-reforma-e-revitalizacao",
+   "frase": "execucao de obras de reforma e revitalizacao"
+  },
+  "10.2": {
+   "url": "https://www.camarataquaral.sp.gov.br/licitacoes/execucao-de-obras-de-reforma-e-revitalizacao",
+   "frase": "execucao de obras de reforma e revitalizacao"
+  },
+  "10.3": {
+   "url": "https://www.camarataquaral.sp.gov.br/licitacoes/execucao-de-obras-de-reforma-e-revitalizacao",
+   "frase": "execucao de obras de reforma e revitalizacao"
+  },
+  "10.4": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==/consulta/357415",
+   "frase": null
+  },
+  "11.2": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/relatorio-de-gestao-fiscal-rgf",
+   "frase": "relatorio de gestao fiscal rgf"
+  },
+  "11.3": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/contas-municipais/",
+   "frase": "contas municipais"
+  },
+  "11.5": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/relatorio-de-gestao-fiscal-rgf",
+   "frase": "relatorio de gestao fiscal rgf"
+  },
+  "12.1": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/acesso-a-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.2": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/acesso-a-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/acesso-a-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://sapl.taquaral.sp.leg.br/media/sapl/public/normajuridica/2017/580/580_texto_integral.pdf",
+   "frase": null
+  },
+  "12.7": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/acesso-a-informacao",
+   "frase": "acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://www.camarataquaral.sp.gov.br/",
+   "frase": "camara de taquaral sp"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/TOPyIeCimaDP77q-StlIUQ==",
+   "frase": "portal transparencia"
+  },
+  "13.3": {
+   "url": "https://www.camarataquaral.sp.gov.br/",
+   "frase": "camara de taquaral sp"
+  },
+  "13.4": {
+   "url": "https://www.camarataquaral.sp.gov.br/",
+   "frase": "camara de taquaral sp"
+  },
+  "13.5": {
+   "url": "https://www.camarataquaral.sp.gov.br/",
+   "frase": "camara de taquaral sp"
+  },
+  "14.1": {
+   "url": "https://www.camarataquaral.sp.gov.br/links/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.camarataquaral.sp.gov.br/links/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "20.1": {
+   "url": "https://www.camarataquaral.sp.gov.br/links/vereadores/",
+   "frase": "vereadores"
+  },
+  "20.2": {
+   "url": "https://www.camarataquaral.sp.gov.br/paginas/leis-orcamentarias/",
+   "frase": "leis orcamentarias"
+  },
+  "20.3": {
+   "url": "https://sapl.taquaral.sp.leg.br/",
+   "frase": null
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "registro competencias",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "registro competencias",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "registro competencias",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "registro competencias",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "diario oficial da camara",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "recusados"
+  ],
+  [
+   "6.3",
+   "quadro pessoal",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "adiantamentos",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "receitas orcamentarias diarias",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "execucao de obras de reforma e revitalizacao",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "execucao de obras de reforma e revitalizacao",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "execucao de obras de reforma e revitalizacao",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao fiscal rgf",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "contas municipais",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "contas municipais",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorio de gestao fiscal rgf",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorio de gestao fiscal rgf",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara de taquaral sp acessibilidade",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara de taquaral sp",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "leis orcamentarias",
+   "aceitos"
+  ]
+ ],
+ "residuo": 7.38,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 04:31:00"
+}

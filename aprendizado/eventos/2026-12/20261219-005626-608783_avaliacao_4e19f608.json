@@ -1,0 +1,608 @@
+{
+ "orgao": "cachoeiras-de-macacu-rj_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/",
+   "frase": "camara municipal de cachoeiras de macacu/rj"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==",
+   "frase": "navegacao rapida banner 4"
+  },
+  "1.3": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/",
+   "frase": "camara municipal de cachoeiras de macacu/rj"
+  },
+  "1.4": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/",
+   "frase": "camara municipal de cachoeiras de macacu/rj"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "2.4": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "2.5": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "2.6": {
+   "url": "https://sapl.cachoeirasdemacacu.rj.leg.br/norma/pesquisar",
+   "frase": null
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/",
+   "frase": "camara municipal de cachoeiras de macacu/rj"
+  },
+  "2.9": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/",
+   "frase": "camara municipal de cachoeiras de macacu/rj"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68179",
+   "frase": "receitas e despesas extraorcamentarias"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68199",
+   "frase": "despesas por programas e acoes"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68199",
+   "frase": "despesas por programas e acoes"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/agrupador/68156",
+   "frase": "ordem cronologica de empenhos pagos"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68170",
+   "frase": "transferencias financeiras recebidas"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68161",
+   "frase": "servidores publicos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68210",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68210",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.6": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68210",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68195",
+   "frase": "despesas de diarias e viagens"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68184",
+   "frase": "processos licitatorios"
+  },
+  "8.2": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/imprensa/transparencia/Licitacoes/1/2026",
+   "frase": "licitacoes"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68184",
+   "frase": "processos licitatorios"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68186",
+   "frase": "dispensa de licitacao"
+  },
+  "8.6": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/imprensa/transparencia/Plano-de-Contratacao-Anual/1/2026",
+   "frase": "plano de contratacao anual"
+  },
+  "8.7": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/98869",
+   "frase": "fornecedores sancionados"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68207",
+   "frase": "contratos"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68207",
+   "frase": "contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/agrupador/68156",
+   "frase": "ordem cronologica de empenhos pagos"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68175",
+   "frase": "relacao de bens do patrimonio publico"
+  },
+  "10.2": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68175",
+   "frase": "relacao de bens do patrimonio publico"
+  },
+  "10.3": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/consulta/68175",
+   "frase": "relacao de bens do patrimonio publico"
+  },
+  "11.1": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==",
+   "frase": "navegacao rapida banner 4"
+  },
+  "12.1": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/sic",
+   "frase": "servico de informacao ao cidadao sic"
+  },
+  "12.2": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/sic",
+   "frase": "servico de informacao ao cidadao sic"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/acesso-informacao/solicitacao-acesso-informacao",
+   "frase": null
+  },
+  "12.7": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/softcam/relatorios/index.php?pagina=ouvidoria_estatisticas&canal=ouvidoria",
+   "frase": "estatisticas"
+  },
+  "12.9": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/softcam/relatorios/index.php?pagina=ouvidoria_estatisticas&canal=ouvidoria",
+   "frase": "estatisticas"
+  },
+  "13.1": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/",
+   "frase": "camara municipal de cachoeiras de macacu/rj"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/5eaPQOgKwm61v5-aLo-0DA==/acesso-informacao",
+   "frase": "navegacao rapida banner 3"
+  },
+  "13.3": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/",
+   "frase": "camara municipal de cachoeiras de macacu/rj"
+  },
+  "13.4": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/",
+   "frase": "camara municipal de cachoeiras de macacu/rj"
+  },
+  "13.5": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/",
+   "frase": "camara municipal de cachoeiras de macacu/rj"
+  },
+  "14.1": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "15.2": {
+   "url": "https://www.softcam.com.br/politicadeprivacidade/camaras/RJ-CACHOEIRASDEMACACU.pdf",
+   "frase": null
+  },
+  "15.4": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/dadosabertos",
+   "frase": "dados abertos"
+  },
+  "20.1": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "20.2": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/",
+   "frase": "camara municipal de cachoeiras de macacu/rj"
+  },
+  "20.3": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/tramitacoes",
+   "frase": "materias em tramitacao"
+  },
+  "20.4": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/pautas",
+   "frase": "pautas"
+  },
+  "20.6": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/atas",
+   "frase": "atas"
+  },
+  "20.9": {
+   "url": "https://www.cachoeirasdemacacu.rj.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "navegacao rapida banner 4",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "navegacao rapida banner 4",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "navegacao rapida banner 4",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receitas e despesas extraorcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas por programas e acoes",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas por programas e acoes",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas por programas e acoes",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas por programas e acoes",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "ordem cronologica de empenhos pagos",
+   "recusados"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "recusados"
+  ],
+  [
+   "6.2",
+   "cargos e vencimentos padrao remuneratorio",
+   "recusados"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "recusados"
+  ],
+  [
+   "6.6",
+   "cargos e vencimentos padrao remuneratorio",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacao anual",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacao anual",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "fornecedores sancionados",
+   "recusados"
+  ],
+  [
+   "9.2",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos pagos",
+   "recusados"
+  ],
+  [
+   "10.1",
+   "relacao de bens do patrimonio publico",
+   "recusados"
+  ],
+  [
+   "10.2",
+   "relacao de bens do patrimonio publico",
+   "recusados"
+  ],
+  [
+   "10.3",
+   "relacao de bens do patrimonio publico",
+   "recusados"
+  ],
+  [
+   "11.1",
+   "institucional",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "navegacao rapida banner 4",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "servico de informacao ao cidadao sic",
+   "recusados"
+  ],
+  [
+   "12.2",
+   "navegacao rapida banner 3",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "servico de informacao ao cidadao sic",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas",
+   "recusados"
+  ],
+  [
+   "12.9",
+   "estatisticas",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "navegacao rapida banner 3",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "acessibilidade",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "navegacao rapida banner 3",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "acessibilidade",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de cachoeiras de macacu/rj",
+   "recusados"
+  ],
+  [
+   "13.5",
+   "acessibilidade",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "recusados"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "recusados"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "recusados"
+  ],
+  [
+   "20.1",
+   "institucional",
+   "recusados"
+  ],
+  [
+   "20.2",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "camara municipal de cachoeiras de macacu/rj",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "materias em tramitacao",
+   "recusados"
+  ],
+  [
+   "20.4",
+   "pautas",
+   "recusados"
+  ],
+  [
+   "20.6",
+   "atas",
+   "aceitos"
+  ],
+  [
+   "20.9",
+   "institucional",
+   "aceitos"
+  ]
+ ],
+ "residuo": -20.34,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 00:56:26"
+}

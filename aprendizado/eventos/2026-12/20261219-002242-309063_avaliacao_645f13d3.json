@@ -1,0 +1,489 @@
+{
+ "orgao": "raposos-mg_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.camararaposos.mg.gov.br/",
+   "frase": "camara municipal de raposos principal"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.camararaposos.mg.gov.br/",
+   "frase": "camara municipal de raposos principal"
+  },
+  "1.4": {
+   "url": "https://www.camararaposos.mg.gov.br/",
+   "frase": "camara municipal de raposos principal"
+  },
+  "2.1": {
+   "url": "https://www.camararaposos.mg.gov.br/organograma",
+   "frase": "organograma"
+  },
+  "2.2": {
+   "url": "https://www.camararaposos.mg.gov.br/organograma",
+   "frase": "organograma"
+  },
+  "2.3": {
+   "url": "https://www.camararaposos.mg.gov.br/parlamentares/legislatura/16-2025-2028/2",
+   "frase": "vereadores"
+  },
+  "2.4": {
+   "url": "https://www.camararaposos.mg.gov.br/atendimento",
+   "frase": "fale conosco"
+  },
+  "2.5": {
+   "url": "https://www.camararaposos.mg.gov.br/",
+   "frase": "camara municipal de raposos principal"
+  },
+  "2.6": {
+   "url": "https://www.camararaposos.mg.gov.br/legislacao",
+   "frase": "legislacao"
+  },
+  "2.7": {
+   "url": "https://www.camararaposos.mg.gov.br/perguntas-frequentes",
+   "frase": "camara municipal de raposos perguntas frequentes"
+  },
+  "2.9": {
+   "url": "https://www.camararaposos.mg.gov.br/",
+   "frase": "camara municipal de raposos principal"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/335787",
+   "frase": "receita prevista x realizada poder legislativo"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/323477",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/323477",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/323471",
+   "frase": "despesas por credor"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/324017",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/324017",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/323446",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/323448",
+   "frase": "despesas de diarias e viagens"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/323517",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.2": {
+   "url": "https://www.camararaposos.mg.gov.br/licitacoes",
+   "frase": "licitacoes"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/323517",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/323460",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/323455",
+   "frase": "atas de registro de precos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/agrupador/323452",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/agrupador/323499",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/371607",
+   "frase": "prestacao de contas"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/371581",
+   "frase": "relatorios da lei de responsabilidade fiscal rgf"
+  },
+  "12.1": {
+   "url": "https://www.camararaposos.mg.gov.br/servico-de-informacao-ao-cidadao",
+   "frase": "e sic acesso a informacao"
+  },
+  "12.2": {
+   "url": "https://www.camararaposos.mg.gov.br/servico-de-informacao-ao-cidadao",
+   "frase": "e sic acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://www.camararaposos.mg.gov.br/servico-de-informacao-ao-cidadao",
+   "frase": "e sic acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://www.camararaposos.mg.gov.br/servico-de-informacao-ao-cidadao",
+   "frase": "e sic acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://www.camararaposos.mg.gov.br/",
+   "frase": "camara municipal de raposos principal"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==",
+   "frase": null
+  },
+  "13.3": {
+   "url": "https://www.camararaposos.mg.gov.br/",
+   "frase": "camara municipal de raposos principal"
+  },
+  "13.4": {
+   "url": "https://www.camararaposos.mg.gov.br/",
+   "frase": "camara municipal de raposos principal"
+  },
+  "13.5": {
+   "url": "https://www.camararaposos.mg.gov.br/",
+   "frase": "camara municipal de raposos principal"
+  },
+  "14.1": {
+   "url": "https://www.camararaposos.mg.gov.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.camararaposos.mg.gov.br/ouvidoria-envio-de-manifestacao#divDados",
+   "frase": "ouvidoria legislativa"
+  },
+  "20.1": {
+   "url": "https://www.camararaposos.mg.gov.br/parlamentares/legislatura/16-2025-2028/2",
+   "frase": "vereadores"
+  },
+  "20.2": {
+   "url": "https://www.camararaposos.mg.gov.br/legislacao",
+   "frase": "legislacao"
+  },
+  "20.3": {
+   "url": "https://www.camararaposos.mg.gov.br/materias-legislativas",
+   "frase": "processo legislativo"
+  },
+  "20.4": {
+   "url": "https://www.camararaposos.mg.gov.br/downloads/categoria/pautas-das-sessoes/10006#listagem",
+   "frase": "pautas das sessoes"
+  },
+  "20.6": {
+   "url": "https://transparencia.betha.cloud/#/A-7gW0PKI9HIDSJIVIAkug==/consulta/323455",
+   "frase": "atas de registro de precos"
+  },
+  "20.9": {
+   "url": "https://www.camararaposos.mg.gov.br/principal#ctl24_h2_rotulo",
+   "frase": "tv camara"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara municipal de raposos principal",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara municipal de raposos principal",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de raposos principal",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de raposos principal",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "organograma",
+   "recusados"
+  ],
+  [
+   "2.2",
+   "organograma",
+   "recusados"
+  ],
+  [
+   "2.3",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "camara municipal de raposos principal",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "camara municipal de raposos principal",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "leis ordinarias",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "camara municipal de raposos perguntas frequentes",
+   "recusados"
+  ],
+  [
+   "2.9",
+   "camara municipal de raposos principal",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada poder legislativo",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada poder legislativo",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios finalizados",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "processos licitatorios finalizados",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "recusados"
+  ],
+  [
+   "8.5",
+   "atas de registro de precos",
+   "recusados"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "recusados"
+  ],
+  [
+   "11.1",
+   "prestacao de contas",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "prestacao de contas",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal rgf",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal rgf",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "e sic acesso a informacao",
+   "recusados"
+  ],
+  [
+   "12.3",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "acessibilidade",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de raposos principal",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de raposos principal",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de raposos principal",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "recusados"
+  ],
+  [
+   "14.2",
+   "ouvidoria legislativa",
+   "recusados"
+  ],
+  [
+   "20.1",
+   "vereadores",
+   "recusados"
+  ],
+  [
+   "20.2",
+   "leis ordinarias",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "processo legislativo",
+   "recusados"
+  ],
+  [
+   "20.4",
+   "pautas das reunioes",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "pautas das sessoes",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "atas de registro de precos",
+   "recusados"
+  ],
+  [
+   "20.9",
+   "tv camara",
+   "aceitos"
+  ]
+ ],
+ "residuo": -21.3,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 00:22:42"
+}

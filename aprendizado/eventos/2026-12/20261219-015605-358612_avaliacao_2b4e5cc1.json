@@ -1,0 +1,788 @@
+{
+ "orgao": "wenceslau-braz-pr_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "1.2": {
+   "url": "https://www.ingadigital.com.br/transparencia/?id_cliente=122",
+   "frase": "prefeitura municipal de wenceslau braz portal da transparencia"
+  },
+  "1.3": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "1.4": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "2.1": {
+   "url": "https://www.ingadigital.com.br/transparencia/index.php?sessao=997ad7b6e4w899#secao-0",
+   "frase": "diario oficial"
+  },
+  "2.2": {
+   "url": "https://www.ingadigital.com.br/transparencia/index.php?sessao=db66a1d71fw8db",
+   "frase": "diario oficial"
+  },
+  "2.3": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "2.4": {
+   "url": "https://wenceslaubraz.pr.gov.br//index?sessao=33784c7fd4ct33",
+   "frase": "mapa do site"
+  },
+  "2.5": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "2.6": {
+   "url": "http://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=b9b450df64d1b9",
+   "frase": "diario oficial"
+  },
+  "2.7": {
+   "url": "https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=e77383951703e7",
+   "frase": "diario oficial"
+  },
+  "2.8": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "2.9": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146361",
+   "frase": "receitas covid 19"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146368",
+   "frase": "receitas"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146187",
+   "frase": null
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146213",
+   "frase": "despesas"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146213",
+   "frase": "despesas"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146199",
+   "frase": "credores"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146380",
+   "frase": "convenios"
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146296",
+   "frase": null
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146442",
+   "frase": "servidores ativos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146414",
+   "frase": "servidores / salarios"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146484",
+   "frase": "quadro funcional"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/0?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "estagiarios"
+  },
+  "6.5": {
+   "url": "https://www.controlemunicipal.com.br/inga/sistema/arquivos/122/250826210149_anexo_1_planilha_resumo_fiscalizacao_xlsx.xlsx",
+   "frase": "planilha resumo fiscalizacao de servicos terceirizados"
+  },
+  "6.6": {
+   "url": "https://wenceslaubraz.pr.gov.br//index?sessao=b054603368csb0",
+   "frase": "mapa do site"
+  },
+  "6.7": {
+   "url": "https://wenceslaubraz.pr.gov.br//index?sessao=b054603368csb0",
+   "frase": "mapa do site"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146241",
+   "frase": "diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146300",
+   "frase": "processos licitatorios"
+  },
+  "8.2": {
+   "url": "https://wenceslaubraz.pr.gov.br//index?sessao=b054603368ixb0&id=3560",
+   "frase": "mapa do site"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146300",
+   "frase": "processos licitatorios"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146185",
+   "frase": "dispensa de licitacao"
+  },
+  "8.6": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146450",
+   "frase": "contratos e aditivos"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146450",
+   "frase": "contratos e aditivos"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/agrupador/171188",
+   "frase": null
+  },
+  "10.1": {
+   "url": "https://wenceslaubraz.pr.gov.br//index?sessao=b054603368svb0&id=3807",
+   "frase": "mapa do site"
+  },
+  "10.2": {
+   "url": "https://wenceslaubraz.pr.gov.br//index?sessao=b054603368svb0&id=3807",
+   "frase": "mapa do site"
+  },
+  "10.3": {
+   "url": "https://wenceslaubraz.pr.gov.br//index?sessao=b054603368svb0&id=3807",
+   "frase": "mapa do site"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146408",
+   "frase": "lei de responsabilidade fiscal"
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/78259?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "relatorio de gestao fiscal"
+  },
+  "11.3": {
+   "url": "https://www.controlemunicipal.com.br/inga/sistema/arquivos/122/140926192456_nota_tecnica_nordm_01_2026__ci__emendas_impositivas_pdf.pdf",
+   "frase": "acordao no 2 159/2026 tce/pr"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/78259?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "relatorio de gestao fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/78260?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "relatorio resumido de execucao orcamentaria"
+  },
+  "11.8": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/78181?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": null
+  },
+  "11.9": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/78030?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": null
+  },
+  "11.10": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/77361?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": null
+  },
+  "12.1": {
+   "url": "https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=1781e36d91sc17",
+   "frase": "diario oficial"
+  },
+  "12.2": {
+   "url": "https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=1781e36d91sc17",
+   "frase": "diario oficial"
+  },
+  "12.3": {
+   "url": "http://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=8e38b4427bei8e#secao-0",
+   "frase": "diario oficial"
+  },
+  "13.1": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146300",
+   "frase": "processos licitatorios"
+  },
+  "13.3": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "13.4": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "13.5": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "14.1": {
+   "url": "https://wenceslaubraz.pr.gov.br//index?sessao=b054603368svb0&id=3831",
+   "frase": "mapa do site"
+  },
+  "14.2": {
+   "url": "https://wenceslaubraz.pr.gov.br//index?sessao=b054603368svb0&id=3831",
+   "frase": "mapa do site"
+  },
+  "14.3": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/index?sessao=b054603368sib0",
+   "frase": "lgpd"
+  },
+  "15.2": {
+   "url": "https://wenceslaubraz.pr.gov.br/index?sessao=p0",
+   "frase": "lgpd"
+  },
+  "15.3": {
+   "url": "https://www.wenceslaubraz.pr.gov.br/",
+   "frase": "prefeitura municipal de wenceslau braz"
+  },
+  "16.1": {
+   "url": "https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=82b531ef02fr82",
+   "frase": "diario oficial"
+  },
+  "16.2": {
+   "url": "https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=82b531ef02fr82",
+   "frase": "diario oficial"
+  },
+  "16.3": {
+   "url": "https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=82b531ef02fr82",
+   "frase": "diario oficial"
+  },
+  "17.1": {
+   "url": "https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=82b531ef02er82",
+   "frase": "diario oficial"
+  },
+  "17.2": {
+   "url": "https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=82b531ef02er82",
+   "frase": "diario oficial"
+  },
+  "17.3": {
+   "url": "https://www.controlemunicipal.com.br/inga/sistema/arquivos/122/140926192456_nota_tecnica_nordm_01_2026__ci__emendas_impositivas_pdf.pdf",
+   "frase": "acordao no 2 159/2026 tce/pr"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "prefeitura municipal de wenceslau braz portal da transparencia",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "prefeitura municipal de wenceslau braz portal da transparencia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receitas",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receitas covid 19",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores ativos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores / salarios",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "recusados"
+  ],
+  [
+   "6.5",
+   "planilha resumo fiscalizacao de servicos terceirizados",
+   "recusados"
+  ],
+  [
+   "6.6",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "diarias",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "licitacoes em andamento",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "inexigibilidade de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos e aditivos",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos e aditivos",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos e aditivos",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "mapa do site",
+   "recusados"
+  ],
+  [
+   "10.2",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao fiscal",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "acordao no 2 159/2026 tce/pr",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorio de gestao fiscal",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "relatorio resumido de execucao orcamentaria",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "diarias",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "prefeitura municipal de wenceslau braz portal da transparencia",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "prefeitura municipal de wenceslau braz",
+   "aceitos"
+  ],
+  [
+   "16.1",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "16.2",
+   "diario oficial",
+   "recusados"
+  ],
+  [
+   "16.3",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "17.1",
+   "diario oficial",
+   "recusados"
+  ],
+  [
+   "17.2",
+   "diario oficial",
+   "recusados"
+  ],
+  [
+   "17.3",
+   "acordao no 2 159/2026 tce/pr",
+   "recusados"
+  ],
+  [
+   "18.1",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "18.6",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "19.1",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "19.2",
+   "diario oficial",
+   "aceitos"
+  ],
+  [
+   "19.3",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "19.4",
+   "mapa do site",
+   "aceitos"
+  ]
+ ],
+ "residuo": -7.08,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 01:56:05"
+}

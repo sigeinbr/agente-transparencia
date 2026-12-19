@@ -1,0 +1,761 @@
+{
+ "orgao": "senador-guiomard-ac_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.senadorguiomard.ac.leg.br/",
+   "frase": "camara de senador guiomard"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.senadorguiomard.ac.leg.br/",
+   "frase": "camara de senador guiomard"
+  },
+  "1.4": {
+   "url": "https://www.senadorguiomard.ac.leg.br/",
+   "frase": "camara de senador guiomard"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://www.senadorguiomard.ac.leg.br/vereadores#comp-m6lbsbhi",
+   "frase": "vereadores"
+  },
+  "2.4": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/fale-conosco",
+   "frase": "fale conosco"
+  },
+  "2.5": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/fale-conosco",
+   "frase": "fale conosco"
+  },
+  "2.6": {
+   "url": "https://www.senadorguiomard.ac.leg.br/publicacoes",
+   "frase": "legislacoes ate dez 2025"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.senadorguiomard.ac.leg.br/",
+   "frase": "camara de senador guiomard"
+  },
+  "2.9": {
+   "url": "https://www.senadorguiomard.ac.leg.br/",
+   "frase": "camara de senador guiomard"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/31664",
+   "frase": "receitas e despesas extraorcamentarias"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/31682",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/31682",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/31683",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://www.senadorguiomard.ac.leg.br/blog/categories/conv%C3%AAnios-e-parcerias",
+   "frase": "convenios e parcerias"
+  },
+  "5.2": {
+   "url": "https://www.senadorguiomard.ac.leg.br/blog/categories/conv%C3%AAnios-e-parcerias",
+   "frase": "convenios e parcerias"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/31651",
+   "frase": "servidores cedidos/recebidos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/33370",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/33370",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.6": {
+   "url": "https://www.senadorguiomard.ac.leg.br/bdpublicacoes?categoria=concursos",
+   "frase": "todas as publicacoes"
+  },
+  "6.7": {
+   "url": "https://www.senadorguiomard.ac.leg.br/publicacoes-transparencia/declara%C3%A7%C3%A3o-de-n%C3%A3o-ocorr%C3%AAncia-de-concurso-p%C3%BAblico",
+   "frase": null
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/33348",
+   "frase": "despesas de diarias e viagens"
+  },
+  "7.2": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/despesas-com-pessoal",
+   "frase": "despesas com pessoal cm senador guiomard"
+  },
+  "8.1": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/comiss%C3%A3o-permanente-de-licita%C3%A7%C3%A3o",
+   "frase": "agente de contratacao de licitacao"
+  },
+  "8.2": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/comiss%C3%A3o-permanente-de-licita%C3%A7%C3%A3o",
+   "frase": "agente de contratacao de licitacao"
+  },
+  "8.3": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/comiss%C3%A3o-permanente-de-licita%C3%A7%C3%A3o",
+   "frase": "agente de contratacao de licitacao"
+  },
+  "8.6": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/363050",
+   "frase": "plano anual de contratacao"
+  },
+  "8.7": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/san%C3%A7%C3%B5es-e-penalidades",
+   "frase": "sancoes e penalidades"
+  },
+  "9.1": {
+   "url": "https://www.senadorguiomard.ac.leg.br/product-page/decreto-n-002-2025-regulamenta%C3%A7%C3%A3o-licita%C3%A7%C3%B5es-e-contratos-administrativos",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://www.senadorguiomard.ac.leg.br/product-page/decreto-n-002-2025-regulamenta%C3%A7%C3%A3o-licita%C3%A7%C3%B5es-e-contratos-administrativos",
+   "frase": null
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/agrupador/53529",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consultas/68210",
+   "frase": "obras"
+  },
+  "10.2": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consultas/68210",
+   "frase": "obras"
+  },
+  "10.3": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consultas/68210",
+   "frase": "obras"
+  },
+  "10.4": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consultas/68210",
+   "frase": "obras"
+  },
+  "11.1": {
+   "url": "https://www.senadorguiomard.ac.leg.br/publicacoes-transparencia/balan%C3%A7o-anual-2025",
+   "frase": "balanco anual pca 2025 cm senador guiomard"
+  },
+  "11.3": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/31658",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "12.1": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/servi%C3%A7o-de-informa%C3%A7%C3%A3o-ao-cidad%C3%A3o",
+   "frase": "sic servico de informacao ao cidadao"
+  },
+  "12.2": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/servi%C3%A7o-de-informa%C3%A7%C3%A3o-ao-cidad%C3%A3o",
+   "frase": "sic servico de informacao ao cidadao"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/acesso-informacao/solicitacao-acesso-informacao",
+   "frase": "solicite aqui e sic"
+  },
+  "12.5": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/acesso-informacao",
+   "frase": "acesso a informacao lai"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "12.8": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/363053",
+   "frase": "informacoes classificadas e desclassificadas"
+  },
+  "12.9": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/consulta/363053",
+   "frase": "informacoes classificadas e desclassificadas"
+  },
+  "13.1": {
+   "url": "https://www.senadorguiomard.ac.leg.br/",
+   "frase": "camara de senador guiomard"
+  },
+  "13.2": {
+   "url": "https://www.senadorguiomard.ac.leg.br/",
+   "frase": "camara de senador guiomard"
+  },
+  "13.3": {
+   "url": "https://www.senadorguiomard.ac.leg.br/",
+   "frase": "camara de senador guiomard"
+  },
+  "13.4": {
+   "url": "https://www.senadorguiomard.ac.leg.br/",
+   "frase": "camara de senador guiomard"
+  },
+  "13.5": {
+   "url": "https://www.senadorguiomard.ac.leg.br/",
+   "frase": "camara de senador guiomard"
+  },
+  "14.1": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/carta-de-servi%C3%A7os",
+   "frase": "carta de servicoscarta de servicos"
+  },
+  "15.1": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.2": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/pol%C3%ADtica-de-privacidade",
+   "frase": "politica de privacidade cm senador guiomard"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/KIdrSULcQvxa4QpYXfRIHQ==/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "20.1": {
+   "url": "https://www.senadorguiomard.ac.leg.br/vereadores#comp-m6lbsbhi",
+   "frase": "vereadores"
+  },
+  "20.2": {
+   "url": "https://www.senadorguiomard.ac.leg.br/publicacoes",
+   "frase": "legislacoes ate dez 2025"
+  },
+  "20.6": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/lista-de-frequencia-parlamentar",
+   "frase": "lista de frequencia parlamentar cm senador guiomard"
+  },
+  "20.9": {
+   "url": "https://www.senadorguiomard.ac.leg.br/paginas/assista-as-sess%C3%B5es",
+   "frase": "assista as sessoes ao vivo"
+  },
+  "20.11": {
+   "url": "https://www.senadorguiomard.ac.leg.br/bdpublicacoes?busca=s%C3%BAmula",
+   "frase": "todas as publicacoes"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "fale conosco",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "todas as publicacoes",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacoes ate dez 2025",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada poder legislativo",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receitas e despesas extraorcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios e parcerias",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "convenios e parcerias",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores cedidos/recebidos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes i",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "todas as publicacoes",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "todas as publicacoes",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "despesas com pessoal cm senador guiomard",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "despesas com pessoal cm senador guiomard",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "agente de contratacao de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "agente de contratacao de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "agente de contratacao de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano anual de contratacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano anual de contratacao",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "sancoes e penalidades",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "obras",
+   "recusados"
+  ],
+  [
+   "10.3",
+   "obras",
+   "recusados"
+  ],
+  [
+   "10.4",
+   "obras",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balanco anual pca 2025 cm senador guiomard",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balanco anual pca 2025 cm senador guiomard",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "estrutura organizacional",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "todas as publicacoes",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao lai",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "sic servico de informacao ao cidadao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "solicite aqui e sic",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "solicite aqui e sic",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao lai",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao lai",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao lai",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "informacoes classificadas e desclassificadas",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "informacoes classificadas e desclassificadas",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "informacoes classificadas e desclassificadas",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "informacoes classificadas e desclassificadas",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "acessibilidade",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "acessibilidade",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "acessibilidade",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara de senador guiomard",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicoscarta de servicos",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade cm senador guiomard",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade cm senador guiomard",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "vereadores",
+   "recusados"
+  ],
+  [
+   "20.2",
+   "todas as publicacoes",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "legislacoes ate dez 2025",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "lista de frequencia parlamentar cm senador guiomard",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "lista de frequencia parlamentar cm senador guiomard",
+   "aceitos"
+  ],
+  [
+   "20.9",
+   "assista as sessoes ao vivo",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "todas as publicacoes",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "todas as publicacoes",
+   "aceitos"
+  ]
+ ],
+ "residuo": 8.01,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 02:33:46"
+}

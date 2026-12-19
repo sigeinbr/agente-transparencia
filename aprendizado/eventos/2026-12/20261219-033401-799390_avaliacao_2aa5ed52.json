@@ -1,0 +1,693 @@
+{
+ "orgao": "capitao-leonidas-marques-pr_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/",
+   "frase": "capitao leonidas marques"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/",
+   "frase": "capitao leonidas marques"
+  },
+  "1.4": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/",
+   "frase": "capitao leonidas marques"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.4": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/contato/",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.6": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/legislacao/",
+   "frase": "legislacao"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/",
+   "frase": "capitao leonidas marques"
+  },
+  "2.9": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/",
+   "frase": "capitao leonidas marques"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/agrupador/20288?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "receita prevista x realizada"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/agrupador/20288?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "receita prevista x realizada"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/103799?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": null
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20319?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20319?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/agrupador/53885?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "ordem cronologica de empenhos pagos"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20426?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "servidores comissionados"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20344?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20344?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20260?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "servidores publicos ativos"
+  },
+  "6.6": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/wp-content/uploads/2025/05/CONCURSO-PUBLICO-No-001-2022.pdf",
+   "frase": "concurso publico no 01 2022"
+  },
+  "6.7": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/wp-content/uploads/2025/05/CONCURSO-PUBLICO-No-001-2022.pdf",
+   "frase": "concurso publico no 01 2022"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20431?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "receita orcamentaria diaria"
+  },
+  "7.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/22330?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "valores das diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/187252?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": null
+  },
+  "8.2": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/gravacoes-de-licitacoes-presenciais/#secao-1",
+   "frase": "licitacao concorrencia 10/2026"
+  },
+  "8.3": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/gravacoes-de-licitacoes-presenciais/#secao-1",
+   "frase": "licitacao concorrencia 10/2026"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20297?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "dispensa de licitacao"
+  },
+  "8.6": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/187291?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "plano de contratacao anual"
+  },
+  "8.7": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/189731?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "licitantes/contratados sancionados administrativamente"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20337?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "contratos educacao"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20337?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "contratos educacao"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/agrupador/170948?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/agrupador/53885?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "ordem cronologica de empenhos pagos"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/358443?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "obras publicas paralisadas"
+  },
+  "10.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/358443?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "obras publicas paralisadas"
+  },
+  "10.3": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/358443?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "obras publicas paralisadas"
+  },
+  "10.4": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/358443?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "obras publicas paralisadas"
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/22334?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "relatorio de gestao municipal de saude"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20422?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "relatorio de gestao fiscal rgf"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20423?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "relatorio resumido da execucao orcamentaria rreo"
+  },
+  "11.8": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/22319?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "lei do plano plurianual ppa"
+  },
+  "11.9": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/22320?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "lei de diretrizes orcamentarias ldo"
+  },
+  "11.10": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/22321?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "lei orcamentaria anual loa"
+  },
+  "12.1": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.8": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.9": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/",
+   "frase": "capitao leonidas marques"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/20294?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "licitacoes"
+  },
+  "13.3": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/",
+   "frase": "capitao leonidas marques"
+  },
+  "13.4": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/",
+   "frase": "capitao leonidas marques"
+  },
+  "13.5": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/",
+   "frase": "capitao leonidas marques"
+  },
+  "14.1": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/ouvidoria-2/",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/ouvidoria-2/",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/carta-de-servicos/",
+   "frase": "carta de servicos"
+  },
+  "15.3": {
+   "url": "https://capitaoleonidasmarques.pr.gov.br/servicos/",
+   "frase": "servicos"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "17.1": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/288860?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "emendas parlamentares consolidado"
+  },
+  "17.2": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/288860?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "emendas parlamentares consolidado"
+  },
+  "17.3": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/333470?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "emendas parlamentares execucao orcamentaria e financeira"
+  },
+  "18.1": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/22332?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "plano municipal de saude"
+  },
+  "18.6": {
+   "url": "https://transparencia.betha.cloud/#/9JCGb59gmZKaC3wzdXmbRw==/consulta/22333?esconderCabecalho=N&esconderMenu=N&esconderRodape=N",
+   "frase": "conselho municipal de saude"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "ordem cronologica de empenhos pagos",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "servidores comissionados",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "servidores publicos ativos",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "processo seletivo simplificado pss",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico no 01 2022",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "processo seletivo simplificado pss",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico no 01 2022",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "receita orcamentaria diaria",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "valores das diarias",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacao concorrencia 10/2026",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "licitacao concorrencia 10/2026",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacao anual",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "licitantes/contratados sancionados administrativamente",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos educacao",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos educacao",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos pagos",
+   "recusados"
+  ],
+  [
+   "10.1",
+   "obras publicas paralisadas",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "obras publicas paralisadas",
+   "recusados"
+  ],
+  [
+   "10.3",
+   "obras publicas paralisadas",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "obras publicas paralisadas",
+   "recusados"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao municipal de saude",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "relatorio de gestao fiscal rgf",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "relatorio resumido da execucao orcamentaria rreo",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "lei do plano plurianual ppa",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "lei de diretrizes orcamentarias ldo",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "lei orcamentaria anual loa",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.8",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "capitao leonidas marques",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "recusados"
+  ],
+  [
+   "14.3",
+   "carta de servicos",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "servicos",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "servicos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "17.1",
+   "emendas parlamentares consolidado",
+   "recusados"
+  ],
+  [
+   "17.2",
+   "emendas parlamentares consolidado",
+   "recusados"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares execucao orcamentaria e financeira",
+   "recusados"
+  ],
+  [
+   "18.1",
+   "plano municipal de saude",
+   "recusados"
+  ],
+  [
+   "18.6",
+   "conselho municipal de saude",
+   "recusados"
+  ]
+ ],
+ "residuo": -3.13,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 03:34:01"
+}

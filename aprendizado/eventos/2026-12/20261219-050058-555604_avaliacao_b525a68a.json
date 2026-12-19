@@ -1,0 +1,967 @@
+{
+ "orgao": "nova-xavantina-mt_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.novaxavantina.mt.leg.br/",
+   "frase": "camara municipal de nova xavantina"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.novaxavantina.mt.leg.br/",
+   "frase": "camara municipal de nova xavantina"
+  },
+  "1.4": {
+   "url": "https://www.novaxavantina.mt.leg.br/",
+   "frase": "camara municipal de nova xavantina"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://www.novaxavantina.mt.leg.br/sobre-a-camara/estrutura",
+   "frase": "estrutura administrativa camara municipal de nova xavantina"
+  },
+  "2.3": {
+   "url": "https://www.novaxavantina.mt.leg.br/sobre-a-camara/fotos/ano-2017/01-01-2017-sessao-de-posse-dos-vereadores",
+   "frase": "01 01 2017 sessao de posse dos vereadores"
+  },
+  "2.4": {
+   "url": "https://www.novaxavantina.mt.leg.br/sobre-a-camara#content-core",
+   "frase": "historia"
+  },
+  "2.5": {
+   "url": "https://www.novaxavantina.mt.leg.br/transparencia/contratacoes-diretas-sem-licitacao/dispensa-de-licitacao/contratacoes-diretas-2025#content-core",
+   "frase": "dispensa de licitacao 021 recarga de extintor de incendio"
+  },
+  "2.6": {
+   "url": "https://www.novaxavantina.mt.leg.br/transparencia/decretos",
+   "frase": "decretos"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.novaxavantina.mt.leg.br/",
+   "frase": "camara municipal de nova xavantina"
+  },
+  "2.9": {
+   "url": "https://www.novaxavantina.mt.leg.br/",
+   "frase": "camara municipal de nova xavantina"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/335486",
+   "frase": "receita prevista x realizada poder legislativo"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/188283",
+   "frase": "despesas orcamentarias 2022 e 2023"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/188283",
+   "frase": "despesas orcamentarias 2022 e 2023"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/agrupador/79751",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/405148",
+   "frase": "convenios e acordos sem recursos financeiros"
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/405147",
+   "frase": "convenios com recursos concedidos"
+  },
+  "5.3": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/405148",
+   "frase": "convenios e acordos sem recursos financeiros"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/404951",
+   "frase": "relacao completa de servidores"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/79766",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/79803",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/404949",
+   "frase": "relacao de estagiarios"
+  },
+  "6.5": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/404950",
+   "frase": "relacao de servidores terceirizados"
+  },
+  "6.6": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/179302",
+   "frase": "concursos publicos e processos seletivos"
+  },
+  "6.7": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/179302",
+   "frase": "concursos publicos e processos seletivos"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/404878",
+   "frase": "relacao de diarias"
+  },
+  "7.2": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/404954",
+   "frase": "tabela de valores de diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/79747",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.2": {
+   "url": "https://www.novaxavantina.mt.leg.br/transparencia/licitacoes-e-editais",
+   "frase": "licitacoes e editais"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/79747",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/158694",
+   "frase": "dispensa de licitacao"
+  },
+  "8.6": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/93305",
+   "frase": "plano anual de contratacoes"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/187283",
+   "frase": "contratos com termo formal"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/187283",
+   "frase": "contratos com termo formal"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/agrupador/171387",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/agrupador/79751",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/79753",
+   "frase": "relatorios da lei 4 320/64"
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/184305",
+   "frase": "relatorios de atividades da gestao"
+  },
+  "11.3": {
+   "url": "https://www.novaxavantina.mt.leg.br/processo-legislativo/contas-anuais-de-governo",
+   "frase": "contas anuais de governo"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/consulta/79767",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "12.1": {
+   "url": "https://www.novaxavantina.mt.leg.br/transparencia/acesso-a-informacao",
+   "frase": "acesso a informacao camara municipal de nova xavantina"
+  },
+  "12.2": {
+   "url": "https://www.novaxavantina.mt.leg.br/transparencia/acesso-a-informacao",
+   "frase": "acesso a informacao camara municipal de nova xavantina"
+  },
+  "12.3": {
+   "url": "https://www.novaxavantina.mt.leg.br/transparencia/pedido-de-acesso-a-informacao",
+   "frase": "pedido de acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://www.novaxavantina.mt.leg.br/transparencia/acesso-a-informacao",
+   "frase": "acesso a informacao camara municipal de nova xavantina"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "12.8": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==",
+   "frase": null
+  },
+  "12.9": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==",
+   "frase": null
+  },
+  "13.1": {
+   "url": "https://www.novaxavantina.mt.leg.br/",
+   "frase": "camara municipal de nova xavantina"
+  },
+  "13.2": {
+   "url": "https://www.novaxavantina.mt.leg.br/",
+   "frase": "camara municipal de nova xavantina"
+  },
+  "13.3": {
+   "url": "https://www.novaxavantina.mt.leg.br/",
+   "frase": "camara municipal de nova xavantina"
+  },
+  "13.4": {
+   "url": "https://www.novaxavantina.mt.leg.br/",
+   "frase": "camara municipal de nova xavantina"
+  },
+  "13.5": {
+   "url": "https://www.novaxavantina.mt.leg.br/",
+   "frase": "camara municipal de nova xavantina"
+  },
+  "14.1": {
+   "url": "https://www.novaxavantina.mt.leg.br/transparencia/relatorios-anuais-da-ouvidoria#content-core",
+   "frase": "relatorio anual ouvidoria 2025"
+  },
+  "14.2": {
+   "url": "https://www.novaxavantina.mt.leg.br/transparencia/relatorios-anuais-da-ouvidoria#content-core",
+   "frase": "relatorio anual ouvidoria 2025"
+  },
+  "14.3": {
+   "url": "https://www.novaxavantina.mt.leg.br/CARTA%20DE%20SERVICO%20-2025.pdf",
+   "frase": "carta de servicos ao cidadao"
+  },
+  "15.1": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.2": {
+   "url": "https://www.novaxavantina.mt.leg.br/politica-de-privacidade",
+   "frase": "politica de privacidade camara municipal de nova xavantina"
+  },
+  "15.3": {
+   "url": "https://www.novaxavantina.mt.leg.br/CARTA%20DE%20SERVICO%20-2025.pdf",
+   "frase": "carta de servicos ao cidadao"
+  },
+  "15.4": {
+   "url": "https://www.novaxavantina.mt.leg.br/transparencia#content-core",
+   "frase": "acesso a informacao"
+  },
+  "15.5": {
+   "url": "https://transparencia.betha.cloud/#/lTEq4CGeaJeNl_Guih2IMQ==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "15.6": {
+   "url": "https://www.novaxavantina.mt.leg.br/pesquisa-de-satisfacao",
+   "frase": "pesquisa de satisfacao"
+  },
+  "20.1": {
+   "url": "https://www.novaxavantina.mt.leg.br/sobre-a-camara/fotos/ano-2017/01-01-2017-sessao-de-posse-dos-vereadores",
+   "frase": "01 01 2017 sessao de posse dos vereadores"
+  },
+  "20.2": {
+   "url": "https://sapl.novaxavantina.mt.leg.br/media/sapl/public/normajuridica/2025/2964/resolucao_no_225.2025-lpdp.pdf",
+   "frase": "resolucao no 225 2025 lpdp pdf"
+  },
+  "20.3": {
+   "url": "https://sapl.novaxavantina.mt.leg.br/mesa-diretora/",
+   "frase": "mesa diretora"
+  },
+  "20.4": {
+   "url": "https://sapl.novaxavantina.mt.leg.br/?iframe=0",
+   "frase": "pauta da sessao"
+  },
+  "20.5": {
+   "url": "https://www.novaxavantina.mt.leg.br/processo-legislativo/comissoes",
+   "frase": "comissoes permanentes camara municipal de nova xavantina"
+  },
+  "20.6": {
+   "url": "https://www.novaxavantina.mt.leg.br/processo-legislativo/sessoes-plenarias",
+   "frase": "sessoes plenarias"
+  },
+  "20.7": {
+   "url": "https://sapl.novaxavantina.mt.leg.br/?iframe=0",
+   "frase": "pauta da sessao"
+  },
+  "20.8": {
+   "url": "https://www.novaxavantina.mt.leg.br/processo-legislativo/contas-anuais-de-governo",
+   "frase": "contas anuais de governo"
+  },
+  "20.10": {
+   "url": "https://www.novaxavantina.mt.leg.br/transparencia/relatorios-de-verba-indenizatoria",
+   "frase": "relatorios de verba indenizatoria"
+  },
+  "20.11": {
+   "url": "https://www.novaxavantina.mt.leg.br/processo-legislativo/materias-legislativas",
+   "frase": "materias legislativas"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura administrativa camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura administrativa camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "01 01 2017 sessao de posse dos vereadores",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "historia",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "dispensa de licitacao 021 recarga de extintor de incendio",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "processo legislativo",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "decretos",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada poder legislativo",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias 2022 e 2023",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas por programas e acoes",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias 2022 e 2023",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "ordem cronologica de empenhos a pagar",
+   "recusados"
+  ],
+  [
+   "5.1",
+   "convenios e recursos recebidos",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "convenios e acordos sem recursos financeiros",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "convenios com recursos concedidos",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "convenios com recursos concedidos",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "convenios e acordos sem recursos financeiros",
+   "aceitos"
+  ],
+  [
+   "5.3",
+   "convenios e acordos sem recursos financeiros",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "relacao completa de servidores",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "relacao completa de servidores",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "relacao de estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "relacao de estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "relacao de servidores terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "relacao de servidores terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concursos publicos e processos seletivos",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concursos publicos e processos seletivos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concursos publicos e processos seletivos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concursos publicos e processos seletivos",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "relacao de diarias",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "relacao de diarias",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "tabela de valores de diarias",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "tabela de valores de diarias",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "compras diretas camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacoes e editais",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "compras diretas camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "inexigibilidade de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano anual de contratacoes",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano anual de contratacoes",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos com termo formal",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos com termo formal",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos pagos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "relatorios da lei 4 320/64",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "relatorios da lei 4 320/64",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorios de atividades da gestao",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorios de atividades da gestao",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "contas anuais de governo",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "contas anuais de governo",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "pedido de acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.4",
+   "pedido de acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "acesso a informacao camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "estrutura administrativa camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "relatorio anual ouvidoria 2025",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "relatorio anual ouvidoria 2025",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos ao cidadao",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "carta de servicos ao cidadao",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.5",
+   "lgpd e governo digital",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "parlamentares",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "01 01 2017 sessao de posse dos vereadores",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "normas juridicas camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "resolucao no 225 2025 lpdp pdf",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "materias legislativas",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "pautas de sessao",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "pauta da sessao",
+   "aceitos"
+  ],
+  [
+   "20.5",
+   "comissoes permanentes camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "20.5",
+   "comissoes permanentes camara municipal de nova xavantina",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "sessoes plenarias",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "sessoes plenarias",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "pauta da sessao",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "contas anuais de governo",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "contas anuais de governo",
+   "aceitos"
+  ],
+  [
+   "20.10",
+   "relatorios de verba indenizatoria",
+   "aceitos"
+  ],
+  [
+   "20.10",
+   "relatorios de verba indenizatoria",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "materias legislativas",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "materias legislativas",
+   "aceitos"
+  ]
+ ],
+ "residuo": 13.63,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 05:00:58"
+}

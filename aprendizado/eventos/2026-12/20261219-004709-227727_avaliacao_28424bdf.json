@@ -1,0 +1,732 @@
+{
+ "orgao": "cruzeiro-do-sul-ac_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==",
+   "frase": null
+  },
+  "1.3": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "1.4": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "2.1": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/institucional/estrutura-da-camara",
+   "frase": "estrutura da camara camara municipal"
+  },
+  "2.2": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/institucional/estrutura-da-camara",
+   "frase": "estrutura da camara camara municipal"
+  },
+  "2.3": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/institucional/mesa-diretora",
+   "frase": "vereadores"
+  },
+  "2.4": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "2.5": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "2.6": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/institucional/funcao-e-definicao",
+   "frase": "decretos legislativos"
+  },
+  "2.7": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "2.9": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/agrupador/186104",
+   "frase": "receita prevista x realizada"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/186082",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/186082",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/186078",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/186131",
+   "frase": "transferencias financeiras recebidas"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/414691",
+   "frase": "6 2 servidores e remuneracoes"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/414691",
+   "frase": "6 2 servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/186130",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.4": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/estagiario",
+   "frase": "estagiario camara municipal"
+  },
+  "6.6": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/institucional/concurso-publico",
+   "frase": "concurso publico"
+  },
+  "6.7": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/institucional/concurso-publico",
+   "frase": "concurso publico"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/186108",
+   "frase": "receitas orcamentarias diarias"
+  },
+  "7.2": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/institucional/regimento-interno/resolucoes-2024/resolucao-no-028-de-2024-diarias/view",
+   "frase": "resolucao no 028 de 2024 diarias camara municipal"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/186102",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/186102",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/186102",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.7": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/leis/leis-sancionadas",
+   "frase": "leis sancionadas"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/agrupador/186093",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==",
+   "frase": null
+  },
+  "10.2": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==",
+   "frase": null
+  },
+  "10.3": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==",
+   "frase": null
+  },
+  "10.4": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==",
+   "frase": null
+  },
+  "11.1": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/institucional/prestacao-de-contas",
+   "frase": "prestacao de contas"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/consulta/186117",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "12.1": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.2": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.2": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.3": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.4": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.5": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "14.1": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/ouvidoria",
+   "frase": "ouvidoria camara municipal"
+  },
+  "14.2": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/ouvidoria",
+   "frase": "ouvidoria camara municipal"
+  },
+  "14.3": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/carta-de-servicos",
+   "frase": "carta de servicos camara municipal"
+  },
+  "15.2": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/leis/lgpd-2013-lei-geral-de-protecao-de-dados#parent-fieldname-text-c1c0cef8ca174b06abe8ca308b251b6a",
+   "frase": "lei geral de protecao de dados lgpd"
+  },
+  "15.3": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/icKGcMCdT0ybkCi360Rm6w==/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "15.6": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/pesquisa-de-satisfacao-1",
+   "frase": "pesquisa de satisfacao"
+  },
+  "20.1": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/institucional/mesa-diretora",
+   "frase": "vereadores"
+  },
+  "20.2": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/leis/leis-sancionadas",
+   "frase": "leis sancionadas"
+  },
+  "20.3": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/leis",
+   "frase": "leis"
+  },
+  "20.6": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/institucional/clipping",
+   "frase": "atas"
+  },
+  "20.8": {
+   "url": "https://www.cruzeirodosul.ac.leg.br/institucional/funcao-e-definicao/decretos-legislativos-2022/decreto-no-40-de-2022/view",
+   "frase": "decreto no 40 de 2022 camara municipal"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura da camara camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura da camara camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura da camara camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura da camara camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura da camara camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "sobre a camara camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "decretos legislativos",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "recusados"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "transferencias financeiras recebidas",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "6 2 servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "6 2 servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiario camara municipal",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiario camara municipal",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "receitas orcamentarias diarias",
+   "recusados"
+  ],
+  [
+   "7.2",
+   "resolucao no 028 de 2024 diarias camara municipal",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "resolucao no 028 de 2024 diarias camara municipal",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "leis sancionadas",
+   "recusados"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "recusados"
+  ],
+  [
+   "11.1",
+   "prestacao de contas",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "prestacao de contas",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao camara municipal",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao camara municipal",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao camara municipal",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "resolucoes 2022 camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria camara municipal",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria camara municipal",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria camara municipal",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria camara municipal",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos camara municipal",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos camara municipal",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd lei geral de protecao de dados",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade camara municipal",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "lei geral de protecao de dados lgpd",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "estrutura da camara camara municipal",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "sobre a camara camara municipal",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "leis sancionadas",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "leis",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "leis",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "atas 2026",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "atas",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "decreto no 40 de 2022 camara municipal",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "decreto no 40 de 2022 camara municipal",
+   "aceitos"
+  ]
+ ],
+ "residuo": -1.06,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 00:47:09"
+}

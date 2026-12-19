@@ -1,0 +1,814 @@
+{
+ "orgao": "bom-sucesso-pr_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.bomsucesso.pr.gov.br/",
+   "frase": "prefeitura municipal de bom sucesso"
+  },
+  "1.2": {
+   "url": "https://www.bomsucesso.pr.gov.br/transparencia",
+   "frase": "prefeitura municipal de bom sucesso pr"
+  },
+  "1.3": {
+   "url": "https://www.bomsucesso.pr.gov.br/",
+   "frase": "prefeitura municipal de bom sucesso"
+  },
+  "1.4": {
+   "url": "https://www.bomsucesso.pr.gov.br/",
+   "frase": "prefeitura municipal de bom sucesso"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/398802",
+   "frase": "competencias e atribuicoes"
+  },
+  "2.3": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.4": {
+   "url": "https://www.bomsucesso.pr.gov.br/contato",
+   "frase": "ouvidoria"
+  },
+  "2.5": {
+   "url": "https://www.bomsucesso.pr.gov.br/horario-saude#grade",
+   "frase": "hospital municipal dr kuriqui caname"
+  },
+  "2.6": {
+   "url": "https://www.bomsucesso.pr.gov.br/atos-normativos",
+   "frase": "atos normativos busca"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.bomsucesso.pr.gov.br/",
+   "frase": "prefeitura municipal de bom sucesso"
+  },
+  "2.9": {
+   "url": "https://www.bomsucesso.pr.gov.br/",
+   "frase": "prefeitura municipal de bom sucesso"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/agrupador/233759",
+   "frase": "receita prevista x realizada"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/agrupador/233759",
+   "frase": "receita prevista x realizada"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233730",
+   "frase": null
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233739",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233739",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233735",
+   "frase": "despesas por credor"
+  },
+  "5.2": {
+   "url": "https://www.bomsucesso.pr.gov.br/documentos/controladoria-interna/rreo/2026/5-bimestre/RREO%20-%20Anexo%2013%20-%20Demonstrativo%20das%20Parcerias%20P%C3%BAblico-Privadas.pdf",
+   "frase": "anexo 13 demonstrativo das parcerias publico privadaspdf"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/268251",
+   "frase": "quadro funcional / pessoal"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/268248",
+   "frase": "relacao dos servidores e suas remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233721",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/354124",
+   "frase": "relacao de estagiarios"
+  },
+  "6.5": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/354125",
+   "frase": "relacao de servidores municipais terceirizados"
+  },
+  "6.6": {
+   "url": "https://www.bomsucesso.pr.gov.br/concursos",
+   "frase": "concursos e empregos publicos"
+  },
+  "6.7": {
+   "url": "https://www.bomsucesso.pr.gov.br/concursos",
+   "frase": "concursos e empregos publicos"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233763",
+   "frase": "receitas orcamentarias diarias"
+  },
+  "7.2": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consultas/74119",
+   "frase": null
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233754",
+   "frase": "processos licitatorios abertos/em andamento"
+  },
+  "8.2": {
+   "url": "https://www.bomsucesso.pr.gov.br/cultura",
+   "frase": "secretaria de cultura editais e acoes culturais"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233754",
+   "frase": "processos licitatorios abertos/em andamento"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233729",
+   "frase": "dispensa de licitacao"
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233726",
+   "frase": "atas de registro de precos"
+  },
+  "8.6": {
+   "url": "https://www.bomsucesso.pr.gov.br/plano-de-contratacao-anual",
+   "frase": "plano de contratacao anual"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233779",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233779",
+   "frase": null
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/agrupador/233724",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/agrupador/233748",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "10.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233745",
+   "frase": null
+  },
+  "10.2": {
+   "url": "https://www.bomsucesso.pr.gov.br/obras-e-aquisicoes",
+   "frase": "obras e aquisicoes"
+  },
+  "10.3": {
+   "url": "https://www.bomsucesso.pr.gov.br/obras-e-aquisicoes",
+   "frase": "obras e aquisicoes"
+  },
+  "10.4": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/233745",
+   "frase": null
+  },
+  "11.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/363467",
+   "frase": null
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/359299",
+   "frase": null
+  },
+  "11.3": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/354720",
+   "frase": null
+  },
+  "11.4": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/363452",
+   "frase": null
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/365611",
+   "frase": null
+  },
+  "11.6": {
+   "url": "https://www.bomsucesso.pr.gov.br/controladoria-interna",
+   "frase": "controladoria interna auditoria instrucoes normativas e rreo"
+  },
+  "11.7": {
+   "url": "https://www.bomsucesso.pr.gov.br/documentos/controladoria-interna/PLANEJAMENTO%20ESTRATEGICO.pdf",
+   "frase": "planejamento estrategicopdf"
+  },
+  "11.8": {
+   "url": "https://www.bomsucesso.pr.gov.br/documentos/saude/plano-plurianual/PPA%202026-2029.pdf",
+   "frase": "lei no 1777/2025 plano plurianual ppa 2026 2029pdf"
+  },
+  "11.9": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/312936",
+   "frase": "lei de diretrizes orcamentarias ldo"
+  },
+  "11.10": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/312934",
+   "frase": "lei orcamentaria anual"
+  },
+  "12.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/acesso-informacao",
+   "frase": "e sic acesso a informacao"
+  },
+  "12.2": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/acesso-informacao",
+   "frase": "e sic acesso a informacao"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/acesso-informacao",
+   "frase": "e sic acesso a informacao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": null
+  },
+  "12.8": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/354392",
+   "frase": null
+  },
+  "13.1": {
+   "url": "https://www.bomsucesso.pr.gov.br/",
+   "frase": "prefeitura municipal de bom sucesso"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consultas/74116",
+   "frase": "servidores cedidos"
+  },
+  "13.3": {
+   "url": "https://www.bomsucesso.pr.gov.br/",
+   "frase": "prefeitura municipal de bom sucesso"
+  },
+  "13.4": {
+   "url": "https://www.bomsucesso.pr.gov.br/",
+   "frase": "prefeitura municipal de bom sucesso"
+  },
+  "13.5": {
+   "url": "https://www.bomsucesso.pr.gov.br/",
+   "frase": "prefeitura municipal de bom sucesso"
+  },
+  "14.1": {
+   "url": "https://www.bomsucesso.pr.gov.br/contato",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.bomsucesso.pr.gov.br/contato",
+   "frase": "ouvidoria"
+  },
+  "15.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/acesso-informacao",
+   "frase": "e sic acesso a informacao"
+  },
+  "15.2": {
+   "url": "https://www.bomsucesso.pr.gov.br/privacidade",
+   "frase": "politica de privacidade"
+  },
+  "15.3": {
+   "url": "https://www.bomsucesso.pr.gov.br/estrutura-do-site#secao-4",
+   "frase": "servicos ao cidadao"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/dados-abertos",
+   "frase": "dados abertos"
+  },
+  "15.6": {
+   "url": "https://www.bomsucesso.pr.gov.br/pesquisa-de-satisfacao",
+   "frase": "pesquisa de satisfacao"
+  },
+  "16.1": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/354623",
+   "frase": "beneficiarios das desoneracoes tributarias"
+  },
+  "16.2": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/354621",
+   "frase": "renuncia fiscal prevista e realizada"
+  },
+  "16.3": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/354623",
+   "frase": "beneficiarios das desoneracoes tributarias"
+  },
+  "18.1": {
+   "url": "https://www.bomsucesso.pr.gov.br/documentos/saude/plano-municipal-de-saude/PMS%202026-2029.pdf",
+   "frase": "plano municipal de saude pms 2026 2029pdf"
+  },
+  "18.4": {
+   "url": "https://www.bomsucesso.pr.gov.br/saude",
+   "frase": "secretaria de saude planos rag remume e conselho"
+  },
+  "19.3": {
+   "url": "https://transparencia.betha.cloud/#/u90SUFv7fiWL8U5oa7h2YQ==/consulta/314236",
+   "frase": "fundeb"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "prefeitura municipal de bom sucesso",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "prefeitura municipal de bom sucesso",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "prefeitura municipal de bom sucesso pr",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "prefeitura municipal de bom sucesso pr",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura municipal de bom sucesso",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "prefeitura municipal de bom sucesso",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura municipal de bom sucesso pr",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "prefeitura municipal de bom sucesso",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "competencias e atribuicoes",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "estrutura organizacional",
+   "recusados"
+  ],
+  [
+   "2.4",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "prefeitura municipal de bom sucesso pr",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "hospital municipal dr kuriqui caname",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "atos normativos busca",
+   "recusados"
+  ],
+  [
+   "2.7",
+   "prefeitura municipal de bom sucesso pr",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "prefeitura municipal de bom sucesso pr",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "prefeitura municipal de bom sucesso",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura municipal de bom sucesso pr",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "prefeitura municipal de bom sucesso",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receitas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita prevista x realizada",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "anexo 13 demonstrativo das parcerias publico privadaspdf",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "quadro funcional / pessoal",
+   "aceitos"
+  ],
+  [
+   "6.1",
+   "quadro funcional / pessoal",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "relacao dos servidores e suas remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "relacao dos servidores e suas remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "relacao de estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "relacao de estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "relacao de servidores municipais terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "relacao de servidores municipais terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "concursos e empregos publicos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concursos e empregos publicos",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "receitas orcamentarias diarias",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios abertos/em andamento",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "secretaria de cultura editais e acoes culturais",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios abertos/em andamento",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "licitacoes",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacao anual",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "plano de contratacao anual",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos pagos",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "obras e aquisicoes",
+   "recusados"
+  ],
+  [
+   "10.3",
+   "obras e aquisicoes",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "controladoria interna auditoria instrucoes normativas e rreo",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "planejamento estrategicopdf",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "lei no 1777/2025 plano plurianual ppa 2026 2029pdf",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "lei de diretrizes orcamentarias ldo",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "lei de diretrizes orcamentarias ldo",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "lei orcamentaria anual",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "lei orcamentaria anual",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "prefeitura municipal de bom sucesso pr",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "prefeitura municipal de bom sucesso",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "servidores cedidos",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "prefeitura municipal de bom sucesso",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "prefeitura municipal de bom sucesso pr",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "prefeitura municipal de bom sucesso",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "prefeitura municipal de bom sucesso",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "e sic acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade",
+   "recusados"
+  ],
+  [
+   "15.3",
+   "servicos ao cidadao",
+   "recusados"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa de satisfacao",
+   "aceitos"
+  ],
+  [
+   "16.1",
+   "desoneracoes tributarias concedidas",
+   "aceitos"
+  ],
+  [
+   "16.1",
+   "beneficiarios das desoneracoes tributarias",
+   "aceitos"
+  ],
+  [
+   "16.3",
+   "beneficiarios das desoneracoes tributarias",
+   "aceitos"
+  ],
+  [
+   "16.3",
+   "beneficiarios das desoneracoes tributarias",
+   "aceitos"
+  ],
+  [
+   "18.1",
+   "plano municipal de saude pms 2026 2029pdf",
+   "recusados"
+  ],
+  [
+   "18.4",
+   "secretaria de saude planos rag remume e conselho",
+   "aceitos"
+  ],
+  [
+   "19.3",
+   "fundeb",
+   "recusados"
+  ]
+ ],
+ "residuo": -0.24,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 05:28:24"
+}

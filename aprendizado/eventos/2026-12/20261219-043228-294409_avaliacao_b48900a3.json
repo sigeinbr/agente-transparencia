@@ -1,0 +1,553 @@
+{
+ "orgao": "alterosa-mg_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.cmalterosa.mg.gov.br/",
+   "frase": "camara municipal de alterosa mg"
+  },
+  "1.2": {
+   "url": "https://www.cmalterosa.mg.gov.br/transparencia/portal-da-transparencia-publica",
+   "frase": "publica"
+  },
+  "1.3": {
+   "url": "https://www.cmalterosa.mg.gov.br/",
+   "frase": "camara municipal de alterosa mg"
+  },
+  "1.4": {
+   "url": "https://www.cmalterosa.mg.gov.br/",
+   "frase": "camara municipal de alterosa mg"
+  },
+  "2.1": {
+   "url": "https://www.cmalterosa.mg.gov.br/transparencia/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://www.cmalterosa.mg.gov.br/transparencia/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://www.cmalterosa.mg.gov.br/vereadores",
+   "frase": "vereadores"
+  },
+  "2.4": {
+   "url": "https://www.cmalterosa.mg.gov.br/contato",
+   "frase": "contato 5"
+  },
+  "2.5": {
+   "url": "https://www.cmalterosa.mg.gov.br/fale-com-a-camara/horario-de-atendimento",
+   "frase": "horario de atendimento"
+  },
+  "2.6": {
+   "url": "https://www.cmalterosa.mg.gov.br/legislacao",
+   "frase": "legislacao"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.cmalterosa.mg.gov.br/",
+   "frase": "camara municipal de alterosa mg"
+  },
+  "3.1": {
+   "url": "https://www.cmalterosa.mg.gov.br/transparencia/contas-publicas/demonstrativo-de-receitas-e-despesas",
+   "frase": "demonstrativo de receitas e despesas"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/71414",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/71414",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/71412",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://www.cmalterosa.mg.gov.br/licitacoes/andamento/convenios#secao-1",
+   "frase": "modalidade convenios"
+  },
+  "5.2": {
+   "url": "https://www.cmalterosa.mg.gov.br/licitacoes/andamento/convenios#secao-1",
+   "frase": "modalidade convenios"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/85673",
+   "frase": "servidores publicos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/85671",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.6": {
+   "url": "https://www.cmalterosa.mg.gov.br/transparencia/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/71418",
+   "frase": "despesas de diarias e viagens"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/71160",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/71191",
+   "frase": null
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/71160",
+   "frase": "processos licitatorios finalizados"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/240740",
+   "frase": "dispensa de licitacao"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/71214",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://www.cmalterosa.mg.gov.br/transparencia/contas-publicas/contratos-e-aditivos-",
+   "frase": "contratos e aditivos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/consulta/71523",
+   "frase": "execucao detalhada de despesas"
+  },
+  "11.1": {
+   "url": "https://www.cmalterosa.mg.gov.br/transparencia/contas-publicas/balancos-orcamentarios",
+   "frase": "balancos orcamentarios"
+  },
+  "11.2": {
+   "url": "https://www.cmalterosa.mg.gov.br/transparencia/contas-publicas/relatorio-de-gestao-fiscal--semestral--",
+   "frase": "relatorio de gestao fiscal semestral"
+  },
+  "11.5": {
+   "url": "https://www.cmalterosa.mg.gov.br/transparencia/contas-publicas/relatorio-de-gestao-fiscal--semestral--",
+   "frase": "relatorio de gestao fiscal semestral"
+  },
+  "12.1": {
+   "url": "https://www.cmalterosa.mg.gov.br/transparencia/sic-servico-de-informacao-ao-cidadao",
+   "frase": "servico de informacao ao cidadao sic"
+  },
+  "12.2": {
+   "url": "https://www.cmalterosa.mg.gov.br/transparencia/sic-servico-de-informacao-ao-cidadao",
+   "frase": "servico de informacao ao cidadao sic"
+  },
+  "12.3": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/acesso-informacao",
+   "frase": "acesso a informacao"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://www.cmalterosa.mg.gov.br/",
+   "frase": "camara municipal de alterosa mg"
+  },
+  "13.2": {
+   "url": "https://www.cmalterosa.mg.gov.br/mapa-do-site",
+   "frase": "mapa do site 3"
+  },
+  "13.4": {
+   "url": "https://www.cmalterosa.mg.gov.br/",
+   "frase": "camara municipal de alterosa mg"
+  },
+  "13.5": {
+   "url": "https://www.cmalterosa.mg.gov.br/",
+   "frase": "camara municipal de alterosa mg"
+  },
+  "14.1": {
+   "url": "http://www.cmalterosa.mg.gov.br/fale-com-a-camara",
+   "frase": "contatos art 8o 1o i"
+  },
+  "14.2": {
+   "url": "https://www.cmalterosa.mg.gov.br/contato",
+   "frase": "contato 5"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/oYAOGgbzGPOjzSlXo6AVBw==/lgpd",
+   "frase": "lgpd e governo digital"
+  },
+  "20.1": {
+   "url": "https://www.cmalterosa.mg.gov.br/vereadores",
+   "frase": "vereadores"
+  },
+  "20.2": {
+   "url": "https://www.cmalterosa.mg.gov.br/legislacao",
+   "frase": "legislacao"
+  },
+  "20.3": {
+   "url": "https://www.cmalterosa.mg.gov.br/legislacao/proposicoes",
+   "frase": "proposicoes"
+  },
+  "20.9": {
+   "url": "https://www.facebook.com/p/C%C3%A2mara-Municipal-de-Alterosa-61566838959636/",
+   "frase": null
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara municipal de alterosa mg",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara municipal de alterosa mg",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "publica",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "publica",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de alterosa mg",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de alterosa mg",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de alterosa mg",
+   "recusados"
+  ],
+  [
+   "2.1",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "recusados"
+  ],
+  [
+   "2.3",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contatos art 8o 1o i",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato 5",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "horario de atendimento",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "horario de atendimento",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "recusados"
+  ],
+  [
+   "2.8",
+   "camara municipal de alterosa mg",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "camara municipal de alterosa",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "demonstrativo de receitas e despesas",
+   "recusados"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "relatorios diversos / contas publicas",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "compras e licitacoes ate 2022",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.1",
+   "modalidade convenios",
+   "recusados"
+  ],
+  [
+   "5.2",
+   "modalidade convenios",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "estrutura organizacional",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "processos licitatorios finalizados",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos e aditivos",
+   "recusados"
+  ],
+  [
+   "9.4",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "relatorios diversos / contas publicas",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "balancos orcamentarios",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "relatorio de gestao fiscal semestral",
+   "recusados"
+  ],
+  [
+   "11.5",
+   "relatorio de gestao fiscal semestral",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorio de gestao fiscal semestral",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "servico de informacao ao cidadao sic",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "servico de informacao ao cidadao sic",
+   "recusados"
+  ],
+  [
+   "12.3",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de alterosa mg",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de alterosa mg",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "compras e licitacoes ate 2022",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "mapa do site 3",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de alterosa mg",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de alterosa mg",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de alterosa mg",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site 3",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara municipal de alterosa mg",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "contatos art 8o 1o i",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "contatos art 8o 1o i",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "contato 5",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "contato 5",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "lgpd e governo digital",
+   "recusados"
+  ],
+  [
+   "20.1",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "vereadores",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "proposicoes",
+   "aceitos"
+  ]
+ ],
+ "residuo": -3.49,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 04:32:28"
+}

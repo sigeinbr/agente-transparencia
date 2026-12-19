@@ -1,0 +1,534 @@
+{
+ "orgao": "monte-castelo-sc_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.montecastelo.sc.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "1.2": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia/licitacoes",
+   "frase": "portal de transparencia"
+  },
+  "1.3": {
+   "url": "https://www.montecastelo.sc.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "1.4": {
+   "url": "https://www.montecastelo.sc.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/estrutura-organizacional",
+   "frase": "estrutura organizacional"
+  },
+  "2.3": {
+   "url": "https://www.montecastelo.sc.leg.br/faq#parent-fieldname-text-56314642a31e4e3daf62f4fe662e5ce4",
+   "frase": "perguntas frequentes"
+  },
+  "2.4": {
+   "url": "https://www.montecastelo.sc.leg.br/faq#parent-fieldname-text-56314642a31e4e3daf62f4fe662e5ce4",
+   "frase": "perguntas frequentes"
+  },
+  "2.5": {
+   "url": "https://www.montecastelo.sc.leg.br/faq#parent-fieldname-text-56314642a31e4e3daf62f4fe662e5ce4",
+   "frase": "perguntas frequentes"
+  },
+  "2.6": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia/atos-administrativos/portarias",
+   "frase": "portarias"
+  },
+  "2.7": {
+   "url": "https://www.montecastelo.sc.leg.br/faq#parent-fieldname-text-56314642a31e4e3daf62f4fe662e5ce4",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.montecastelo.sc.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/343210",
+   "frase": "transferencias financeiras recebidas receitas publicas"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46458",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46458",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46459",
+   "frase": "despesas por credor"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46433",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46433",
+   "frase": "servidores e remuneracoes"
+  },
+  "6.3": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46471",
+   "frase": "cargos e vencimentos padrao remuneratorio"
+  },
+  "6.6": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia/recursos-humanos",
+   "frase": "recursos humanos"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46456",
+   "frase": "despesas de diarias e viagens"
+  },
+  "8.1": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia/licitacoes-e-contratos/processos-licitatorios",
+   "frase": "processos licitatorios"
+  },
+  "8.2": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia/atos-administrativos/editais-de-convocacao",
+   "frase": "editais de convocacao"
+  },
+  "8.3": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia/licitacoes-e-contratos",
+   "frase": "licitacoes e contratos"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46447",
+   "frase": "dispensa de licitacao"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46468",
+   "frase": null
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46468",
+   "frase": null
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46468",
+   "frase": null
+  },
+  "11.1": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia/controle-e-fiscalizacao-do-executivo/prestacao-de-contas-do-prefeito-exercicio-2019",
+   "frase": "prestacao de contas do prefeito exercicio 2019"
+  },
+  "11.3": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia/controle-e-fiscalizacao-do-executivo",
+   "frase": "controle e fiscalizacao do executivo"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/PlRecB5kppbmXRPN7fZJIg==/consulta/46434",
+   "frase": "relatorios da lei de responsabilidade fiscal"
+  },
+  "12.1": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia#parent-fieldname-text-f92b934e433146c1b349b1402ccec7b8",
+   "frase": "orcamento e financas"
+  },
+  "12.2": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia#parent-fieldname-text-f92b934e433146c1b349b1402ccec7b8",
+   "frase": "orcamento e financas"
+  },
+  "12.3": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia#parent-fieldname-text-f92b934e433146c1b349b1402ccec7b8",
+   "frase": "orcamento e financas"
+  },
+  "12.7": {
+   "url": "https://sapl.montecastelo.sc.leg.br/sistema/relatorios/estatisticas-acesso",
+   "frase": "estatisticas de acesso de normas"
+  },
+  "13.1": {
+   "url": "https://www.montecastelo.sc.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.2": {
+   "url": "https://www.montecastelo.sc.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.3": {
+   "url": "https://www.montecastelo.sc.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.4": {
+   "url": "https://www.montecastelo.sc.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "13.5": {
+   "url": "https://www.montecastelo.sc.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "14.1": {
+   "url": "https://www.montecastelo.sc.leg.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.montecastelo.sc.leg.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "15.4": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia#parent-fieldname-text-f92b934e433146c1b349b1402ccec7b8",
+   "frase": "orcamento e financas"
+  },
+  "20.1": {
+   "url": "https://www.montecastelo.sc.leg.br/faq#parent-fieldname-text-56314642a31e4e3daf62f4fe662e5ce4",
+   "frase": "perguntas frequentes"
+  },
+  "20.2": {
+   "url": "https://www.montecastelo.sc.leg.br/leis",
+   "frase": "leis"
+  },
+  "20.3": {
+   "url": "https://sapl.montecastelo.sc.leg.br/sistema/relatorios/materia-por-tramitacao",
+   "frase": "materias em tramitacao"
+  },
+  "20.4": {
+   "url": "https://www.montecastelo.sc.leg.br/processo-legislativo/pautas",
+   "frase": "pautas"
+  },
+  "20.5": {
+   "url": "https://www.montecastelo.sc.leg.br/",
+   "frase": "pagina inicial camara municipal"
+  },
+  "20.6": {
+   "url": "https://sapl.montecastelo.sc.leg.br/sistema/relatorios/atas",
+   "frase": "atas"
+  },
+  "20.7": {
+   "url": "https://sapl.montecastelo.sc.leg.br/sessao/8/resumo",
+   "frase": "votacoes nominais"
+  },
+  "20.8": {
+   "url": "https://www.montecastelo.sc.leg.br/transparencia/controle-e-fiscalizacao-do-executivo/prestacao-de-contas-do-prefeito-exercicio-2019",
+   "frase": "prestacao de contas do prefeito exercicio 2019"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "https //transparencia betha cloud/ /plrecb5kppbmxrpn7fzjig",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "portal de transparencia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "portal de transparencia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "recusados"
+  ],
+  [
+   "2.2",
+   "estrutura organizacional",
+   "recusados"
+  ],
+  [
+   "2.3",
+   "mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "materias legislativas",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "portarias",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "https //transparencia betha cloud/ /plrecb5kppbmxrpn7fzjig",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "transferencias financeiras recebidas receitas publicas",
+   "recusados"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "recusados"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "recusados"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "servidores e remuneracoes",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "cargos e vencimentos padrao remuneratorio",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "recursos humanos",
+   "recusados"
+  ],
+  [
+   "8.1",
+   "processos licitatorios",
+   "recusados"
+  ],
+  [
+   "8.2",
+   "editais de convocacao",
+   "recusados"
+  ],
+  [
+   "8.3",
+   "licitacoes e contratos",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "inexigibilidade de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "prestacao de contas do prefeito exercicio 2019",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "controle e fiscalizacao do executivo",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "controle e fiscalizacao do executivo",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios da lei de responsabilidade fiscal",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "orcamento e financas",
+   "recusados"
+  ],
+  [
+   "12.2",
+   "orcamento e financas",
+   "recusados"
+  ],
+  [
+   "12.3",
+   "orcamento e financas",
+   "recusados"
+  ],
+  [
+   "12.7",
+   "estatisticas de acesso de normas",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "pagina inicial camara municipal",
+   "recusados"
+  ],
+  [
+   "13.2",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "pagina inicial camara municipal",
+   "recusados"
+  ],
+  [
+   "13.4",
+   "camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "pagina inicial camara municipal",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "recusados"
+  ],
+  [
+   "15.4",
+   "orcamento e financas",
+   "recusados"
+  ],
+  [
+   "20.1",
+   "perguntas frequentes",
+   "recusados"
+  ],
+  [
+   "20.2",
+   "leis",
+   "recusados"
+  ],
+  [
+   "20.3",
+   "materias em tramitacao",
+   "recusados"
+  ],
+  [
+   "20.4",
+   "pautas",
+   "recusados"
+  ],
+  [
+   "20.5",
+   "pagina inicial camara municipal",
+   "recusados"
+  ],
+  [
+   "20.6",
+   "atas",
+   "recusados"
+  ],
+  [
+   "20.7",
+   "votacoes nominais",
+   "recusados"
+  ],
+  [
+   "20.8",
+   "controle e fiscalizacao do executivo",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "prestacao de contas do prefeito exercicio 2019",
+   "aceitos"
+  ]
+ ],
+ "residuo": -32.95,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 01:43:28"
+}
