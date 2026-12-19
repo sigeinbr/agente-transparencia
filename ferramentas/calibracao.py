@@ -12,6 +12,10 @@
       relatorios/calibracao/resultado_<data>.html com o erro das notas e sugestões de ajuste.
       Os itens (atualidade etc.) são comparados na DATA DA RESPOSTA OFICIAL, para não contar como erro
       o que mudou no portal depois da avaliação do PNTP.
+  python ferramentas/calibracao.py recalibrar
+      Recalcula, com as regras de hoje, a diferença nota oficial − nota provável de cada órgão já avaliado por
+      completo (coletas salvas em relatorios/) e grava um evento de aprendizado com essas diferenças e a nota
+      técnica de cada órgão. É o que a faixa provável usa. Rodar depois de mudar regras ou o desconto do Tribunal.
 """
 import collections
 import csv
@@ -218,6 +222,36 @@ th,td{border-bottom:1px solid #ddd;padding:5px 9px;font-size:13px;text-align:lef
     return saida
 
 
+def recalibrar():
+    import aprendizado
+    import avaliacao
+    import oficial
+    arqs = sorted(glob.glob(os.path.join(PASTA_CAL, "*_completa.json"))) + sorted(glob.glob(os.path.join(RAIZ, "relatorios", "*.json")))
+    vistos, saida = set(), {}
+    for a in sorted(arqs, key=os.path.getmtime, reverse=True):  # a coleta mais recente de cada órgão
+        try:
+            d = json.load(open(a, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        col = d.get("coleta") if isinstance(d, dict) else None
+        if not col or not col.get("nos") or col.get("site_bloqueado"):
+            continue
+        chave = aprendizado.chave_orgao(col.get("cidade"), col.get("uf"), col.get("poder"))
+        if chave in vistos:
+            continue
+        vistos.add(chave)
+        of = oficial.buscar(col.get("cidade"), col.get("uf"), col.get("poder"))
+        if not of or of.get("indice") is None:
+            continue
+        data = (d.get("resultado") or {}).get("data")
+        r = avaliacao.avaliar(dict(col), datetime.date.fromisoformat(data) if data else datetime.date.today())
+        saida[chave] = {"diferenca": round(of["indice"] - r["indice_provavel"], 2), "tecnica": r["indice"]}
+        print("%-45s técnica %5.1f  provável sem faixa %5.1f  oficial %5.2f" % (chave, r["indice"], r["indice_provavel"], of["indice"]))
+    if saida:
+        aprendizado._gravar_evento("recalibracao", residuos=saida)
+    print("%d órgãos recalibrados." % len(saida))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "rodar":
@@ -226,5 +260,7 @@ if __name__ == "__main__":
         rodar(*(args[:2]), parte=parte)
     elif cmd == "analisar":
         analisar()
+    elif cmd == "recalibrar":
+        recalibrar()
     else:
         print(__doc__)

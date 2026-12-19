@@ -1,0 +1,1083 @@
+{
+ "orgao": "resende-rj_executivo",
+ "memoria": {
+  "1.1": {
+   "url": "https://resende.rj.gov.br/",
+   "frase": "home prefeitura de resende"
+  },
+  "1.2": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/index.asp",
+   "frase": "portal transparencia"
+  },
+  "1.3": {
+   "url": "https://resende.rj.gov.br/",
+   "frase": "home prefeitura de resende"
+  },
+  "1.4": {
+   "url": "https://resende.rj.gov.br/",
+   "frase": "home prefeitura de resende"
+  },
+  "2.1": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/estrutura-organizacional.asp",
+   "frase": "estrutura organizacional"
+  },
+  "2.2": {
+   "url": "https://resende.rj.gov.br/servicos/unidades-assistencia-social",
+   "frase": "unidades de assistencia social"
+  },
+  "2.3": {
+   "url": "https://resende.rj.gov.br/servicos/unidades-assistencia-social",
+   "frase": "unidades de assistencia social"
+  },
+  "2.4": {
+   "url": "https://resende.rj.gov.br/lei-geral-de-protecao-de-dados-contato",
+   "frase": "contato"
+  },
+  "2.5": {
+   "url": "https://resende.rj.gov.br/servicos/transporte-publico",
+   "frase": "horario de onibus"
+  },
+  "2.6": {
+   "url": "https://resende.rj.gov.br/lei-geral-de-protecao-de-dados-legislacao",
+   "frase": "legislacao"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://resende.rj.gov.br/",
+   "frase": "home prefeitura de resende"
+  },
+  "2.9": {
+   "url": "https://resende.rj.gov.br/",
+   "frase": "home prefeitura de resende"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/5520?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "receita prevista x arrecadada"
+  },
+  "3.2": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/5520?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "receita prevista x arrecadada"
+  },
+  "3.3": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/101678?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "divida ativa 2023 e 2024"
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/5518?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/5518?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/84684?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "despesas por credor"
+  },
+  "5.1": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/5519?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "5.2": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/5513?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "transferencias realizadas convenios"
+  },
+  "5.3": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/5519?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/5503?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "servidores publicos"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/5503?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "servidores publicos"
+  },
+  "6.3": {
+   "url": "https://resende.rj.gov.br/images/Lei-2630-2008-Enquadramento-dos-servidores-na-tabela-salarial.pdf",
+   "frase": null
+  },
+  "6.4": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/101683?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "estagiarios"
+  },
+  "6.5": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/terceirizados.asp",
+   "frase": "terceirizados"
+  },
+  "6.6": {
+   "url": "https://resende.rj.gov.br/recursos-humanos",
+   "frase": "recursos humanos"
+  },
+  "6.7": {
+   "url": "https://resende.rj.gov.br/conteudo/downloads/recursos-humanos/Concurso-Publico-Edital-003-2016-Atualizado-em-20.10.2022.pdf",
+   "frase": "convocados do concurso ate 20/10/2022 edital 003/2016"
+  },
+  "7.1": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/diarias-de-viagens.asp",
+   "frase": "diaria de viagens"
+  },
+  "7.2": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/conteudo/download/Valores-Diarias.pdf",
+   "frase": "valores de diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/11420?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "licitacoes agendadas"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/11420?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "licitacoes agendadas"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/11420?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "licitacoes agendadas"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/38357?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": null
+  },
+  "8.5": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/102201?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "atas de registro de preco"
+  },
+  "8.6": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/plano-de-contratacoes-anual.asp",
+   "frase": "planos de compras e contratacoes anual pcas"
+  },
+  "8.7": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/105331?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "fornecedores sancionados"
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/11420?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "licitacoes agendadas"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/11420?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "licitacoes agendadas"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/105348?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "fiscal de contrato"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/74857?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "ordem cronologica"
+  },
+  "10.1": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/demonstrativo_obras.asp",
+   "frase": "quadro demonstrativo de obras/situacao"
+  },
+  "10.2": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/demonstrativo_obras.asp",
+   "frase": "quadro demonstrativo de obras/situacao"
+  },
+  "10.3": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/demonstrativo_obras.asp",
+   "frase": "quadro demonstrativo de obras/situacao"
+  },
+  "10.4": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/demonstrativo_obras.asp",
+   "frase": "quadro demonstrativo de obras/situacao"
+  },
+  "11.1": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/responsabilidade_fiscal.asp",
+   "frase": "prestacao de contas/lrf"
+  },
+  "11.2": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/relatorio-prestacao-contas-anual.asp",
+   "frase": "prefeitura de resende"
+  },
+  "11.3": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/relatorio-prestacao-contas-anual.asp",
+   "frase": "prefeitura de resende"
+  },
+  "11.4": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/relatorio-prestacao-contas-anual.asp",
+   "frase": "prefeitura de resende"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/18706?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "relatorios de gestao fiscal"
+  },
+  "11.6": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/18705?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "relatorios resumidos da execucao orcamentaria"
+  },
+  "11.7": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/planejamento-estrategico.asp",
+   "frase": "planejamento estrategico"
+  },
+  "11.8": {
+   "url": "https://resende.rj.gov.br/conteudo/downloads/LEI%203.073,%20DE%2030%20DE%20DEZEMBRO%20DE%202013.pdf",
+   "frase": null
+  },
+  "11.9": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/ldo-2009-a-2017.asp",
+   "frase": "2009 a 2017"
+  },
+  "11.10": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/loa-2009-a-2017.asp",
+   "frase": "2009 a 2017"
+  },
+  "12.1": {
+   "url": "https://resende.rj.gov.br/conteudo/downloads/Estatistica-de-Atendimentos-Ouvidoria-SIC-Fisico-e-e-SIC-2021.xlsx",
+   "frase": "estatistica de atendimentos 2021 xlsx tamanho 235 kb"
+  },
+  "12.2": {
+   "url": "https://resende.rj.gov.br/conteudo/downloads/Estatistica-de-Atendimentos-Ouvidoria-SIC-Fisico-e-e-SIC-2021.xlsx",
+   "frase": "estatistica de atendimentos 2021 xlsx tamanho 235 kb"
+  },
+  "12.3": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/index.asp",
+   "frase": "portal transparencia"
+  },
+  "12.5": {
+   "url": "https://resende.rj.gov.br/images/DecretoMunicipaln6173de2012_LeideAcessoaInformacoes.pdf",
+   "frase": null
+  },
+  "12.7": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/estatisticas-de-pedidos-de-informacao.asp",
+   "frase": "estatisticas de pedidos de informacao"
+  },
+  "12.8": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/acesso-informacao",
+   "frase": null
+  },
+  "12.9": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/acesso-informacao",
+   "frase": null
+  },
+  "13.1": {
+   "url": "https://resende.rj.gov.br/",
+   "frase": "home prefeitura de resende"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/consulta/11420?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "licitacoes agendadas"
+  },
+  "13.3": {
+   "url": "https://resende.rj.gov.br/",
+   "frase": "home prefeitura de resende"
+  },
+  "13.4": {
+   "url": "https://resende.rj.gov.br/",
+   "frase": "home prefeitura de resende"
+  },
+  "13.5": {
+   "url": "https://resende.rj.gov.br/",
+   "frase": "home prefeitura de resende"
+  },
+  "14.1": {
+   "url": "https://resende.rj.gov.br/ouvidoria/principal",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://resende.rj.gov.br/ouvidoria/principal",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://resende.rj.gov.br/servicos",
+   "frase": "carta de servicos"
+  },
+  "15.1": {
+   "url": "https://resende.rj.gov.br/lei-geral-de-protecao-de-dados",
+   "frase": "lgpd"
+  },
+  "15.2": {
+   "url": "https://resende.rj.gov.br/conteudo/downloads/lgpd/POLITICA_DE_PRIVACIDADE_E_PROTECAO_DE_DADOS_PESSOAIS..pdf",
+   "frase": "politica de privacidade"
+  },
+  "15.3": {
+   "url": "https://resende.rj.gov.br/",
+   "frase": "home prefeitura de resende"
+  },
+  "15.4": {
+   "url": "https://transparencia.betha.cloud/#/mLjqO7Hq0-hN_1MV2wA28A==/dados-abertos?esconderCabecalho=S&esconderMenu=S&esconderRodape=S",
+   "frase": "dados abertos"
+  },
+  "15.6": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/conteudo/download/pesquisa-satisfacao/Relatorio_Pesquisa_de_Satisfacao_PGEM_2025.pdf",
+   "frase": "relatorio resultado pesquisa de satisfacao pgem 2025"
+  },
+  "16.1": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/renuncias-de-receitas.asp",
+   "frase": "renuncias de receitas"
+  },
+  "16.2": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/conteudo/download/renuncias-de-receitas/DESONERACAO_ISSQN_REN%C3%9ANCIAS_CTM_(1).doc",
+   "frase": "desoneracao issqn renuncias ctm"
+  },
+  "16.3": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/conteudo/download/renuncias-de-receitas/DESONERACAO_ISSQN_REN%C3%9ANCIAS_CTM_(1).doc",
+   "frase": "desoneracao issqn renuncias ctm"
+  },
+  "16.4": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/index.asp",
+   "frase": "portal transparencia"
+  },
+  "17.1": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/emendas-parlamentares.asp",
+   "frase": "emendas parlamentares"
+  },
+  "17.2": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/emendas-parlamentares.asp",
+   "frase": "emendas parlamentares"
+  },
+  "17.3": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/conteudo/download/Emendas_Parlamentares_-_Portal_de_Transpar%C3%AAncia_Atualizada.xls",
+   "frase": "emendas parlamentares"
+  },
+  "18.1": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/saude.asp",
+   "frase": "saude"
+  },
+  "18.2": {
+   "url": "https://resende.rj.gov.br/servicos/unidades-de-saude",
+   "frase": "unidades de saude"
+  },
+  "18.3": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/conteudo/download/saude/Fila%20de%20Espera%20da%20Rede%20de%20Sa%C3%BAde%20-%20Centro%20de%20Regula%C3%A7%C3%A3o.pdf",
+   "frase": null
+  },
+  "18.4": {
+   "url": "https://resende.rj.gov.br/conteudo/downloads/central-de-abastecimento-farmaceutico/Medicamentos-do-Componente-B%C3%A1sico-e-Especializado-(REMUME-2024).pdf",
+   "frase": "medicamentos do componente basico e especializado remume 2024"
+  },
+  "18.6": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/conselho-municipal-de-saude-cms.asp",
+   "frase": "conselho municipal de saude"
+  },
+  "19.1": {
+   "url": "https://resende.rj.gov.br/images/Plano-Municipal-de-Educacao-2015-2025.pdf",
+   "frase": null
+  },
+  "19.2": {
+   "url": "https://educacao.resende.rj.gov.br/our-services/resolucao-de-matricula-de-creche/",
+   "frase": "fila de espera creche"
+  },
+  "19.3": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/conselho-municipal-de-acompanhamento-e-controle-social-do-FUNDEB.asp",
+   "frase": "conselho municipal de acompanhamento e controle social do fundeb"
+  },
+  "19.4": {
+   "url": "https://resende.rj.gov.br/blogtransparencia/page/conselho-municipal-de-assistencia-social.asp",
+   "frase": "conselho municipal de assistencia social"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "estrutura organizacional",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "orgaos e secretarias",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "unidades de assistencia social",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "orgaos e secretarias",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "unidades de assistencia social",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "orgaos e secretarias",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "contato",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "orgaos e secretarias",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "horario de onibus",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "consultas de decretos leis e portarias",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "legislacao",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x arrecadada",
+   "aceitos"
+  ],
+  [
+   "3.1",
+   "receita prevista x arrecadada",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita prevista x arrecadada",
+   "aceitos"
+  ],
+  [
+   "3.2",
+   "receita prevista x arrecadada",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "divida ativa",
+   "aceitos"
+  ],
+  [
+   "3.3",
+   "divida ativa 2023 e 2024",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "execucao de despesas",
+   "aceitos"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "aceitos"
+  ],
+  [
+   "5.2",
+   "transferencias realizadas convenios",
+   "recusados"
+  ],
+  [
+   "6.1",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.2",
+   "servidores publicos",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "6.4",
+   "estagiarios",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.5",
+   "terceirizados",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "recursos humanos",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "recursos humanos",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "convocados do concurso ate 20/10/2022 edital 003/2016",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "diaria de viagens",
+   "aceitos"
+  ],
+  [
+   "7.2",
+   "valores de diarias",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "licitacoes agendadas",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "licitacoes agendadas",
+   "aceitos"
+  ],
+  [
+   "8.3",
+   "licitacoes agendadas",
+   "aceitos"
+  ],
+  [
+   "8.5",
+   "atas de registro de preco",
+   "recusados"
+  ],
+  [
+   "8.6",
+   "planos de compras e contratacoes anual pcas",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "planos de compras e contratacoes anual pcas",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "fornecedores sancionados",
+   "aceitos"
+  ],
+  [
+   "8.7",
+   "fornecedores sancionados",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "licitacoes agendadas",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "licitacoes agendadas",
+   "recusados"
+  ],
+  [
+   "9.3",
+   "fiscal de contrato",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscal de contrato",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica",
+   "aceitos"
+  ],
+  [
+   "9.4",
+   "ordem cronologica",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "quadro demonstrativo de obras/situacao",
+   "aceitos"
+  ],
+  [
+   "10.1",
+   "quadro demonstrativo de obras/situacao",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "quadro demonstrativo de obras/situacao",
+   "aceitos"
+  ],
+  [
+   "10.2",
+   "quadro demonstrativo de obras/situacao",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "quadro demonstrativo de obras/situacao",
+   "aceitos"
+  ],
+  [
+   "10.3",
+   "quadro demonstrativo de obras/situacao",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "quadro demonstrativo de obras/situacao",
+   "aceitos"
+  ],
+  [
+   "10.4",
+   "quadro demonstrativo de obras/situacao",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "prestacao de contas/lrf",
+   "aceitos"
+  ],
+  [
+   "11.2",
+   "prefeitura de resende",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "11.4",
+   "prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios de gestao fiscal",
+   "aceitos"
+  ],
+  [
+   "11.5",
+   "relatorios de gestao fiscal",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "relatorios resumidos da execucao orcamentaria",
+   "aceitos"
+  ],
+  [
+   "11.6",
+   "relatorios resumidos da execucao orcamentaria",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "planejamento estrategico",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "planejamento estrategico",
+   "aceitos"
+  ],
+  [
+   "11.8",
+   "ppa/ldo/loa",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "ppa/ldo/loa",
+   "aceitos"
+  ],
+  [
+   "11.9",
+   "2009 a 2017",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "ppa/ldo/loa",
+   "aceitos"
+  ],
+  [
+   "11.10",
+   "2009 a 2017",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "12.1",
+   "estatistica de atendimentos 2021 xlsx tamanho 235 kb",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "estatistica de atendimentos 2021 xlsx tamanho 235 kb",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas de pedidos de informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas de pedidos de informacao",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "cadastro de empresa prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "licitacoes agendadas",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "carta de servicos",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "15.1",
+   "lgpd",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade",
+   "aceitos"
+  ],
+  [
+   "15.2",
+   "politica de privacidade",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "carta de servicos",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "home prefeitura de resende",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "pesquisa satisfacao",
+   "aceitos"
+  ],
+  [
+   "15.6",
+   "relatorio resultado pesquisa de satisfacao pgem 2025",
+   "aceitos"
+  ],
+  [
+   "16.1",
+   "renuncias de receitas",
+   "recusados"
+  ],
+  [
+   "16.2",
+   "desoneracao issqn renuncias ctm",
+   "aceitos"
+  ],
+  [
+   "16.3",
+   "desoneracao issqn renuncias ctm",
+   "recusados"
+  ],
+  [
+   "16.4",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "16.4",
+   "portal transparencia",
+   "aceitos"
+  ],
+  [
+   "17.3",
+   "emendas parlamentares",
+   "recusados"
+  ],
+  [
+   "18.1",
+   "saude",
+   "aceitos"
+  ],
+  [
+   "18.1",
+   "saude",
+   "aceitos"
+  ],
+  [
+   "18.2",
+   "unidades de saude",
+   "recusados"
+  ],
+  [
+   "18.4",
+   "medicamentos do componente basico e especializado remume 2024",
+   "aceitos"
+  ],
+  [
+   "18.6",
+   "conselho municipal de saude",
+   "recusados"
+  ],
+  [
+   "19.1",
+   "educacao",
+   "aceitos"
+  ],
+  [
+   "19.2",
+   "fila de espera creche",
+   "recusados"
+  ],
+  [
+   "19.3",
+   "conselho municipal de acompanhamento e controle social do fundeb",
+   "recusados"
+  ],
+  [
+   "19.4",
+   "conselho municipal de assistencia social",
+   "recusados"
+  ]
+ ],
+ "residuo": 7.45,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 10:14:50"
+}

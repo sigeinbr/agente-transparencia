@@ -1,0 +1,761 @@
+{
+ "orgao": "pinheiral-rj_camara",
+ "memoria": {
+  "1.1": {
+   "url": "https://www.pinheiral.rj.leg.br/",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "1.2": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==",
+   "frase": "pagina inicial banner 3"
+  },
+  "1.3": {
+   "url": "https://www.pinheiral.rj.leg.br/",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "1.4": {
+   "url": "https://www.pinheiral.rj.leg.br/",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "2.1": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/6391",
+   "frase": "remuneracoes"
+  },
+  "2.2": {
+   "url": "https://www.pinheiral.rj.leg.br/imprensa/destaques/Competencia-da-Mesa-Diretora/1/2026",
+   "frase": "competencia da mesa diretora"
+  },
+  "2.3": {
+   "url": "https://www.pinheiral.rj.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "2.4": {
+   "url": "https://www.pinheiral.rj.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "2.5": {
+   "url": "https://www.pinheiral.rj.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "2.6": {
+   "url": "https://www.pinheiral.rj.leg.br/proposicoes/Projetos-de-Decretos-Legislativos/2026",
+   "frase": "projetos de decretos legislativos"
+  },
+  "2.7": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/perguntas-frequentes",
+   "frase": "perguntas frequentes"
+  },
+  "2.8": {
+   "url": "https://www.pinheiral.rj.leg.br/",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "2.9": {
+   "url": "https://www.pinheiral.rj.leg.br/",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "3.1": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consultas/12509",
+   "frase": null
+  },
+  "4.1": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/368042",
+   "frase": "despesas orcamentarias"
+  },
+  "4.2": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/368042",
+   "frase": "despesas orcamentarias"
+  },
+  "4.3": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/368038",
+   "frase": "despesas por credor"
+  },
+  "6.1": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/6390",
+   "frase": "servidores"
+  },
+  "6.2": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/6390",
+   "frase": "servidores"
+  },
+  "6.3": {
+   "url": "https://www.pinheiral.rj.leg.br/imprensa/destaques/Classificacao-de-Cargos/1/2026/1038",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "6.6": {
+   "url": "https://www.pinheiral.rj.leg.br/imprensa/publicacoes/Concurso-Publico/1/0/1036",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "6.7": {
+   "url": "https://www.pinheiral.rj.leg.br/imprensa/publicacoes/Concurso-Publico/1/2026",
+   "frase": "concurso publico"
+  },
+  "7.1": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/6333",
+   "frase": "diarias"
+  },
+  "8.1": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/368055",
+   "frase": "processos licitatorios"
+  },
+  "8.2": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/368055",
+   "frase": "processos licitatorios"
+  },
+  "8.3": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/368055",
+   "frase": "processos licitatorios"
+  },
+  "8.4": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/368032",
+   "frase": "dispensa de licitacao"
+  },
+  "8.6": {
+   "url": "https://www.pinheiral.rj.leg.br/imprensa/noticias/0/1/2025/976",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "8.7": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consultas/12512",
+   "frase": null
+  },
+  "9.1": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/6436",
+   "frase": "contratos cmp"
+  },
+  "9.2": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/6436",
+   "frase": "contratos cmp"
+  },
+  "9.3": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/agrupador/368028",
+   "frase": "fiscais de contratos"
+  },
+  "9.4": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/agrupador/368050",
+   "frase": "ordem cronologica de empenhos a pagar"
+  },
+  "11.1": {
+   "url": "https://www.pinheiral.rj.leg.br/imprensa/transparencia/Prestacao-de-Contas/1/2026",
+   "frase": "prestacao de contas"
+  },
+  "11.2": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/111867",
+   "frase": null
+  },
+  "11.3": {
+   "url": "https://www.pinheiral.rj.leg.br/imprensa/transparencia/Prestacao-de-Contas/1/2026",
+   "frase": "prestacao de contas"
+  },
+  "11.5": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/consulta/6430",
+   "frase": null
+  },
+  "11.7": {
+   "url": "https://www.pinheiral.rj.leg.br/imprensa/transparencia/Plano-Estrategico/1/2026/1037",
+   "frase": "plano estrategico"
+  },
+  "12.1": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/acesso-informacao",
+   "frase": "pagina inicial banner 9"
+  },
+  "12.2": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/acesso-informacao",
+   "frase": "pagina inicial banner 9"
+  },
+  "12.3": {
+   "url": "https://www.pinheiral.rj.leg.br/proposicoes/pesquisa/0/1/0/4",
+   "frase": "lai lei de acesso a informacao"
+  },
+  "12.5": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/acesso-informacao",
+   "frase": "pagina inicial banner 9"
+  },
+  "12.7": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "12.9": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==/acesso-informacao/estatistica-acesso-informacao",
+   "frase": "estatisticas do acesso a informacao"
+  },
+  "13.1": {
+   "url": "https://www.pinheiral.rj.leg.br/",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "13.2": {
+   "url": "https://transparencia.betha.cloud/#/7p9Aw2b9zIo-wK_0t98GwA==",
+   "frase": "pagina inicial banner 3"
+  },
+  "13.3": {
+   "url": "https://www.pinheiral.rj.leg.br/",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "13.4": {
+   "url": "https://www.pinheiral.rj.leg.br/",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "13.5": {
+   "url": "https://www.pinheiral.rj.leg.br/",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "14.1": {
+   "url": "https://www.pinheiral.rj.leg.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.2": {
+   "url": "https://www.pinheiral.rj.leg.br/ouvidoria",
+   "frase": "ouvidoria"
+  },
+  "14.3": {
+   "url": "https://www.pinheiral.rj.leg.br/imprensa/atendimento/Carta-de-Servicos/1/2026/1034",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "15.2": {
+   "url": "https://www.softcam.com.br/politicadeprivacidade/camaras/RJ-PINHEIRAL.pdf",
+   "frase": null
+  },
+  "15.3": {
+   "url": "https://www.pinheiral.rj.leg.br/bancodeideias#ouv",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "15.4": {
+   "url": "https://www.pinheiral.rj.leg.br/dadosabertos",
+   "frase": "dados abertos"
+  },
+  "20.1": {
+   "url": "https://www.pinheiral.rj.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "20.2": {
+   "url": "https://www.pinheiral.rj.leg.br/proposicoes/Projetos-de-Leis-ordinarias/2026",
+   "frase": "projetos de leis ordinarias"
+  },
+  "20.3": {
+   "url": "https://www.pinheiral.rj.leg.br/proposicoes/Projetos-de-Leis-ordinarias/2026",
+   "frase": "projetos de leis ordinarias"
+  },
+  "20.4": {
+   "url": "https://www.pinheiral.rj.leg.br/pautas/sessao_ordinaria/2026",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "20.6": {
+   "url": "https://www.pinheiral.rj.leg.br/pautas/sessao_ordinaria/2026",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "20.7": {
+   "url": "https://www.pinheiral.rj.leg.br/proposicoes/Projetos-de-Leis-ordinarias/2026",
+   "frase": "projetos de leis ordinarias"
+  },
+  "20.8": {
+   "url": "https://www.pinheiral.rj.leg.br/imprensa/transparencia/Prestacao-de-Contas/1/2026/1057",
+   "frase": "camara municipal de pinheiral/rj"
+  },
+  "20.9": {
+   "url": "https://www.pinheiral.rj.leg.br/sitemap#submenu",
+   "frase": "institucional"
+  },
+  "20.11": {
+   "url": "https://www.pinheiral.rj.leg.br/camara/membros/show/5",
+   "frase": "camara municipal de pinheiral/rj"
+  }
+ },
+ "observacoes": [
+  [
+   "1.1",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "1.1",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "pagina inicial banner 3",
+   "aceitos"
+  ],
+  [
+   "1.2",
+   "pagina inicial banner 3",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "1.3",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "1.4",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "2.1",
+   "remuneracoes",
+   "recusados"
+  ],
+  [
+   "2.2",
+   "competencia da mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.2",
+   "competencia da mesa diretora",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "2.3",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "2.4",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "2.5",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "2.6",
+   "projetos de decretos legislativos",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.7",
+   "perguntas frequentes",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "2.8",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "2.9",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "execucao detalhada de despesas",
+   "aceitos"
+  ],
+  [
+   "4.1",
+   "despesas orcamentarias",
+   "aceitos"
+  ],
+  [
+   "4.2",
+   "despesas orcamentarias",
+   "recusados"
+  ],
+  [
+   "4.3",
+   "despesas por credor",
+   "recusados"
+  ],
+  [
+   "6.2",
+   "servidores",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "6.3",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "6.6",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "6.7",
+   "concurso publico",
+   "recusados"
+  ],
+  [
+   "7.1",
+   "despesas de diarias e viagens",
+   "aceitos"
+  ],
+  [
+   "7.1",
+   "diarias",
+   "aceitos"
+  ],
+  [
+   "8.1",
+   "processos licitatorios",
+   "aceitos"
+  ],
+  [
+   "8.2",
+   "processos licitatorios",
+   "recusados"
+  ],
+  [
+   "8.4",
+   "dispensa de licitacao",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "8.6",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "9.1",
+   "contratos cmp",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos cmp",
+   "aceitos"
+  ],
+  [
+   "9.2",
+   "contratos cmp",
+   "aceitos"
+  ],
+  [
+   "9.3",
+   "fiscais de contratos",
+   "recusados"
+  ],
+  [
+   "9.4",
+   "ordem cronologica de empenhos a pagar",
+   "aceitos"
+  ],
+  [
+   "11.1",
+   "prestacao de contas",
+   "recusados"
+  ],
+  [
+   "11.3",
+   "prestacao de contas",
+   "aceitos"
+  ],
+  [
+   "11.3",
+   "prestacao de contas",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "plano estrategico",
+   "aceitos"
+  ],
+  [
+   "11.7",
+   "plano estrategico",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "pagina inicial banner 9",
+   "aceitos"
+  ],
+  [
+   "12.2",
+   "pagina inicial banner 9",
+   "aceitos"
+  ],
+  [
+   "12.3",
+   "lai lei de acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "pagina inicial banner 9",
+   "aceitos"
+  ],
+  [
+   "12.5",
+   "pagina inicial banner 9",
+   "aceitos"
+  ],
+  [
+   "12.6",
+   "pagina inicial banner 9",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.7",
+   "estatisticas do acesso a informacao",
+   "aceitos"
+  ],
+  [
+   "12.9",
+   "estatisticas do acesso a informacao",
+   "recusados"
+  ],
+  [
+   "13.1",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "13.1",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "13.2",
+   "pagina inicial banner 3",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "13.3",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "13.4",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "mapa do site",
+   "aceitos"
+  ],
+  [
+   "13.5",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.1",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.2",
+   "ouvidoria",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "14.3",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "15.3",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "15.4",
+   "dados abertos",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "20.1",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "decretos legislativos",
+   "aceitos"
+  ],
+  [
+   "20.2",
+   "projetos de leis ordinarias",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "projetos de leis ordinarias",
+   "aceitos"
+  ],
+  [
+   "20.3",
+   "projetos de leis ordinarias",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "20.4",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "20.6",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "projetos de leis ordinarias",
+   "aceitos"
+  ],
+  [
+   "20.7",
+   "projetos de leis ordinarias",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "prestacao de contas",
+   "aceitos"
+  ],
+  [
+   "20.8",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "20.9",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "20.9",
+   "institucional",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ],
+  [
+   "20.11",
+   "camara municipal de pinheiral/rj",
+   "aceitos"
+  ]
+ ],
+ "residuo": -0.92,
+ "tipo": "avaliacao",
+ "quando": "2026-12-19 10:15:14"
+}

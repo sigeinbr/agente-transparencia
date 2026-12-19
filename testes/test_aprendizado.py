@@ -200,3 +200,36 @@ class DuasPessoasComGitTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FaixaPorNotaTecnicaTest(NaPasta):
+    """A faixa provável usa os órgãos com nota técnica parecida, sem o próprio órgão."""
+
+    def gravar(self, residuos):
+        aprendizado._gravar_evento("recalibracao", residuos=residuos)
+
+    def test_recalibracao_guarda_tecnica(self):
+        self.gravar({"a-rj_camara": {"diferenca": -5.0, "tecnica": 70.0}})
+        self.assertEqual(aprendizado.residuos()["a-rj_camara"]["tecnica"], 70.0)
+
+    def test_avaliacao_depois_da_recalibracao_vale(self):
+        self.gravar({ORGAO: {"diferenca": -5.0, "tecnica": 70.0}})
+        res, col = res_e_coleta(indice=60.0, oficial=70.0)
+        aprendizado.registrar_avaliacao(res, col)
+        self.assertEqual(aprendizado.residuos()[ORGAO], {"diferenca": 10.0, "tecnica": 60.0,
+                                                         "data": aprendizado.residuos()[ORGAO]["data"], "base": "provavel"})
+
+    def test_faixa_usa_orgaos_parecidos(self):
+        import avaliacao
+        altos = {"alto%d-rj_executivo" % i: {"diferenca": 6.0, "tecnica": 90.0} for i in range(8)}
+        medios = {"medio%d-rj_executivo" % i: {"diferenca": -10.0, "tecnica": 70.0} for i in range(8)}
+        self.gravar(dict(altos, **medios))
+        self.assertEqual(avaliacao._faixa(80.0, 92.0)["provavel"], 86.0)
+        self.assertEqual(avaliacao._faixa(60.0, 70.0)["provavel"], 50.0)
+        self.assertEqual(avaliacao._faixa(80.0, 92.0)["faixa_tecnica"], (85, 100))
+        fx = avaliacao._faixa(80.0, 92.0)  # a largura vem de todos os órgãos (de -10 a +6): 16 pontos
+        self.assertAlmostEqual(fx["max"] - fx["min"], 16.0)
+        # nota técnica sem órgãos suficientes na faixa (75 a 85): usa todos
+        self.assertIsNone(avaliacao._faixa(80.0, 80.0)["faixa_tecnica"])
+        # sem o próprio órgão, a faixa alta fica com 7 órgãos: volta para todos
+        self.assertIsNone(avaliacao._faixa(80.0, 92.0, "alto0-rj_executivo")["faixa_tecnica"])

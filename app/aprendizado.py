@@ -149,7 +149,11 @@ def _aplicar(est, ev):
         for cid, frase, lado in ev.get("observacoes") or []:
             _marcar(est["observacoes"], cid, frase, lado, chave)
         if ev.get("residuo") is not None:
-            est["residuos"][chave] = {"diferenca": ev["residuo"], "data": dia, "base": "provavel"}
+            est["residuos"][chave] = {"diferenca": ev["residuo"], "tecnica": ev.get("tecnica"), "data": dia, "base": "provavel"}
+    elif tipo == "recalibracao":  # diferenças recalculadas com as regras atuais (ferramentas/calibracao.py recalibrar)
+        for chave, x in (ev.get("residuos") or {}).items():
+            est["residuos"][chave] = {"diferenca": x["diferenca"], "tecnica": x.get("tecnica"), "data": ev["quando"][:10],
+                                      "base": "provavel"}
     elif tipo == "correcao":
         chave, cid, veredito, link = ev["orgao"], ev["criterio"], ev["veredito"], ev.get("link")
         hora = ev["quando"][:16]
@@ -304,7 +308,8 @@ def registrar_avaliacao(res, coleta):
     residuo = None
     if oficial.get("indice") is not None and res.get("indice") is not None:
         residuo = round(oficial["indice"] - res.get("indice_provavel", res["indice"]), 2)
-    _gravar_evento("avaliacao", orgao=chave, memoria=memoria, observacoes=observacoes, residuo=residuo)
+    _gravar_evento("avaliacao", orgao=chave, memoria=memoria, observacoes=observacoes, residuo=residuo,
+                   tecnica=res.get("indice"))
     return {"orgao": chave, "aprendeu": novas}
 
 

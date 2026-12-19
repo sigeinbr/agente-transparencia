@@ -1,0 +1,254 @@
+{
+ "residuos": {
+  "pinheiral-rj_camara": {
+   "diferenca": -0.92,
+   "tecnica": 78.3
+  },
+  "resende-rj_executivo": {
+   "diferenca": 7.45,
+   "tecnica": 91.1
+  },
+  "salto-do-itarare-pr_camara": {
+   "diferenca": -8.94,
+   "tecnica": 89.4
+  },
+  "bom-jesus-sc_camara": {
+   "diferenca": -15.86,
+   "tecnica": 68.6
+  },
+  "lauro-muller-sc_executivo": {
+   "diferenca": -18.61,
+   "tecnica": 81.1
+  },
+  "bom-sucesso-pr_executivo": {
+   "diferenca": -1.04,
+   "tecnica": 85.9
+  },
+  "vila-rica-mt_executivo": {
+   "diferenca": 21.87,
+   "tecnica": 74.7
+  },
+  "nova-xavantina-mt_camara": {
+   "diferenca": 7.23,
+   "tecnica": 94.0
+  },
+  "quatis-rj_camara": {
+   "diferenca": 26.4,
+   "tecnica": 88.4
+  },
+  "alterosa-mg_camara": {
+   "diferenca": -2.69,
+   "tecnica": 61.4
+  },
+  "capixaba-ac_executivo": {
+   "diferenca": 10.23,
+   "tecnica": 77.7
+  },
+  "taquaral-sp_camara": {
+   "diferenca": 8.78,
+   "tecnica": 69.7
+  },
+  "miraguai-rs_camara": {
+   "diferenca": -12.77,
+   "tecnica": 62.8
+  },
+  "antonio-dias-mg_executivo": {
+   "diferenca": -8.59,
+   "tecnica": 76.2
+  },
+  "mampituba-rs_executivo": {
+   "diferenca": -5.37,
+   "tecnica": 70.2
+  },
+  "cerro-azul-pr_camara": {
+   "diferenca": -9.68,
+   "tecnica": 81.3
+  },
+  "balneario-rincao-sc_camara": {
+   "diferenca": -20.2,
+   "tecnica": 67.6
+  },
+  "capitao-leonidas-marques-pr_executivo": {
+   "diferenca": -3.13,
+   "tecnica": 77.5
+  },
+  "cassia-dos-coqueiros-sp_camara": {
+   "diferenca": 7.48,
+   "tecnica": 69.7
+  },
+  "nova-xavantina-mt_executivo": {
+   "diferenca": 6.07,
+   "tecnica": 91.0
+  },
+  "sapezal-mt_camara": {
+   "diferenca": 6.77,
+   "tecnica": 94.1
+  },
+  "analandia-sp_executivo": {
+   "diferenca": -10.59,
+   "tecnica": 69.8
+  },
+  "caarapo-ms_camara": {
+   "diferenca": -6.82,
+   "tecnica": 59.2
+  },
+  "senador-guiomard-ac_camara": {
+   "diferenca": 4.11,
+   "tecnica": 81.0
+  },
+  "mundo-novo-ms_executivo": {
+   "diferenca": -18.36,
+   "tecnica": 80.7
+  },
+  "paulo-frontin-pr_camara": {
+   "diferenca": -15.38,
+   "tecnica": 81.0
+  },
+  "sarzedo-mg_camara": {
+   "diferenca": 13.35,
+   "tecnica": 31.2
+  },
+  "wenceslau-braz-pr_executivo": {
+   "diferenca": -6.88,
+   "tecnica": 76.1
+  },
+  "capivari-de-baixo-sc_executivo": {
+   "diferenca": -22.21,
+   "tecnica": 68.6
+  },
+  "monte-castelo-sc_camara": {
+   "diferenca": -33.35,
+   "tecnica": 67.2
+  },
+  "santa-luzia-d-oeste-ro_camara": {
+   "diferenca": 2.3,
+   "tecnica": 93.6
+  },
+  "manacapuru-am_executivo": {
+   "diferenca": 1.37,
+   "tecnica": 55.7
+  },
+  "pinheiral-rj_executivo": {
+   "diferenca": -10.74,
+   "tecnica": 75.8
+  },
+  "cachoeiras-de-macacu-rj_camara": {
+   "diferenca": -20.34,
+   "tecnica": 73.1
+  },
+  "areias-sp_executivo": {
+   "diferenca": -19.87,
+   "tecnica": 71.6
+  },
+  "cruzeiro-do-sul-ac_camara": {
+   "diferenca": -1.06,
+   "tecnica": 70.8
+  },
+  "bujari-ac_executivo": {
+   "diferenca": 1.82,
+   "tecnica": 85.8
+  },
+  "deodapolis-ms_executivo": {
+   "diferenca": -17.88,
+   "tecnica": 79.8
+  },
+  "raposos-mg_camara": {
+   "diferenca": -21.3,
+   "tecnica": 62.0
+  },
+  "boa-vista-das-missoes-rs_camara": {
+   "diferenca": -31.22,
+   "tecnica": 74.1
+  },
+  "arroio-do-tigre-rs_executivo": {
+   "diferenca": -21.78,
+   "tecnica": 77.6
+  },
+  "belo-oriente-mg_executivo": {
+   "diferenca": -17.94,
+   "tecnica": 54.7
+  },
+  "nova-andradina-ms_executivo": {
+   "diferenca": -12.93,
+   "tecnica": 77.1
+  },
+  "santa-terezinha-mt_executivo": {
+   "diferenca": 11.65,
+   "tecnica": 79.6
+  },
+  "jordao-ac_camara": {
+   "diferenca": -1.04,
+   "tecnica": 86.8
+  },
+  "nhandeara-sp_executivo": {
+   "diferenca": -11.75,
+   "tecnica": 72.9
+  },
+  "itaquirai-ms_camara": {
+   "diferenca": -9.35,
+   "tecnica": 62.9
+  },
+  "itatiaia-rj_executivo": {
+   "diferenca": 14.14,
+   "tecnica": 92.4
+  },
+  "vargem-sc_executivo": {
+   "diferenca": -20.94,
+   "tecnica": 75.4
+  },
+  "humaita-am_executivo": {
+   "diferenca": -0.87,
+   "tecnica": 67.5
+  },
+  "cambuci-rj_camara": {
+   "diferenca": -5.4,
+   "tecnica": 62.4
+  },
+  "erval-seco-rs_camara": {
+   "diferenca": -7.36,
+   "tecnica": 50.6
+  },
+  "ibarama-rs_executivo": {
+   "diferenca": -12.13,
+   "tecnica": 72.1
+  },
+  "jordao-ac_executivo": {
+   "diferenca": 8.22,
+   "tecnica": 79.8
+  },
+  "santa-maria-de-itabira-mg_executivo": {
+   "diferenca": 1.02,
+   "tecnica": 55.5
+  },
+  "canarana-mt_camara": {
+   "diferenca": -4.83,
+   "tecnica": 72.6
+  },
+  "gaviao-peixoto-sp_camara": {
+   "diferenca": -0.73,
+   "tecnica": 48.8
+  },
+  "fatima-do-sul-ms_camara": {
+   "diferenca": -17.59,
+   "tecnica": 50.3
+  },
+  "agudos-do-sul-pr_executivo": {
+   "diferenca": -17.55,
+   "tecnica": 76.8
+  },
+  "pinhalao-pr_camara": {
+   "diferenca": -22.23,
+   "tecnica": 69.9
+  },
+  "passo-de-torres-sc_camara": {
+   "diferenca": -49.61,
+   "tecnica": 70.8
+  },
+  "turvo-sc_executivo": {
+   "diferenca": -43.07,
+   "tecnica": 67.7
+  }
+ },
+ "tipo": "recalibracao",
+ "quando": "2026-12-19 10:20:41"
+}

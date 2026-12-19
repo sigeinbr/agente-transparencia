@@ -85,22 +85,37 @@ def _divergencia():
 
 RIGOR_TRIBUNAL = 0.5
 
+# A diferença oficial − provável muda com a nota técnica: órgãos com nota técnica alta têm poucas recusas do Tribunal
+# (o desconto por UF e critério exagera) e os do meio têm mais. Calibração de 19/12/2026, 62 órgãos, deixando um de
+# fora por vez: erro médio da nota provável de 11,5 (diferença de todos os órgãos) para 10,5 (diferença por faixa).
+FAIXAS_TECNICA = ((0, 75), (75, 85), (85, 101))
+MIN_POR_FAIXA = 8
 
-def _faixa(indice):
+
+def _faixa(indice, tecnica=None, orgao=None):
     """Faixa provável da nota numa avaliação oficial do PNTP: a nota do sistema ajustada pela diferença
-    observada entre sistema e avaliadores oficiais nos órgãos calibrados (divergencia.json)."""
+    observada entre sistema e avaliadores oficiais nos órgãos calibrados. Usa os órgãos com nota técnica parecida
+    quando há pelo menos MIN_POR_FAIXA deles; o próprio órgão não entra na conta."""
     f = _divergencia().get("faixa") or {"p10": -10.0, "mediana": -4.0, "p90": 3.0, "amostras": 0}
     try:  # com 10 ou mais órgãos avaliados que têm nota oficial, a faixa passa a vir deles (calibração contínua)
         import aprendizado
-        v = sorted(x["diferenca"] for x in aprendizado.residuos().values() if abs(x["diferenca"]) <= 30)
+        res = [x for k, x in aprendizado.residuos().items() if k != orgao and abs(x["diferenca"]) <= 30]
+        v, base = sorted(x["diferenca"] for x in res), None
         if len(v) >= 10:
             q = lambda p: v[int(round((len(v) - 1) * p))]
             f = {"p10": q(.1), "mediana": q(.5), "p90": q(.9), "amostras": len(v)}
+            if tecnica is not None:  # o centro vem dos órgãos parecidos; a largura, de todos (poucos órgãos dão faixa estreita demais)
+                for lo, hi in FAIXAS_TECNICA:
+                    vb = sorted(x["diferenca"] for x in res if x.get("tecnica") is not None and lo <= x["tecnica"] < hi)
+                    if lo <= tecnica < hi and len(vb) >= MIN_POR_FAIXA:
+                        desloc = vb[int(round((len(vb) - 1) * .5))] - f["mediana"]
+                        f = {k: f[k] + desloc for k in ("p10", "mediana", "p90")}
+                        f["amostras"], base = len(vb), (lo, min(hi, 100))
     except Exception:
-        pass
+        base = None
     lim = lambda v: round(max(0.0, min(100.0, v)), 1)
     return {"provavel": lim(indice + f["mediana"]), "min": lim(indice + f["p10"]), "max": lim(indice + f["p90"]),
-            "amostras": f.get("amostras", 0)}
+            "amostras": f.get("amostras", 0), "faixa_tecnica": base}
 
 
 def taxa_disponibilidade(poder):
@@ -641,7 +656,7 @@ def avaliar(coleta, hoje=None):
         "indice_provavel": indice_provavel,
         "ajuste_tribunal": round(ajuste_tribunal, 1),
         "aceite_tribunal_uf": aceite_uf,
-        "faixa": _faixa(indice_provavel),
+        "faixa": _faixa(indice_provavel, indice, _chave_orgao(coleta)),
         "plano": _plano(indice, essenciais_ok, [r for r in essenciais if r.get("nota_itens", r["nota"]) < 0.999], contam),
     }
 
@@ -992,11 +1007,13 @@ def _card_faixa(res):
     rigor = ("O Tribunal de Contas de %s aceitou %d%% do que os órgãos declararam no último ciclo; "
              "por isso a nota provável desconta %s pontos da nota técnica. " % (
                  _e(res["coleta"].get("uf")), round(100 * au), ("%.1f" % res.get("ajuste_tribunal", 0)).replace(".", ","))) if au else ""
+    ft = fx.get("faixa_tecnica")
+    quais = ("órgãos com nota técnica entre %d%% e %d%%" % tuple(ft)) if ft else "órgãos"
     return ('<div class="card"><div>Nota provável no PNTP</div><div class="nota" style="color:#1d3557">{p}%</div>'
-            '<small>{rigor}Faixa: entre <b>{a}%</b> e <b>{b}%</b> (diferença medida em {n} órgãos com nota oficial). '
+            '<small>{rigor}Faixa: entre <b>{a}%</b> e <b>{b}%</b> (diferença medida em {n} {quais} com nota oficial). '
             'Se o órgão deixar de declarar o que publica, a nota oficial fica abaixo da faixa.</small></div>').format(
         p=("%.1f" % fx["provavel"]).replace(".", ","), a=("%.1f" % fx["min"]).replace(".", ","), rigor=rigor,
-        b=("%.1f" % fx["max"]).replace(".", ","), n=fx.get("amostras") or "vários")
+        b=("%.1f" % fx["max"]).replace(".", ","), n=fx.get("amostras") or "vários", quais=quais)
 
 
 def _chave_orgao(col):
