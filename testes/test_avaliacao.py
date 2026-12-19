@@ -146,3 +146,33 @@ class AvaliacaoCompletaTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BuscaNoiteTest(unittest.TestCase):
+    """Ajustes de busca medidos na calibração de 19/12/2026."""
+
+    MENU = "inicio municipio governo servicos publicacoes transparencia noticias " * 12  # menu do portal no texto
+
+    def test_consulta_vazia_com_declaracao_do_periodo_atende(self):
+        no = pagina("https://x.gov.br/estagiarios", "Estagiários", registros=0,
+                    conteudo=self.MENU + "nao ha estagiarios de janeiro de 2020 a dezembro de 2026")
+        r = av.avaliar_criterio(criterio("6.4"), coleta_com(no), HOJE)
+        self.assertNotEqual(r["status"], "nao_atende")
+        self.assertTrue(r["itens"]["D"][0])
+
+    def test_tela_de_filtros_da_betha_nao_e_declaracao(self):
+        no = pagina("https://x.gov.br/estagiarios", "Estagiários", registros=0,
+                    conteudo=self.MENU + "ainda nao ha filtros por aqui 2026")
+        self.assertEqual(av.avaliar_criterio(criterio("6.4"), coleta_com(no), HOJE)["status"], "nao_atende")
+
+    def test_radar_no_cabecalho_do_portal(self):
+        no = pagina("https://x.gov.br/portal", "Portal", conteudo="radar da transparencia publica acesso a informacao")
+        col = coleta_com(no)
+        col.update(site={"url": "https://x.gov.br", "sinais": {}}, portal={"url": "https://x.gov.br/portal", "sinais": {}})
+        self.assertEqual(av.avaliar_criterio(criterio("2.9"), col, HOJE)["status"], "atende")
+
+    def test_busca_so_no_portal_atende(self):
+        col = coleta_com()
+        col.update(site={"url": "https://x.gov.br", "sinais": {}},
+                   portal={"url": "https://x.gov.br/portal", "sinais": {"busca": True}})
+        self.assertEqual(av.avaliar_criterio(criterio("1.4"), col, HOJE)["status"], "atende")

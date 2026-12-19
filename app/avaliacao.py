@@ -34,6 +34,8 @@ RE_VAZIO = re.compile(r"conteudo ainda nao cadastrado|ainda nao (foi |foram )?(p
                       r"pode ser solicitado pelo canal|em construcao|pagina em manutencao|sem informacoes? (disponive|cadastrad)")
 RE_DECLARACAO = re.compile(r"declara(cao|mos|-se)|nao houve|nao ha |nao existe|inexistencia|nao possui|nao foram (realizad|firmad|celebrad)|"
                            r"nenhuma? [a-z ]{0,40}(foi|foram|houve)")
+RE_DECLARACAO_FORTE = re.compile(r"(nao (ha|houve|existe|existem|possui|foram|constam?)|inexistencia de|sem (registros?|ocorrencias?) (de|em) )"
+                                 r"[^.|]{0,90}")
 # critérios em que uma declaração de inexistência NÃO atende (o órgão deveria ter o documento/serviço)
 SEM_DECLARACAO = {"8.6", "11.2", "11.7", "12.5", "15.5", "15.6", "18.4", "18.5", "19.1", "19.2", "14.3", "15.1", "15.2", "15.4",
                   "2.1", "2.2", "2.3", "2.4", "2.5", "2.7", "12.1", "12.2", "12.3", "14.1", "14.2"}
@@ -219,13 +221,18 @@ def _especial(c, coleta):
             ok_p = any("betha" in n["url"] and "ir para a busca" in n.get("conteudo", "")[:400]
                        for n in coleta.get("nos", []) if n["tipo"] == "pagina") or bool(portal.get("betha"))
         det = "site: %s | portal: %s" % ("sim" if ok_s else "não", "sim" if ok_p else "não")
-        return ok_s and (ok_p or not portal.get("url")), 0, coleta.get("site", {}).get("url"), det
+        # o Tribunal aceita a busca do portal mesmo quando o site institucional não tem (calibração: 3 de 3 casos)
+        return ok_s or ok_p, 0, coleta.get("site", {}).get("url"), det
     mapa = {"2.8": ("redes", "links de redes sociais"), "2.9": ("radar", "botão do Radar da Transparência"),
             "13.1": ("acessibilidade", "símbolo/menu de acessibilidade"), "13.3": ("contraste", "opção de alto contraste"),
             "13.4": ("fonte", "aumentar/diminuir texto"), "13.5": ("mapa", "mapa do site")}
     if cid in mapa:
         chave, nome = mapa[cid]
         ok = algum(chave)
+        if not ok and cid == "2.9":
+            # botão do Radar no cabeçalho das páginas do portal (ex.: barra superior do portal Betha)
+            ok = any("radar da transparencia" in (n.get("conteudo") or "")[:600] for n in coleta.get("nos", [])
+                     if n.get("tipo") == "pagina" and not n.get("secao"))
         return ok, 0, coleta.get("site", {}).get("url"), nome + (" encontrado" if ok else " não encontrado")
     if cid == "13.2":
         com = [n for n in coleta.get("nos", []) if n.get("breadcrumb")]
@@ -360,6 +367,16 @@ def avaliar_criterio(c, coleta, hoje, taxas=None, taxa_d=None):
                 itens[item] = (False, "seção existe, mas diz que o conteúdo não foi cadastrado/publicado")
             return itens, 0.0
         declaracao = bool(conteudo) and RE_DECLARACAO.search(conteudo[:1500]) is not None
+        if not declaracao and no.get("registros") == 0:
+            # consulta vazia numa página longa (o menu do portal entra no texto): aceita só uma declaração explícita
+            # sobre o assunto ou o período, ex.: "não há estagiários de janeiro de 2020 a dezembro de 2026"
+            for m in RE_DECLARACAO_FORTE.finditer((no.get("conteudo") or "")[:3000]):
+                trecho = m.group(0)
+                if re.match(r"nao ha filtros?\b", trecho):  # texto da tela de filtros da Betha ("ainda não há filtros por aqui")
+                    continue
+                if re.search(r"\b(19|20)\d\d\b|periodo|exercicio", trecho) or any(p in trecho for p in palavras):
+                    declaracao = True
+                    break
         # critérios que exigem um dado concreto no texto (ex.: nome do encarregado, número da norma)
         texto_exige = no.get("conteudo", "") or ""
         if "registros encontrados" in texto_exige:  # consulta: olha só a tabela, não o menu do portal

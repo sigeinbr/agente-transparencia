@@ -518,7 +518,7 @@ class Robo:
                     na_tela = set(RE_ANO.findall(info["corpo"][:30000]))
                     sem_registros = re.search(r"registros encontrados:? ?0(?!\d)", norm(info["corpo"][:4000]))
                     if not info["anos_filtro"] and "registros encontrados" in norm(info["corpo"][:3000]) and not sem_registros \
-                            and not all(str(a) in na_tela for a in precisa):
+                            and not all(str(a) in na_tela for a in precisa) and not getattr(self, "sem_varredura", False):
                         info["anos_filtro"] = [str(a) for a in self.anos_por_varredura(page, page.url, precisa)]
                 except Exception:
                     pass
@@ -665,6 +665,9 @@ class Robo:
             # tenta antes a página inicial do domínio principal
             principal = dominio_principal(host(url))
             raizes_site = []
+            # plataformas de vários órgãos (ex.: cidade.portalfacil.com.br): o domínio principal é do fornecedor, não do órgão
+            if not re.search(r"\.(gov|leg)\.br$", principal) and slug(self.cidade)[:8] not in principal:
+                principal = host(url)
             if urlparse(url).path.strip("/") or urlparse(url).query or principal != host(url):
                 raizes_site = ["https://www." + principal + "/", "https://" + principal + "/"]
             for u in raizes_site:
@@ -1191,8 +1194,25 @@ class Robo:
                 self.log(f"Portal da transparência: {info['url_final']} (raiz: {raiz(info['url_final'])})")
                 if info["senha"]:
                     coleta["avisos"].append("O portal pediu login: portais com login não são avaliados pela ATRICON.")
+            sem_betha = not any("betha" in r_ and "#" in r_ for r_ in raizes)
+            if not betha_oficial_usado and codigos_betha and sem_betha and paginas >= 12 \
+                    and codigos_betha.most_common(1)[0][1] >= 3:
+                # o site não levou (ainda) a nenhum portal Betha, mas o órgão cadastrou no PNTP várias evidências no
+                # portal Betha dele (o código depois do # identifica a entidade): abre esse portal cedo, para não gastar
+                # o tempo da navegação só nas páginas do site
+                betha_oficial_usado = True
+                r_of = codigos_betha.most_common(1)[0][0]
+                raizes.add(r_of)
+                h_, cod = r_of.split("#", 1)
+                seq += 1
+                heapq.heappush(fila, (2, 0, -seq, "https://%s/#/%s" % (h_, cod), ["Portal Betha do órgão (cadastro no PNTP)"],
+                                      "Portal da Transparência"))
+                coleta.setdefault("avisos", []).append(
+                    "O site não levou ao portal Betha que o órgão cadastrou no PNTP; o robô abriu esse portal diretamente "
+                    "(confira se há link para ele na página inicial do site).")
+                self.log("O site não levou ao portal Betha; abro o portal do órgão cadastrado no PNTP: " + r_of)
             if not betha_oficial_usado and codigos_betha and "betha" in host(info["url_final"]) \
-                    and "#" not in raiz(info["url_final"]) and not any("betha" in r_ and "#" in r_ for r_ in raizes):
+                    and "#" not in raiz(info["url_final"]) and sem_betha:
                 # o site levou à página genérica da Betha, sem o código do órgão: usa o portal cadastrado no PNTP
                 betha_oficial_usado = True
                 r_of = codigos_betha.most_common(1)[0][0]
@@ -1242,8 +1262,11 @@ class Robo:
                          and canon(lk) not in visitados and canon(lk) not in por_url]
             if pendentes:
                 self.log(f"Conferindo {len(pendentes)} evidências da avaliação oficial do PNTP {of['ciclo']}...")
+            # a varredura de anos anteriores leva de 40 a 90 s por consulta: nesta fase, achar a página vale mais
+            self.sem_varredura = time.time() - self.inicio > CONFIG["tempo_max_seg"] - 300
             for cid, lk in pendentes[:60]:
-                if time.time() - self.inicio > CONFIG["tempo_max_seg"] + 300:
+                if time.time() - self.inicio > CONFIG["tempo_max_seg"] + 600:
+                    self.log("  parei a conferência das evidências oficiais no limite de tempo")
                     break
                 if eh_documento(lk):
                     no = self.resumo_no(None, lk, 9, ["link da avaliação oficial"], "link oficial " + cid, "documento")

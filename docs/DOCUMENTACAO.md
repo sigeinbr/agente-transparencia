@@ -177,6 +177,23 @@ A maior parte da manutenção é de dados e regras, não de código. Toda mudan�
 - Nos relatórios, só endereços `http(s)` viram link clicável. Os links da base do PNTP são digitados pelos órgãos e trazem também `javascript:` e `file:///`.
 - Antes de commit, rodar `5-testes.bat`. Se um erro aparecer durante uma avaliação, o detalhe completo fica na janela preta e em `/api/status`.
 
+## Revisão das regras com o Claude
+
+`ferramentas/revisao_regras.py` melhora as palavras e exclusões do `criterios.json` usando as divergências da
+calibração, sem API paga: quem propõe as regras é o Claude numa sessão do Claude Code, pelo plano da empresa.
+Nada muda sem medir.
+
+1. `python ferramentas/revisao_regras.py exportar` grava, em `relatorios/calibracao/revisao/`, um arquivo por
+   critério com os casos em que o motor e o PNTP discordaram e as instruções para o Claude.
+2. Numa sessão do Claude Code, peça: "leia os arquivos criterio_*.md de relatorios/calibracao/revisao e grave as
+   propostas em propostas.json, seguindo as instruções de cada arquivo".
+3. `python ferramentas/revisao_regras.py testar` reavalia todas as coletas da calibração com cada proposta, só na
+   memória, e mostra quantos casos cada uma acerta a mais (ganhos) e erra a mais (perdas).
+4. `python ferramentas/revisao_regras.py aplicar <id> ...` grava no `criterios.json` só as propostas com mais ganhos
+   que perdas. Revise a diferença no GitHub Desktop antes do commit.
+
+`medir <rótulo>` e `comparar <a> <b>` tiram e comparam fotos da concordância com o PNTP.
+
 ## Calibração e limitações
 
 Em 21 órgãos com nota oficial (Prefeituras e Câmaras de 8 estados), a nota provável ficou em média a 9,9 pontos da oficial, e a oficial caiu dentro da faixa provável em 17 deles. Calibração de 17/12/2026.
